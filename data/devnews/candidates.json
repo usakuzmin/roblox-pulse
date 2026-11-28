@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:00:19.624Z",
+  "generated_at": "2026-11-28T20:15:26.075Z",
   "from_files": [
     "2026-11-25.json",
     "2026-11-26.json",
@@ -54,6 +54,27 @@
       "first_seen": "2026-11-26T21:43:04.520Z"
     },
     {
+      "id": "devforum:5007467",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/qptr-issue-on-new-game/5007467",
+      "author": "Naco88",
+      "date": "2026-11-28T07:45:13.443Z",
+      "title": "QPTR Issue on new game",
+      "excerpt_en": "Hi all, My game went public on 3 Nov. Through mid-November our Home thumbnails converted really well, but over the last week every thumbnail’s QPTR has fallen to about a third of what it was, including the exact same images that used to win. Day (UTC) Home impressions Qualified…",
+      "score": 18.4,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 3,
+        "views": 45
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
+    },
+    {
       "id": "devforum:5004354",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/marketing-advice-needed-ad-sponsors-with-10-ctr-50-play-to-click-ratio-and-yet-many-people-left-before-even-entering-the-tutorial/5004354",
@@ -73,6 +94,45 @@
         "views": 31
       },
       "first_seen": "2026-11-25T21:49:42.690Z"
+    },
+    {
+      "id": "devforum:5008054",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/do-sponsored-ads-stop-running-while-the-owners-account-is-suspended/5008054",
+      "author": "Hi12023967",
+      "date": "2026-11-28T19:16:09.580Z",
+      "title": "Do sponsored ads stop running while the owner's account is suspended?",
+      "excerpt_en": "Hi, I own a group game and my account is currently on a short suspension. I have an ad campaign running for the game in Ads Manager. Yesterday the game was doing fine, with over 200 players at its peak, even though I was already suspended. Today it dropped to around 70 to 80…",
+      "score": 11,
+      "tags": [
+        "ads",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 10
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
+    },
+    {
+      "id": "devforum:5007654",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feature-proposal-ai-powered-full-system-builder-build-first-pay-to-unlock-with-robux%D9%A6/5007654",
+      "author": "hwwii9",
+      "date": "2026-11-28T12:29:11.170Z",
+      "title": "Feature Proposal: AI-Powered Full System Builder (Build First, Pay to Unlock with Robux)٦",
+      "excerpt_en": "Summary: I propose an advanced, integrated AI System Builder inside Roblox Studio designed for large-scale game mechanics. While the current Roblox Assistant excels at everyday coding tasks, this tool acts as an on-demand system architect—generating complete, multi-part systems…",
+      "score": 10,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 11,
+        "replies": 7,
+        "views": 87
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
       "id": "devforum:5006208",
@@ -132,6 +192,25 @@
         "views": 67
       },
       "first_seen": "2026-11-26T21:43:04.520Z"
+    },
+    {
+      "id": "devforum:5008069",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069",
+      "author": "morcy06",
+      "date": "2026-11-28T19:32:31.841Z",
+      "title": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
+      "excerpt_en": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
+      "score": 9,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 11
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-signs-music-licensing-agreement-with-prs-for-music/",
@@ -221,76 +300,6 @@
         "likes": 33,
         "replies": 8,
         "views": 422
-      },
-      "first_seen": "2026-11-28T08:00:19.578Z"
-    },
-    {
-      "id": "devforum:4999772",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-do-you-all-handle-networking-in-your-roblox-games/4999772",
-      "author": "retrotrooper7",
-      "date": "2026-11-22T03:59:22.156Z",
-      "title": "How do you all handle Networking in your Roblox games?",
-      "excerpt_en": "This may sound a little silly but I have what’s sort of anxiety when it comes to using networking in any of my Roblox games.. like trying to use it as little as possible type of bad. Networking is somewhat of a foreign concept to me. While I was learning how to code in my…",
-      "score": 5.9,
-      "tags": [],
-      "engagement": {
-        "likes": 18,
-        "replies": 10,
-        "views": 290
-      },
-      "first_seen": "2026-11-27T21:27:40.705Z"
-    },
-    {
-      "id": "devforum:5005652",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roblox-gray-area-which-leads-to-unfair-ban-potentially-devestating-consequences/5005652",
-      "author": "apeworm7",
-      "date": "2026-11-26T18:15:27.130Z",
-      "title": "ROBLOX gray area which leads to unfair ban (potentially devestating consequences)",
-      "excerpt_en": "image 1391×121 9.22 KB Roblox has warned me at the way my game handles chat. The problem: This is some vague warning and i gain no valuable information from it at all. I already know i need to be aware of how my game handles chat. They want me to just guess and hope i dont get…",
-      "score": 5.8,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 45
-      },
-      "first_seen": "2026-11-26T21:43:04.520Z"
-    },
-    {
-      "id": "devforum:5002715",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/additional-roblox-performance-notes-and-resources/5002715",
-      "author": "HealthyKarl",
-      "date": "2026-11-24T00:18:34.047Z",
-      "title": "Additional Roblox Performance Notes and Resources",
-      "excerpt_en": "This Resource Post will go through some Roblox performance things, about things to do and not do. Since there’s a lot I’ll add them case-by-case. This post here about optimization can be interesting to read, it also recommends a performance budget to follow, to ensure…",
-      "score": 5.3,
-      "tags": [],
-      "engagement": {
-        "likes": 6,
-        "replies": 14,
-        "views": 406
-      },
-      "first_seen": "2026-11-26T08:32:53.983Z"
-    },
-    {
-      "id": "devforum:5006883",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/add-an-%E2%80%9Cai-generated-content%E2%80%9D-label-to-roblox-experiences/5006883",
-      "author": "ImNotServi",
-      "date": "2026-11-27T19:46:27.293Z",
-      "title": "Add an “AI-Generated Content” label to Roblox experiences",
-      "excerpt_en": "I’d like Roblox to add a visible label to experience pages when a substantial part of an experience was generated with AI. Developers could disclose this in Creator Dashboard, and Roblox could use the same label to categorize experiences in Discover. I use AI in my own…",
-      "score": 5.3,
-      "tags": [],
-      "engagement": {
-        "likes": 17,
-        "replies": 5,
-        "views": 140
       },
       "first_seen": "2026-11-28T08:00:19.578Z"
     }

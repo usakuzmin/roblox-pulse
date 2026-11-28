@@ -1,34 +1,113 @@
 {
-  "generated_at": "2026-11-28T08:00:19.578Z",
+  "generated_at": "2026-11-28T20:15:26.015Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 99596
+      "ms": 98217
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90100
+      "ms": 30076
     },
     "rss": {
       "ok": true,
-      "fetched": 5,
-      "ms": 1123
+      "fetched": 8,
+      "ms": 3008
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 158
+      "ms": 205
     },
     "hackernews": {
       "ok": true,
       "fetched": 0,
-      "ms": 5770
+      "ms": 212
     }
   },
   "items": [
+    {
+      "id": "devforum:5007467",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/qptr-issue-on-new-game/5007467",
+      "author": "Naco88",
+      "date": "2026-11-28T07:45:13.443Z",
+      "title": "QPTR Issue on new game",
+      "excerpt_en": "Hi all, My game went public on 3 Nov. Through mid-November our Home thumbnails converted really well, but over the last week every thumbnail’s QPTR has fallen to about a third of what it was, including the exact same images that used to win. Day (UTC) Home impressions Qualified…",
+      "score": 18.4,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 3,
+        "views": 45
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
+    },
+    {
+      "id": "devforum:5008054",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/do-sponsored-ads-stop-running-while-the-owners-account-is-suspended/5008054",
+      "author": "Hi12023967",
+      "date": "2026-11-28T19:16:09.580Z",
+      "title": "Do sponsored ads stop running while the owner's account is suspended?",
+      "excerpt_en": "Hi, I own a group game and my account is currently on a short suspension. I have an ad campaign running for the game in Ads Manager. Yesterday the game was doing fine, with over 200 players at its peak, even though I was already suspended. Today it dropped to around 70 to 80…",
+      "score": 11,
+      "tags": [
+        "ads",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 10
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
+    },
+    {
+      "id": "devforum:5007654",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feature-proposal-ai-powered-full-system-builder-build-first-pay-to-unlock-with-robux%D9%A6/5007654",
+      "author": "hwwii9",
+      "date": "2026-11-28T12:29:11.170Z",
+      "title": "Feature Proposal: AI-Powered Full System Builder (Build First, Pay to Unlock with Robux)٦",
+      "excerpt_en": "Summary: I propose an advanced, integrated AI System Builder inside Roblox Studio designed for large-scale game mechanics. While the current Roblox Assistant excels at everyday coding tasks, this tool acts as an on-demand system architect—generating complete, multi-part systems…",
+      "score": 10,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 11,
+        "replies": 7,
+        "views": 87
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
+    },
+    {
+      "id": "devforum:5008069",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069",
+      "author": "morcy06",
+      "date": "2026-11-28T19:32:31.841Z",
+      "title": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
+      "excerpt_en": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
+      "score": 9,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 11
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
+    },
     {
       "id": "devforum:4999042",
       "source": "devforum",
@@ -45,6 +124,23 @@
         "views": 422
       },
       "first_seen": "2026-11-28T08:00:19.578Z"
+    },
+    {
+      "id": "devforum:5004639",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-first-game-%E2%80%93-build-a-fun-park-tycoon-looking-for-honest-feedback/5004639",
+      "author": "nikoavl",
+      "date": "2026-11-25T19:11:11.825Z",
+      "title": "My first game – Build a Fun Park Tycoon, looking for honest feedback",
+      "excerpt_en": "Hi everyone! This is my first game on Roblox and I’m still learning, so any feedback helps a lot. It’s a theme park tycoon. Game link: Construye un parque de atracciones Tycoon | Juega en Roblox I would appreciate your honest opinion on this, including areas for improvement…",
+      "score": 5.6,
+      "tags": [],
+      "engagement": {
+        "likes": 16,
+        "replies": 5,
+        "views": 108
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
       "id": "devforum:5006883",
@@ -79,6 +175,23 @@
         "views": 302
       },
       "first_seen": "2026-11-28T08:00:19.578Z"
+    },
+    {
+      "id": "devforum:5007754",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/last-front-zombie/5007754",
+      "author": "KEHEEEEEEEEE2017",
+      "date": "2026-11-28T14:23:43.307Z",
+      "title": "Last Front Zombie",
+      "excerpt_en": "Out of boredom, I decided to put my models to use and started experimenting with AI—even though I’m a complete novice when it comes to scripting, things have actually started to come together reasonably well. Do you think that if I hired a skilled scripter, we could create…",
+      "score": 4.2,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 3,
+        "views": 66
+      },
+      "first_seen": "2026-11-28T20:15:26.015Z"
     }
   ]
 }
