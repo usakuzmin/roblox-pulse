@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-29T07:40:10.179Z",
+  "generated_at": "2026-11-29T20:40:28.728Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 98209
+      "ms": 103517
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90224
+      "ms": 30248
     },
     "rss": {
       "ok": true,
-      "fetched": 5,
-      "ms": 1559
+      "fetched": 7,
+      "ms": 5000
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 117
+      "ms": 804
     },
     "hackernews": {
       "ok": true,
-      "fetched": 0,
-      "ms": 1052
+      "fetched": 1,
+      "ms": 255
     }
   },
   "items": [
@@ -73,6 +73,27 @@
       "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
+      "id": "devforum:5009067",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/hextic-stats-free-roblox-statistics-site/5009067",
+      "author": "FeudalDiana",
+      "date": "2026-11-29T15:48:21.391Z",
+      "title": "Hextic Stats - Free Roblox Statistics Site",
+      "excerpt_en": "Hextic Stats 1200×630 133 KB Hextic Stats What is Hextic Stats? Hextic Stats is a free site that tracks 4,500+ Roblox games every 10 minutes. You get live player counts, history, rankings, genre comparisons and estimated earnings without needing to login. How the earnings…",
+      "score": 13.6,
+      "tags": [
+        "revenue",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 63
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
       "id": "devforum:5008603",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603",
@@ -91,6 +112,26 @@
         "views": 22
       },
       "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5009025",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-it-fine-to-say-stuff-like-join-the-discord-server-for-codes/5009025",
+      "author": "KingOfTheMeeps",
+      "date": "2026-11-29T15:00:55.060Z",
+      "title": "Is it fine to say stuff like 'Join the Discord server for codes?'",
+      "excerpt_en": "Despite having a game of around 200 CCU, I don’t have many people in my discord server since I only recently made it. I want to get people in the server since it’s a lot easier to announce stuff and talk with the community etc. The best way to get people in the server would be…",
+      "score": 10,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 1,
+        "views": 41
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
       "id": "devforum:5008411",
@@ -112,6 +153,44 @@
       "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
+      "id": "devforum:5009300",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-eligibility-after-3-day-suspension/5009300",
+      "author": "greengamer1140",
+      "date": "2026-11-29T19:48:37.445Z",
+      "title": "DevEx eligibility after 3 day suspension",
+      "excerpt_en": "So I woke up to my account being suspended for violent content and gore, this was the asset in question: image 243×256 88.3 KB I have sent an appeal to overturn this decision but with Roblox’s moderation system I doubt it will do anything. Will this affect my devex eligibility…",
+      "score": 9.7,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 15
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
+      "id": "devforum:5008647",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-21-starter-asset-packs-sculpted-pets-mounts-mechs-gacha-eggs-npcs-1k-pbr-ui-icons/5008647",
+      "author": "Iampopo1701",
+      "date": "2026-11-29T06:42:20.372Z",
+      "title": "(FREE) 21 starter asset packs - sculpted pets, mounts, mechs, gacha eggs, NPCs, 1K PBR & UI icons",
+      "excerpt_en": "Hey everyone, Over the past few weeks I’ve been putting together a big library of 3D packs, PBR materials, and UI icons on the Creator Store, and I decided to release a free starter pack for almost every theme I made so people can just grab them and use them right away without…",
+      "score": 8.5,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 124
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
       "id": "devforum:5008198",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198",
@@ -129,6 +208,59 @@
         "views": 42
       },
       "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5006241",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/the-most-realistic-spaceflight-game-on-roblox/5006241",
+      "author": "punpun20082008",
+      "date": "2026-11-27T06:13:00.393Z",
+      "title": "The Most Realistic Spaceflight Game on Roblox",
+      "excerpt_en": "Hello everyone! I’ve been working on a passion project for the past half a year or so, but hadn’t found the place or time to dump all my screenshots of this Kerbal Space Program-style game. There were constantly new things I wanted to add and bugs that needed fixing before I…",
+      "score": 6.7,
+      "tags": [],
+      "engagement": {
+        "likes": 39,
+        "replies": 6,
+        "views": 237
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
+      "id": "devforum:5008893",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/request-for-an-increased-avatareditorservice-rate-limit/5008893",
+      "author": "v1_05",
+      "date": "2026-11-29T12:29:32.280Z",
+      "title": "Request for an increased AvatarEditorService rate limit",
+      "excerpt_en": "Hello Roblox Team, I would like to request a proactive increase to the experience-wide AvatarEditorService rate limit for my experience, Catalog Avatar Engine. Experience information: - Universe ID: 10765174195 - Place ID: 115910853212591 - Current CCU: 500–800+ - Total visits…",
+      "score": 5.2,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
+      "id": "devforum:5008951",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-to-stay-consistent-on-one-project-and-stop-project-hopping-as-a-solo-dev/5008951",
+      "author": "Aivaras014",
+      "date": "2026-11-29T13:38:56.830Z",
+      "title": "How to stay consistent on one project and stop project hopping as a solo dev?",
+      "excerpt_en": "Hello Everyone! I am a new solo developer and i’ve been strugling with a cycle i can’t seem to break. Whanever i get a new idea, i get excited about it, talk to AI, start working. But after a week(A month MAX) it’s either: I get a new idea(Just pops in my head or i play a game…",
+      "score": 3.9,
+      "tags": [],
+      "engagement": {
+        "likes": 7,
+        "replies": 6,
+        "views": 54
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
     }
   ]
 }

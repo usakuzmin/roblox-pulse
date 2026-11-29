@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:40:10.231Z",
+  "generated_at": "2026-11-29T20:40:28.787Z",
   "from_files": [
     "2026-11-26.json",
     "2026-11-27.json",
@@ -95,6 +95,27 @@
       "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
+      "id": "devforum:5009067",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/hextic-stats-free-roblox-statistics-site/5009067",
+      "author": "FeudalDiana",
+      "date": "2026-11-29T15:48:21.391Z",
+      "title": "Hextic Stats - Free Roblox Statistics Site",
+      "excerpt_en": "Hextic Stats 1200×630 133 KB Hextic Stats What is Hextic Stats? Hextic Stats is a free site that tracks 4,500+ Roblox games every 10 minutes. You get live player counts, history, rankings, genre comparisons and estimated earnings without needing to login. How the earnings…",
+      "score": 13.6,
+      "tags": [
+        "revenue",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 63
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
       "id": "devforum:5008603",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603",
@@ -154,6 +175,26 @@
       "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
+      "id": "devforum:5009025",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-it-fine-to-say-stuff-like-join-the-discord-server-for-codes/5009025",
+      "author": "KingOfTheMeeps",
+      "date": "2026-11-29T15:00:55.060Z",
+      "title": "Is it fine to say stuff like 'Join the Discord server for codes?'",
+      "excerpt_en": "Despite having a game of around 200 CCU, I don’t have many people in my discord server since I only recently made it. I want to get people in the server since it’s a lot easier to announce stuff and talk with the community etc. The best way to get people in the server would be…",
+      "score": 10,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 1,
+        "views": 41
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
       "id": "devforum:5008411",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
@@ -171,6 +212,25 @@
         "views": 19
       },
       "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5009300",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-eligibility-after-3-day-suspension/5009300",
+      "author": "greengamer1140",
+      "date": "2026-11-29T19:48:37.445Z",
+      "title": "DevEx eligibility after 3 day suspension",
+      "excerpt_en": "So I woke up to my account being suspended for violent content and gore, this was the asset in question: image 243×256 88.3 KB I have sent an appeal to overturn this decision but with Roblox’s moderation system I doubt it will do anything. Will this affect my devex eligibility…",
+      "score": 9.7,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 15
+      },
+      "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
       "id": "devforum:5006208",
@@ -231,77 +291,23 @@
       "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-signs-music-licensing-agreement-with-prs-for-music/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/roblox-signs-music-licensing-agreement-with-prs-for-music/",
-      "author": null,
-      "date": "2026-11-26T11:33:00.000Z",
-      "title": "Roblox signs music licensing agreement with PRS for Music",
-      "excerpt_en": "Roblox has signed a music licensing agreement with UK music rights company PRS for Music, opening a new revenue stream for songwriters, composers, and publishers whose music is used on the platform. The agreement states that PRS for Music will start distributing royalty payments…",
-      "score": 8,
-      "tags": [
-        "analyst",
-        "revenue"
-      ],
-      "engagement": {},
-      "first_seen": "2026-11-26T21:43:04.520Z"
-    },
-    {
-      "id": "devforum:5003561",
+      "id": "devforum:5008647",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/an-in-game-luau-ide-with-a-sandbox-for-player-code/5003561",
-      "author": "ParadoxSoftwork",
-      "date": "2026-11-24T20:26:24.669Z",
-      "title": "An in-game Luau IDE with a sandbox for player code",
-      "excerpt_en": "(Basically a 3 years long project) Back in 2023 or 2024 (I honestly don’t remember which) I tried to make an in-game IDE for Roblox. I got some of it working: basic highlighting using boatbomber’s module, and some intellisense that was pretty terrible. I ended up giving up on…",
-      "score": 8,
+      "url": "https://devforum.roblox.com/t/free-21-starter-asset-packs-sculpted-pets-mounts-mechs-gacha-eggs-npcs-1k-pbr-ui-icons/5008647",
+      "author": "Iampopo1701",
+      "date": "2026-11-29T06:42:20.372Z",
+      "title": "(FREE) 21 starter asset packs - sculpted pets, mounts, mechs, gacha eggs, NPCs, 1K PBR & UI icons",
+      "excerpt_en": "Hey everyone, Over the past few weeks I’ve been putting together a big library of 3D packs, PBR materials, and UI icons on the Creator Store, and I decided to release a free starter pack for almost every theme I made so people can just grab them and use them right away without…",
+      "score": 8.5,
       "tags": [
         "monetization"
-      ],
-      "engagement": {
-        "likes": 7,
-        "replies": 10,
-        "views": 149
-      },
-      "first_seen": "2026-11-27T21:27:40.705Z"
-    },
-    {
-      "id": "devforum:5008198",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198",
-      "author": "flamingofan312903",
-      "date": "2026-11-28T21:34:52.707Z",
-      "title": "Unable to Enable Rewarded VIdeo Ads",
-      "excerpt_en": "Hi, I’m trying to enable rewarded video ads for my game but every time I toggle the serve button and press save, I get the error “Something went wrong when trying to save your settings. Please try again later.” This persists throughout every game that is eligible, so it’s not…",
-      "score": 6.8,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 4,
-        "replies": 4,
-        "views": 42
-      },
-      "first_seen": "2026-11-29T07:40:10.179Z"
-    },
-    {
-      "id": "devforum:5003896",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/8-of-18-new-players-never-clicked-the-first-tutorial-step-what-would-you-change/5003896",
-      "author": "Gerane969",
-      "date": "2026-11-25T01:17:27.801Z",
-      "title": "8 of 18 new players never clicked the first tutorial step. What would you change?",
-      "excerpt_en": "Hi everyone, I’m working on Sunny Farm: Grow, Sell & Relax, a small, calm farming game. You plant and water crops, sell them at your own market stall and later keep a few animals. What I want to achieve: a first minute where new players know what to do without having to think…",
-      "score": 6.4,
-      "tags": [
-        "numbers"
       ],
       "engagement": {
         "likes": 2,
-        "replies": 3,
-        "views": 110
+        "replies": 0,
+        "views": 124
       },
-      "first_seen": "2026-11-26T08:32:53.983Z"
+      "first_seen": "2026-11-29T20:40:28.728Z"
     }
   ]
 }
