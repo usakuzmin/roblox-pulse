@@ -1,34 +1,33 @@
 {
-  "generated_at": "2026-11-28T20:15:26.075Z",
+  "generated_at": "2026-11-29T07:40:10.231Z",
   "from_files": [
-    "2026-11-25.json",
     "2026-11-26.json",
     "2026-11-27.json",
-    "2026-11-28.json"
+    "2026-11-28.json",
+    "2026-11-29.json"
   ],
   "items": [
     {
-      "id": "devforum:5003970",
+      "id": "devforum:5008229",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/thumbnail-personalization-gives-new-thumbnails-1-of-impressions-each-and-qptr-is-017-while-my-ad-ctr-is-above-5/5003970",
-      "author": "GooseGlitch",
-      "date": "2026-11-25T03:05:06.577Z",
-      "title": "Thumbnail personalization gives new thumbnails ~1% of impressions each, and QPTR is 0.17% while my ad CTR is above 5%",
-      "excerpt_en": "I have several thumbnails active with personalization on. Two things on the Thumbnails page don’t make sense to me. The numbers (Nov 17 - 24) Thumbnail Impressions Qualified Plays QPTR Old one 5,215,499 8,909 0.17% New A 79,851 93 0.12% New B 63,037 73 0.12% New C 75,499 78…",
-      "score": 28.2,
+      "url": "https://devforum.roblox.com/t/let-creators-apply-the-unrecovered-balance-of-an-items-publishing-advance-to-a-new-item-more-items-more-sales-more-marketplace-revenue/5008229",
+      "author": "fazberfreddy",
+      "date": "2026-11-28T21:59:03.834Z",
+      "title": "Let creators apply the unrecovered balance of an item's publishing advance to a new item: more items, more sales, more Marketplace revenue",
+      "excerpt_en": "As a UGC creator in a region where 1,000 Robux costs about 3.7% of a monthly minimum wage (Brazil), it is currently too hard to keep publishing, because the publishing advance stays locked in each item until that item sells enough to repay it. I have 23 items today and could…",
+      "score": 20.3,
       "tags": [
-        "metrics",
+        "revenue",
         "ads",
-        "marketing",
-        "discovery",
-        "story"
+        "monetization",
+        "numbers"
       ],
       "engagement": {
         "likes": 1,
-        "replies": 0,
-        "views": 16
+        "replies": 1,
+        "views": 38
       },
-      "first_seen": "2026-11-25T08:47:37.955Z"
+      "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
       "id": "devforum:5005723",
@@ -75,25 +74,45 @@
       "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
-      "id": "devforum:5004354",
+      "id": "devforum:5008674",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/marketing-advice-needed-ad-sponsors-with-10-ctr-50-play-to-click-ratio-and-yet-many-people-left-before-even-entering-the-tutorial/5004354",
-      "author": "Konethorix",
-      "date": "2026-11-25T13:55:20.740Z",
-      "title": "MARKETING ADVICE NEEDED: Ad sponsors with 10%+ CTR, 50% play to click ratio, and yet many people left before even entering the tutorial",
-      "excerpt_en": "My game’s genre is a fighting + sandbox game, it’s an odd mix yes. But it has proven to work well, and my vision told me its the type of game that is bound to become a hit (it used to have hundreds of CCU from home recommendations in the early release days in March-April): //…",
-      "score": 15.8,
+      "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
+      "author": "shreyan0906",
+      "date": "2026-11-29T07:19:59.195Z",
+      "title": "Improved Group Payout and Transaction Management for Roblox Developers",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to automate group payouts and monitor group transactions through officially supported APIs. Developers who manage Roblox groups, development teams, and compensation systems need reliable ways to distribute Robux to members and…",
+      "score": 13.8,
       "tags": [
-        "metrics",
-        "marketing",
-        "discovery"
+        "revenue",
+        "story",
+        "studio"
       ],
       "engagement": {
         "likes": 0,
         "replies": 0,
-        "views": 31
+        "views": 3
       },
-      "first_seen": "2026-11-25T21:49:42.690Z"
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5008603",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603",
+      "author": "keppekicamp",
+      "date": "2026-11-29T05:53:04.239Z",
+      "title": "Legendary Weapon RNG — a hack-and-slash where weapons drop from enemies, not gacha [Solo Dev]",
+      "excerpt_en": "Legendary Weapon RNG is a free-to-play Roblox RPG made by a solo developer. You fight through areas full of enemies, and the weapons those enemies drop become your arsenal. If you want a stronger weapon, you go and take it from something stronger. How it plays 1. Fight — Battle…",
+      "score": 11.1,
+      "tags": [
+        "marketing",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 22
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
       "id": "devforum:5008054",
@@ -135,6 +154,25 @@
       "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
+      "id": "devforum:5008411",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
+      "author": "Naviworx",
+      "date": "2026-11-29T01:22:20.972Z",
+      "title": "Creator Store Pending Revenue dropped without refund and did not move to Available Balance",
+      "excerpt_en": "On November 28, my Creator Store Pending Revenue went down alot.. Available Balance stayed the same, and there were no refunds, chargebacks, or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow…",
+      "score": 9.8,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
       "id": "devforum:5006208",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/need-feedback-for-new-game-with-low-stats/5006208",
@@ -153,26 +191,6 @@
         "views": 25
       },
       "first_seen": "2026-11-27T08:45:30.912Z"
-    },
-    {
-      "id": "devforum:5004584",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/need-overall-feedback-for-naval-game/5004584",
-      "author": "computerwiz9",
-      "date": "2026-11-25T18:16:27.228Z",
-      "title": "Need Overall Feedback for Naval Game",
-      "excerpt_en": "Hello! I am working on a pirate-themed naval game, in which the primary goal is to gather resources and upgrade to larger and stronger ships. You can explore islands for treasure. I am planning to add more in the future, with different types of resources to create more exotic…",
-      "score": 9.2,
-      "tags": [
-        "metrics",
-        "ads"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 17
-      },
-      "first_seen": "2026-11-25T21:49:42.690Z"
     },
     {
       "id": "devforum:5005427",
@@ -248,24 +266,23 @@
       "first_seen": "2026-11-27T21:27:40.705Z"
     },
     {
-      "id": "devforum:5004618",
+      "id": "devforum:5008198",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/feedbacks-on-a-drill-game/5004618",
-      "author": "SupremeViande",
-      "date": "2026-11-25T18:52:02.798Z",
-      "title": "Feedbacks on a drill game?",
-      "excerpt_en": "Hey all, I’ve been working for that game for about 7 months now (took a few breaks), and I’ve been constantly asking myself what to add, change, remove to make a game that people wanna play, stay and come back. I updated the game like 3 days ago and created ads again (12 credits…",
-      "score": 7.7,
+      "url": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198",
+      "author": "flamingofan312903",
+      "date": "2026-11-28T21:34:52.707Z",
+      "title": "Unable to Enable Rewarded VIdeo Ads",
+      "excerpt_en": "Hi, I’m trying to enable rewarded video ads for my game but every time I toggle the serve button and press save, I get the error “Something went wrong when trying to save your settings. Please try again later.” This persists throughout every game that is eligible, so it’s not…",
+      "score": 6.8,
       "tags": [
-        "discovery",
-        "numbers"
+        "monetization"
       ],
       "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 16
+        "likes": 4,
+        "replies": 4,
+        "views": 42
       },
-      "first_seen": "2026-11-25T21:49:42.690Z"
+      "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
       "id": "devforum:5003896",
@@ -285,23 +302,6 @@
         "views": 110
       },
       "first_seen": "2026-11-26T08:32:53.983Z"
-    },
-    {
-      "id": "devforum:4999042",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roblox-can%E2%80%99t-do-vhs-post-processing-so-i-made-my-own-renderer-backrooms-tape-037/4999042",
-      "author": "RobloxTim2001",
-      "date": "2026-11-21T15:45:26.209Z",
-      "title": "Roblox can’t do VHS post-processing, so I made my own renderer | Backrooms Tape 037",
-      "excerpt_en": "It’s well known that achieving something that mimics the feeling of found footage is hard . Many games made in Unity and Unreal Engine struggle to get that handheld and VHS effect just right. If you wanted to make a found footage backrooms game on Roblox, well, tough luck…",
-      "score": 6.3,
-      "tags": [],
-      "engagement": {
-        "likes": 33,
-        "replies": 8,
-        "views": 422
-      },
-      "first_seen": "2026-11-28T08:00:19.578Z"
     }
   ]
 }

@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-11-29T07:40:10.179Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 98209
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90224
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 5,
+      "ms": 1559
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 117
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 1052
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5008229",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/let-creators-apply-the-unrecovered-balance-of-an-items-publishing-advance-to-a-new-item-more-items-more-sales-more-marketplace-revenue/5008229",
+      "author": "fazberfreddy",
+      "date": "2026-11-28T21:59:03.834Z",
+      "title": "Let creators apply the unrecovered balance of an item's publishing advance to a new item: more items, more sales, more Marketplace revenue",
+      "excerpt_en": "As a UGC creator in a region where 1,000 Robux costs about 3.7% of a monthly minimum wage (Brazil), it is currently too hard to keep publishing, because the publishing advance stays locked in each item until that item sells enough to repay it. I have 23 items today and could…",
+      "score": 20.3,
+      "tags": [
+        "revenue",
+        "ads",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 38
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5008674",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
+      "author": "shreyan0906",
+      "date": "2026-11-29T07:19:59.195Z",
+      "title": "Improved Group Payout and Transaction Management for Roblox Developers",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to automate group payouts and monitor group transactions through officially supported APIs. Developers who manage Roblox groups, development teams, and compensation systems need reliable ways to distribute Robux to members and…",
+      "score": 13.8,
+      "tags": [
+        "revenue",
+        "story",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 3
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5008603",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603",
+      "author": "keppekicamp",
+      "date": "2026-11-29T05:53:04.239Z",
+      "title": "Legendary Weapon RNG — a hack-and-slash where weapons drop from enemies, not gacha [Solo Dev]",
+      "excerpt_en": "Legendary Weapon RNG is a free-to-play Roblox RPG made by a solo developer. You fight through areas full of enemies, and the weapons those enemies drop become your arsenal. If you want a stronger weapon, you go and take it from something stronger. How it plays 1. Fight — Battle…",
+      "score": 11.1,
+      "tags": [
+        "marketing",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 22
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5008411",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
+      "author": "Naviworx",
+      "date": "2026-11-29T01:22:20.972Z",
+      "title": "Creator Store Pending Revenue dropped without refund and did not move to Available Balance",
+      "excerpt_en": "On November 28, my Creator Store Pending Revenue went down alot.. Available Balance stayed the same, and there were no refunds, chargebacks, or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow…",
+      "score": 9.8,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    },
+    {
+      "id": "devforum:5008198",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/unable-to-enable-rewarded-video-ads/5008198",
+      "author": "flamingofan312903",
+      "date": "2026-11-28T21:34:52.707Z",
+      "title": "Unable to Enable Rewarded VIdeo Ads",
+      "excerpt_en": "Hi, I’m trying to enable rewarded video ads for my game but every time I toggle the serve button and press save, I get the error “Something went wrong when trying to save your settings. Please try again later.” This persists throughout every game that is eligible, so it’s not…",
+      "score": 6.8,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 4,
+        "views": 42
+      },
+      "first_seen": "2026-11-29T07:40:10.179Z"
+    }
+  ]
+}
