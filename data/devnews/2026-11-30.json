@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-11-30T08:37:26.225Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 98111
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 30109
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 7,
+      "ms": 3687
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 129
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 241
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5009405",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/dahlia-session-replay-for-roblox/5009405",
+      "author": "Bestspyboy",
+      "date": "2026-11-29T21:31:08.890Z",
+      "title": "Dahlia | Session replay for Roblox",
+      "excerpt_en": "DahliaBanner 1394×314 16.8 KB Dahlia | Session replay for Roblox Integrated recording for analytics, moderation or gameplay, set up in under a minute ⠀ ⠀ image 1920×984 399 KB What is Dahlia? For each player in any given server, Dahlia records their movement and behavior, and…",
+      "score": 8.1,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 9,
+        "replies": 1,
+        "views": 185
+      },
+      "first_seen": "2026-11-30T08:37:26.225Z"
+    },
+    {
+      "id": "devforum:5009181",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/exploiters-start-playing-loud-music-on-the-server/5009181",
+      "author": "sichororos",
+      "date": "2026-11-29T17:47:25.160Z",
+      "title": "Exploiters start playing loud music on the server",
+      "excerpt_en": "My game has been constantly attacked by an exploiter/exploiters who somehow start playing loud music on the server for all players. They only need to be in the game for 3 seconds to do this, so it’s impossible to ban them, and even if I ban them, the alt-account ban somehow…",
+      "score": 3.6,
+      "tags": [],
+      "engagement": {
+        "likes": 12,
+        "replies": 1,
+        "views": 63
+      },
+      "first_seen": "2026-11-30T08:37:26.225Z"
+    },
+    {
+      "id": "devforum:5009585",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/should-carrying-bricks-in-a-co-op-building-game-ever-cost-you-bricks/5009585",
+      "author": "Gerane969",
+      "date": "2026-11-30T00:59:37.305Z",
+      "title": "Should carrying bricks in a co-op building game ever cost you bricks?",
+      "excerpt_en": "Hi! I just opened a small co-op building game. Everyone on a server digs clay, presses it into bricks and carries them to one shared monument, which grows layer by layer. Every finished layer pays all its builders, and a finished monument pays everyone who helped. Here’s what I…",
+      "score": 3.4,
+      "tags": [],
+      "engagement": {
+        "likes": 2,
+        "replies": 4,
+        "views": 59
+      },
+      "first_seen": "2026-11-30T08:37:26.225Z"
+    }
+  ]
+}

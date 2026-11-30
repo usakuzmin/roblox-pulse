@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T20:40:28.787Z",
+  "generated_at": "2026-11-30T08:37:26.282Z",
   "from_files": [
-    "2026-11-26.json",
     "2026-11-27.json",
     "2026-11-28.json",
-    "2026-11-29.json"
+    "2026-11-29.json",
+    "2026-11-30.json"
   ],
   "items": [
     {
@@ -28,29 +28,6 @@
         "views": 38
       },
       "first_seen": "2026-11-29T07:40:10.179Z"
-    },
-    {
-      "id": "devforum:5005723",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/game-stuck-with-almost-no-home-recs-after-being-private-for-8-months-is-that-a-thing/5005723",
-      "author": "Exnivo",
-      "date": "2026-11-26T19:34:14.754Z",
-      "title": "Game stuck with almost no home recs after being private for 8 months, is that a thing?",
-      "excerpt_en": "hey all, bit of a weird one my game The Frog Reads Your Mind (20q style, a frog tries to guess what you’re thinking) randomly blew up around march, like 1k ccu out of nowhere. problem was my backend back then was an external api on a tiny vps and it just died. rounds failing…",
-      "score": 18.9,
-      "tags": [
-        "metrics",
-        "ads",
-        "discovery",
-        "studio",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 3,
-        "replies": 1,
-        "views": 34
-      },
-      "first_seen": "2026-11-26T21:43:04.520Z"
     },
     {
       "id": "devforum:5007467",
@@ -253,25 +230,6 @@
       "first_seen": "2026-11-27T08:45:30.912Z"
     },
     {
-      "id": "devforum:5005427",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/requesting-roblox-staff-assistance-roblox-support-has-failed-to-resolve-my-ownership-dispute/5005427",
-      "author": "1R_GT",
-      "date": "2026-11-26T13:40:50.957Z",
-      "title": "Requesting Roblox Staff Assistance: Roblox Support Has Failed to Resolve My Ownership Dispute",
-      "excerpt_en": "Hello Roblox Staff and Developers, Sorry if this isn’t the appropriate place to post this, as I understand that account recovery issues should normally be handled through Roblox Support. However, I’ve already made multiple attempts to recover my account, but I’ve been stuck in…",
-      "score": 9,
-      "tags": [
-        "story"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 67
-      },
-      "first_seen": "2026-11-26T21:43:04.520Z"
-    },
-    {
       "id": "devforum:5008069",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069",
@@ -308,6 +266,44 @@
         "views": 124
       },
       "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
+      "id": "devforum:5009405",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/dahlia-session-replay-for-roblox/5009405",
+      "author": "Bestspyboy",
+      "date": "2026-11-29T21:31:08.890Z",
+      "title": "Dahlia | Session replay for Roblox",
+      "excerpt_en": "DahliaBanner 1394×314 16.8 KB Dahlia | Session replay for Roblox Integrated recording for analytics, moderation or gameplay, set up in under a minute ⠀ ⠀ image 1920×984 399 KB What is Dahlia? For each player in any given server, Dahlia records their movement and behavior, and…",
+      "score": 8.1,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 9,
+        "replies": 1,
+        "views": 185
+      },
+      "first_seen": "2026-11-30T08:37:26.225Z"
+    },
+    {
+      "id": "devforum:5003561",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/an-in-game-luau-ide-with-a-sandbox-for-player-code/5003561",
+      "author": "ParadoxSoftwork",
+      "date": "2026-11-24T20:26:24.669Z",
+      "title": "An in-game Luau IDE with a sandbox for player code",
+      "excerpt_en": "(Basically a 3 years long project) Back in 2023 or 2024 (I honestly don’t remember which) I tried to make an in-game IDE for Roblox. I got some of it working: basic highlighting using boatbomber’s module, and some intellisense that was pretty terrible. I ended up giving up on…",
+      "score": 8,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 10,
+        "views": 149
+      },
+      "first_seen": "2026-11-27T21:27:40.705Z"
     }
   ]
 }
