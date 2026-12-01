@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T08:37:26.282Z",
+  "generated_at": "2026-12-01T02:27:06.830Z",
   "from_files": [
-    "2026-11-27.json",
     "2026-11-28.json",
     "2026-11-29.json",
-    "2026-11-30.json"
+    "2026-11-30.json",
+    "2026-12-01.json"
   ],
   "items": [
     {
@@ -51,6 +51,49 @@
       "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
+      "id": "devforum:5010196",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196",
+      "author": "mehmet184",
+      "date": "2026-11-30T17:12:50.298Z",
+      "title": "BeneVocon AI — AI thumbnails, icons and growth advice for Roblox games",
+      "excerpt_en": "Ekran görüntüsü 2026-11-26 081600 1920×1011 704 KB The picture decides the click. If you can’t draw and can’t book a GFX artist for every update, that picture usually ends up being a screenshot with text on it. We’re BeneVocon, a studio that works on Roblox games, and this is…",
+      "score": 17.5,
+      "tags": [
+        "revenue",
+        "ads",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 3,
+        "views": 85
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5010330",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330",
+      "author": "Equartite",
+      "date": "2026-11-30T19:10:52.769Z",
+      "title": "Add 'Total' line to Impressions by thumbnail Graph",
+      "excerpt_en": "The graph on the Thumbnail Personalisation page has lines for each individual thumbnail but not a total line. The graph I am referring to is ' Impressions by thumbnail’ on the thumbnails page. When looking at the graph it can be hard to know if total Home Recommendations are…",
+      "score": 15.8,
+      "tags": [
+        "marketing",
+        "discovery",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 24
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
       "id": "devforum:5008674",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
@@ -91,6 +134,26 @@
         "views": 63
       },
       "first_seen": "2026-11-29T20:40:28.728Z"
+    },
+    {
+      "id": "devforum:5010389",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
+      "author": "nowflybird",
+      "date": "2026-11-30T20:10:50.196Z",
+      "title": "Why is everyone leaving so quickly?",
+      "excerpt_en": "Hello everyone. I just released my game PROPHECY and started running sponsored ads. Basically my funnels are showing 50% of players are leaving before they get their first kill, and I’m not sure why. No one joining from ad’s is becoming a daily player and my D1 retention is 0%…",
+      "score": 11.2,
+      "tags": [
+        "metrics",
+        "ads"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 2,
+        "views": 146
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
     },
     {
       "id": "devforum:5008603",
@@ -172,6 +235,22 @@
       "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
+      "id": "medium:https://medium.com/p/e31548211838",
+      "source": "medium",
+      "url": "https://medium.com/@jackjill7659/roblox-marketing-agency-us-guide-metrics-ops-fit-e31548211838?source=rss------roblox_development-5",
+      "author": "Jack jill",
+      "date": "2026-11-30T10:05:32.000Z",
+      "title": "Roblox Marketing Agency US Guide: Metrics, Ops & Fit",
+      "excerpt_en": "Evaluate any Roblox marketing agency US brands consider by looking at campaign metrics, live ops readiness, and studio fit before signing… Continue reading on Medium »",
+      "score": 10,
+      "tags": [
+        "analyst",
+        "marketing"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
       "id": "devforum:5008411",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
@@ -210,100 +289,23 @@
       "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
-      "id": "devforum:5006208",
+      "id": "devforum:5010158",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/need-feedback-for-new-game-with-low-stats/5006208",
-      "author": "CrEtheley",
-      "date": "2026-11-27T05:29:03.269Z",
-      "title": "Need feedback for new game with low stats",
-      "excerpt_en": "Hi everyone, this is my first post on the DevForum. I’m looking for some brutally honest feedback on my game, Survival Maze. The game’s average playtime is currently around 3.6 minutes, which is very disappointing for me. However, what I don’t understand is that the game has an…",
-      "score": 9.3,
-      "tags": [
-        "metrics",
-        "discovery"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 25
-      },
-      "first_seen": "2026-11-27T08:45:30.912Z"
-    },
-    {
-      "id": "devforum:5008069",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/my-devex-account-showed-a-balance-of-13k-a-few-hours-ago-but-now-it%E2%80%99s-0-is-this-happening-to-anyone-else/5008069",
-      "author": "morcy06",
-      "date": "2026-11-28T19:32:31.841Z",
-      "title": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
-      "excerpt_en": "My DevEx account showed a balance of 13k a few hours ago, but now it’s 0. Is this happening to anyone else?",
-      "score": 9,
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
+      "author": "sheeeeshoooochill",
+      "date": "2026-11-30T16:22:10.297Z",
+      "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
+      "excerpt_en": "On November 29, my Creator Store Pending Revenue went down considerably. Available Balance stayed the same and there were no refunds, chargebacks or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow…",
+      "score": 9.2,
       "tags": [
         "revenue"
       ],
       "engagement": {
         "likes": 0,
         "replies": 0,
-        "views": 11
+        "views": 30
       },
-      "first_seen": "2026-11-28T20:15:26.015Z"
-    },
-    {
-      "id": "devforum:5008647",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/free-21-starter-asset-packs-sculpted-pets-mounts-mechs-gacha-eggs-npcs-1k-pbr-ui-icons/5008647",
-      "author": "Iampopo1701",
-      "date": "2026-11-29T06:42:20.372Z",
-      "title": "(FREE) 21 starter asset packs - sculpted pets, mounts, mechs, gacha eggs, NPCs, 1K PBR & UI icons",
-      "excerpt_en": "Hey everyone, Over the past few weeks I’ve been putting together a big library of 3D packs, PBR materials, and UI icons on the Creator Store, and I decided to release a free starter pack for almost every theme I made so people can just grab them and use them right away without…",
-      "score": 8.5,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 0,
-        "views": 124
-      },
-      "first_seen": "2026-11-29T20:40:28.728Z"
-    },
-    {
-      "id": "devforum:5009405",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/dahlia-session-replay-for-roblox/5009405",
-      "author": "Bestspyboy",
-      "date": "2026-11-29T21:31:08.890Z",
-      "title": "Dahlia | Session replay for Roblox",
-      "excerpt_en": "DahliaBanner 1394×314 16.8 KB Dahlia | Session replay for Roblox Integrated recording for analytics, moderation or gameplay, set up in under a minute ⠀ ⠀ image 1920×984 399 KB What is Dahlia? For each player in any given server, Dahlia records their movement and behavior, and…",
-      "score": 8.1,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 9,
-        "replies": 1,
-        "views": 185
-      },
-      "first_seen": "2026-11-30T08:37:26.225Z"
-    },
-    {
-      "id": "devforum:5003561",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/an-in-game-luau-ide-with-a-sandbox-for-player-code/5003561",
-      "author": "ParadoxSoftwork",
-      "date": "2026-11-24T20:26:24.669Z",
-      "title": "An in-game Luau IDE with a sandbox for player code",
-      "excerpt_en": "(Basically a 3 years long project) Back in 2023 or 2024 (I honestly don’t remember which) I tried to make an in-game IDE for Roblox. I got some of it working: basic highlighting using boatbomber’s module, and some intellisense that was pretty terrible. I ended up giving up on…",
-      "score": 8,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 7,
-        "replies": 10,
-        "views": 149
-      },
-      "first_seen": "2026-11-27T21:27:40.705Z"
+      "first_seen": "2026-12-01T02:27:06.786Z"
     }
   ]
 }

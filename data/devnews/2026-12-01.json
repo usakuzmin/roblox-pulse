@@ -1,0 +1,167 @@
+{
+  "generated_at": "2026-12-01T02:27:06.786Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 97845
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90455
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 9,
+      "ms": 3750
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 174
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 265
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5010196",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196",
+      "author": "mehmet184",
+      "date": "2026-11-30T17:12:50.298Z",
+      "title": "BeneVocon AI — AI thumbnails, icons and growth advice for Roblox games",
+      "excerpt_en": "Ekran görüntüsü 2026-11-26 081600 1920×1011 704 KB The picture decides the click. If you can’t draw and can’t book a GFX artist for every update, that picture usually ends up being a screenshot with text on it. We’re BeneVocon, a studio that works on Roblox games, and this is…",
+      "score": 17.5,
+      "tags": [
+        "revenue",
+        "ads",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 3,
+        "views": 85
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5010330",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330",
+      "author": "Equartite",
+      "date": "2026-11-30T19:10:52.769Z",
+      "title": "Add 'Total' line to Impressions by thumbnail Graph",
+      "excerpt_en": "The graph on the Thumbnail Personalisation page has lines for each individual thumbnail but not a total line. The graph I am referring to is ' Impressions by thumbnail’ on the thumbnails page. When looking at the graph it can be hard to know if total Home Recommendations are…",
+      "score": 15.8,
+      "tags": [
+        "marketing",
+        "discovery",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 24
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5010389",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
+      "author": "nowflybird",
+      "date": "2026-11-30T20:10:50.196Z",
+      "title": "Why is everyone leaving so quickly?",
+      "excerpt_en": "Hello everyone. I just released my game PROPHECY and started running sponsored ads. Basically my funnels are showing 50% of players are leaving before they get their first kill, and I’m not sure why. No one joining from ad’s is becoming a daily player and my D1 retention is 0%…",
+      "score": 11.2,
+      "tags": [
+        "metrics",
+        "ads"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 2,
+        "views": 146
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "medium:https://medium.com/p/e31548211838",
+      "source": "medium",
+      "url": "https://medium.com/@jackjill7659/roblox-marketing-agency-us-guide-metrics-ops-fit-e31548211838?source=rss------roblox_development-5",
+      "author": "Jack jill",
+      "date": "2026-11-30T10:05:32.000Z",
+      "title": "Roblox Marketing Agency US Guide: Metrics, Ops & Fit",
+      "excerpt_en": "Evaluate any Roblox marketing agency US brands consider by looking at campaign metrics, live ops readiness, and studio fit before signing… Continue reading on Medium »",
+      "score": 10,
+      "tags": [
+        "analyst",
+        "marketing"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5010158",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
+      "author": "sheeeeshoooochill",
+      "date": "2026-11-30T16:22:10.297Z",
+      "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
+      "excerpt_en": "On November 29, my Creator Store Pending Revenue went down considerably. Available Balance stayed the same and there were no refunds, chargebacks or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow…",
+      "score": 9.2,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 30
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5009887",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887",
+      "author": "Chipato_BugMaker",
+      "date": "2026-11-30T09:35:38.471Z",
+      "title": "KeepBlox | Player data that survives crashes, outages and rollouts",
+      "excerpt_en": "KeepBlox Player data for Roblox that loses nothing, fails loudly, and never stutters a frame. GitHub · Documentation · Quick start I built it for my own game, maybe it will be useful to someone else. This is not a fork. KeepBlox keeps ProfileStore’s on-disk format and lock…",
+      "score": 7.7,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 2,
+        "views": 144
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5010425",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/transferring-group-ownership-before-verification/5010425",
+      "author": "pl1ushie",
+      "date": "2026-11-30T20:59:55.474Z",
+      "title": "Transferring Group Ownership Before Verification",
+      "excerpt_en": "Hello everyone! I had some questions involving group ownership transfer and verification, since Roblox Support nor official documentation answered my queries sufficiently. I own a group on a separate business account (seainaru) to separate business from my personal account…",
+      "score": 3.6,
+      "tags": [],
+      "engagement": {
+        "likes": 3,
+        "replies": 2,
+        "views": 25
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    }
+  ]
+}
