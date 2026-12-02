@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-02T02:53:55.347Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 102414
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90378
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 5,
+      "ms": 3867
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 184
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 209
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5011239",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239",
+      "author": "sayer80",
+      "date": "2026-12-01T14:41:15.216Z",
+      "title": "Established games with stable retention are losing most Home recommendations since Aug/Sept",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to keep an established game discoverable, even when its retention stays stable. What’s happening Since Aug/Sept, my long-running games lost most of their Home recommendations Avg CCU dropped 55-77% Retention and playtime didn’t…",
+      "score": 20.2,
+      "tags": [
+        "metrics",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 34
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011274",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
+      "author": "Megalodox_Official",
+      "date": "2026-12-01T15:12:35.377Z",
+      "title": "Roblox Creator Dashboard Mobile App",
+      "excerpt_en": "Roblox should introduce a dedicated mobile app for the Creator Dashboard, allowing developers to conveniently monitor experience analytics, concurrent players, retention, revenue, advertising campaigns and other statistics on the go. Considering that Roblox has already developed…",
+      "score": 13.2,
+      "tags": [
+        "revenue",
+        "metrics",
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011378",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378",
+      "author": "Kirill2314dgj",
+      "date": "2026-12-01T17:07:33.425Z",
+      "title": "RoProfile — Free All-in-One Roblox Developer Toolkit",
+      "excerpt_en": "Hey developers! I’d like to introduce RoProfile , a free, all-in-one web toolkit designed for Roblox developers, creators, and the wider Roblox community. My goal is to bring useful Roblox exploration tools and developer calculators together in one accessible place…",
+      "score": 11.4,
+      "tags": [
+        "revenue",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 1,
+        "views": 64
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011848",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/the-fake-gta6-loading-scam-is-back-after-roblox-took-it-down/5011848",
+      "author": "FKJOHNNYEVD",
+      "date": "2026-12-02T02:01:16.932Z",
+      "title": "The fake gta6 loading scam is back after roblox took it down",
+      "excerpt_en": "i genuinely dont understand what roblox moderation is doing anymore. remember that fake gta6 game that got a ton of visits and robux just by showing a fake loading bar and charging people to skip it? and now we got the exact same thing happening again. a fake loading screen, a…",
+      "score": 8.8,
+      "tags": [
+        "revenue",
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 51
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011377",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
+      "author": "C0asterK1ng",
+      "date": "2026-12-01T17:07:21.463Z",
+      "title": "Add a 7-Day Grace Period Before Permanent Account Deletion",
+      "excerpt_en": "As a Roblox developer, it is currently too risky to manage account settings on the Roblox website because the account deletion flow executes an immediate, irreversible wipe with no recovery buffer. Currently, navigating to Settings > Privacy & Content Restrictions > Account…",
+      "score": 8.6,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 3,
+        "views": 93
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5007040",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/extraction-game-devlog/5007040",
+      "author": "LiXuewen35",
+      "date": "2026-11-27T22:29:48.777Z",
+      "title": "Extraction game devlog",
+      "excerpt_en": "Devlog 1 I’ve always wanted to make a story game with action, drama, and originality on Roblox, but I guess I’ve never found the time to do such. While I’m not gonna share the story now, I will show my process in building it! The idea is a futuristic cosmonaut zombie game. I…",
+      "score": 6.2,
+      "tags": [],
+      "engagement": {
+        "likes": 23,
+        "replies": 15,
+        "views": 215
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011667",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667",
+      "author": "JoshSedai",
+      "date": "2026-12-01T23:00:41.333Z",
+      "title": "Web Play Public Beta Now Rolling Out",
+      "excerpt_en": "Hi Creators, Thank you for your bug reports and feedback while Web Play was in Creator Beta! Today, we’re releasing the Public Beta, which will let anyone play any game in Chrome on macOS, Windows, and Android. We’re slowly rolling this out over the next couple months, so not…",
+      "score": 4.4,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 102,
+        "replies": 35,
+        "views": 1276
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011479",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/action-required-avatar-joint-upgrade-on-february-18/5011479",
+      "author": "Homeomorph",
+      "date": "2026-12-01T18:55:27.760Z",
+      "title": "[Action Required] Avatar Joint Upgrade on February 18",
+      "excerpt_en": "Hi Creators, On February 18, 2027, Avatar Joint Upgrade (AJU) will be enabled for all R15 games. The StarterPlayer.AvatarJointUpgrade property will be removed. Games can no longer opt out. The majority of games have already completed this migration, but we’re sharing an advanced…",
+      "score": 3.7,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 96,
+        "replies": 26,
+        "views": 1397
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5008871",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/nov2026-complete-garbage-collector-guide/5008871",
+      "author": "Iaromir2012",
+      "date": "2026-11-29T11:43:02.189Z",
+      "title": "[Nov2026] COMPLETE GARBAGE COLLECTOR GUIDE!",
+      "excerpt_en": "hello everyone again its me longdrives!! sry for not posting for a long time i was busy with making this guide yes the posts will be approximately every week or two. Atleast for now, I’m working on giant optimization project for my portfolio so I’m not sure if I’ll be able to…",
+      "score": 3.1,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 0,
+        "views": 195
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    }
+  ]
+}

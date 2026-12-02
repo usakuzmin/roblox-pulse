@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T02:27:06.830Z",
+  "generated_at": "2026-12-02T02:53:55.389Z",
   "from_files": [
-    "2026-11-28.json",
     "2026-11-29.json",
     "2026-11-30.json",
-    "2026-12-01.json"
+    "2026-12-01.json",
+    "2026-12-02.json"
   ],
   "items": [
     {
@@ -30,25 +30,25 @@
       "first_seen": "2026-11-29T07:40:10.179Z"
     },
     {
-      "id": "devforum:5007467",
+      "id": "devforum:5011239",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/qptr-issue-on-new-game/5007467",
-      "author": "Naco88",
-      "date": "2026-11-28T07:45:13.443Z",
-      "title": "QPTR Issue on new game",
-      "excerpt_en": "Hi all, My game went public on 3 Nov. Through mid-November our Home thumbnails converted really well, but over the last week every thumbnail’s QPTR has fallen to about a third of what it was, including the exact same images that used to win. Day (UTC) Home impressions Qualified…",
-      "score": 18.4,
+      "url": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239",
+      "author": "sayer80",
+      "date": "2026-12-01T14:41:15.216Z",
+      "title": "Established games with stable retention are losing most Home recommendations since Aug/Sept",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to keep an established game discoverable, even when its retention stays stable. What’s happening Since Aug/Sept, my long-running games lost most of their Home recommendations Avg CCU dropped 55-77% Retention and playtime didn’t…",
+      "score": 20.2,
       "tags": [
         "metrics",
-        "marketing",
-        "discovery"
+        "discovery",
+        "numbers"
       ],
       "engagement": {
-        "likes": 3,
-        "replies": 3,
-        "views": 45
+        "likes": 0,
+        "replies": 1,
+        "views": 34
       },
-      "first_seen": "2026-11-28T20:15:26.015Z"
+      "first_seen": "2026-12-02T02:53:55.347Z"
     },
     {
       "id": "devforum:5010196",
@@ -136,6 +136,47 @@
       "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
+      "id": "devforum:5011274",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
+      "author": "Megalodox_Official",
+      "date": "2026-12-01T15:12:35.377Z",
+      "title": "Roblox Creator Dashboard Mobile App",
+      "excerpt_en": "Roblox should introduce a dedicated mobile app for the Creator Dashboard, allowing developers to conveniently monitor experience analytics, concurrent players, retention, revenue, advertising campaigns and other statistics on the go. Considering that Roblox has already developed…",
+      "score": 13.2,
+      "tags": [
+        "revenue",
+        "metrics",
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011378",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378",
+      "author": "Kirill2314dgj",
+      "date": "2026-12-01T17:07:33.425Z",
+      "title": "RoProfile — Free All-in-One Roblox Developer Toolkit",
+      "excerpt_en": "Hey developers! I’d like to introduce RoProfile , a free, all-in-one web toolkit designed for Roblox developers, creators, and the wider Roblox community. My goal is to bring useful Roblox exploration tools and developer calculators together in one accessible place…",
+      "score": 11.4,
+      "tags": [
+        "revenue",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 1,
+        "views": 64
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
       "id": "devforum:5010389",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
@@ -174,45 +215,6 @@
         "views": 22
       },
       "first_seen": "2026-11-29T07:40:10.179Z"
-    },
-    {
-      "id": "devforum:5008054",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/do-sponsored-ads-stop-running-while-the-owners-account-is-suspended/5008054",
-      "author": "Hi12023967",
-      "date": "2026-11-28T19:16:09.580Z",
-      "title": "Do sponsored ads stop running while the owner's account is suspended?",
-      "excerpt_en": "Hi, I own a group game and my account is currently on a short suspension. I have an ad campaign running for the game in Ads Manager. Yesterday the game was doing fine, with over 200 players at its peak, even though I was already suspended. Today it dropped to around 70 to 80…",
-      "score": 11,
-      "tags": [
-        "ads",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 10
-      },
-      "first_seen": "2026-11-28T20:15:26.015Z"
-    },
-    {
-      "id": "devforum:5007654",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/feature-proposal-ai-powered-full-system-builder-build-first-pay-to-unlock-with-robux%D9%A6/5007654",
-      "author": "hwwii9",
-      "date": "2026-11-28T12:29:11.170Z",
-      "title": "Feature Proposal: AI-Powered Full System Builder (Build First, Pay to Unlock with Robux)٦",
-      "excerpt_en": "Summary: I propose an advanced, integrated AI System Builder inside Roblox Studio designed for large-scale game mechanics. While the current Roblox Assistant excels at everyday coding tasks, this tool acts as an on-demand system architect—generating complete, multi-part systems…",
-      "score": 10,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 11,
-        "replies": 7,
-        "views": 87
-      },
-      "first_seen": "2026-11-28T20:15:26.015Z"
     },
     {
       "id": "devforum:5009025",
