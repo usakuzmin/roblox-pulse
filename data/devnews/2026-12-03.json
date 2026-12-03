@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-03T07:41:38.668Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 102724
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90566
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 6,
+      "ms": 4243
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 379
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 246
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5012637",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/introducing-plus-days-december-3-7/5012637",
+      "author": "runlola_run24",
+      "date": "2026-12-02T20:59:05.817Z",
+      "title": "Introducing Plus Days: December 3-7",
+      "excerpt_en": "Hi Creators, Starting December 3 through December 7, 2026, we’re launching our first Plus Days event to give all players access to Roblox Plus benefits, including 10% off purchases made with Robux across your games and Marketplace items. Free Plus users count as Plus subscribers…",
+      "score": 18.8,
+      "tags": [
+        "revenue",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 93,
+        "replies": 13,
+        "views": 1862
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "devforum:5012799",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
+      "author": "LuckyRainGG",
+      "date": "2026-12-02T23:50:34.809Z",
+      "title": "Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals",
+      "excerpt_en": "Hi Creators, As shared at RDC 2026 , we want to empower you with all the tools that you need to build expansive and diverse worlds without limits. Today, we’re adding a new wave of improvements to our Terrain Early Access Program, including: Signed Distance Fields (SDF), Virtual…",
+      "score": 4.9,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 215,
+        "replies": 25,
+        "views": 1706
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "devforum:5013154",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/stop-putting-rare-offsale-accessories-onsale-just-make-them-limited/5013154",
+      "author": "EmperorDitto",
+      "date": "2026-12-03T07:04:28.915Z",
+      "title": "Stop putting rare offsale accessories onsale - just make them limited",
+      "excerpt_en": "Just over 2 years ago in 2024, Roblox re-released the “ Tix Bling ” accessory, which was originally only available during the 2016 Tixpalooza event for the price of 250,000 tix (equivalent to around 30k robux) and originally only sold 79 times - making it very rare. However…",
+      "score": 4.8,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+      "author": null,
+      "date": "2026-12-02T11:26:00.000Z",
+      "title": "Roblox begins public beta for browser-based game access on Chrome",
+      "excerpt_en": "Roblox has begun releasing a public beta of a technology that lets users with an account play games through Chrome browsers on desktop and Android without downloading the app. The company said users will be able to click a link to launch Roblox games directly in their browser…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027/",
+      "author": null,
+      "date": "2026-12-02T09:30:00.000Z",
+      "title": "Jagex, Roblox, Square Enix, Starbreeze, Unity and more to speak at PGC London 2027",
+      "excerpt_en": "The biggest Pocket Gamer Connects of the year introduces 2027 with the return of PGC London on January 18th and 19th. As well as unlimited use of the online networking platform (going live later this month), a range of curated networking opportunities Connect you with the key…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "devforum:5012645",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/tens-of-thousands-of-new-songs-for-your-games/5012645",
+      "author": "BeastieYeahs",
+      "date": "2026-12-02T21:06:19.981Z",
+      "title": "Tens of Thousands of New Songs for Your Games",
+      "excerpt_en": "Hi Creators, We’re adding music from two new partners to the Creator Store: Symphonic Distribution and Epidemic Sound. You will have access to tens of thousands of tracks to choose from, including independent artists from around the world and production music made for video and…",
+      "score": 3.6,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 82,
+        "replies": 13,
+        "views": 1398
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "devforum:5012345",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/shared-mining-game-should-the-layer-bonus-go-to-the-last-hit-or-to-whoever-did-the-most-work/5012345",
+      "author": "Gerane969",
+      "date": "2026-12-02T15:49:29.128Z",
+      "title": "Shared mining game: should the layer bonus go to the last hit, or to whoever did the most work?",
+      "excerpt_en": "I’m working on a small co-op mining game where everyone on the server digs the same giant mountain together, one layer at a time. Here’s how rewards work right now: Every hit gives you ore for your bag, based on the damage you deal. So players who dig more already earn more…",
+      "score": 3.3,
+      "tags": [],
+      "engagement": {
+        "likes": 3,
+        "replies": 6,
+        "views": 54
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    }
+  ]
+}

@@ -1,34 +1,12 @@
 {
-  "generated_at": "2026-12-02T02:53:55.389Z",
+  "generated_at": "2026-12-03T07:41:38.724Z",
   "from_files": [
-    "2026-11-29.json",
     "2026-11-30.json",
     "2026-12-01.json",
-    "2026-12-02.json"
+    "2026-12-02.json",
+    "2026-12-03.json"
   ],
   "items": [
-    {
-      "id": "devforum:5008229",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/let-creators-apply-the-unrecovered-balance-of-an-items-publishing-advance-to-a-new-item-more-items-more-sales-more-marketplace-revenue/5008229",
-      "author": "fazberfreddy",
-      "date": "2026-11-28T21:59:03.834Z",
-      "title": "Let creators apply the unrecovered balance of an item's publishing advance to a new item: more items, more sales, more Marketplace revenue",
-      "excerpt_en": "As a UGC creator in a region where 1,000 Robux costs about 3.7% of a monthly minimum wage (Brazil), it is currently too hard to keep publishing, because the publishing advance stays locked in each item until that item sells enough to repay it. I have 23 items today and could…",
-      "score": 20.3,
-      "tags": [
-        "revenue",
-        "ads",
-        "monetization",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 38
-      },
-      "first_seen": "2026-11-29T07:40:10.179Z"
-    },
     {
       "id": "devforum:5011239",
       "source": "devforum",
@@ -49,6 +27,27 @@
         "views": 34
       },
       "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5012637",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/introducing-plus-days-december-3-7/5012637",
+      "author": "runlola_run24",
+      "date": "2026-12-02T20:59:05.817Z",
+      "title": "Introducing Plus Days: December 3-7",
+      "excerpt_en": "Hi Creators, Starting December 3 through December 7, 2026, we’re launching our first Plus Days event to give all players access to Roblox Plus benefits, including 10% off purchases made with Robux across your games and Marketplace items. Free Plus users count as Plus subscribers…",
+      "score": 18.8,
+      "tags": [
+        "revenue",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 93,
+        "replies": 13,
+        "views": 1862
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
     },
     {
       "id": "devforum:5010196",
@@ -92,48 +91,6 @@
         "views": 24
       },
       "first_seen": "2026-12-01T02:27:06.786Z"
-    },
-    {
-      "id": "devforum:5008674",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/improved-group-payout-and-transaction-management-for-roblox-developers/5008674",
-      "author": "shreyan0906",
-      "date": "2026-11-29T07:19:59.195Z",
-      "title": "Improved Group Payout and Transaction Management for Roblox Developers",
-      "excerpt_en": "As a Roblox developer, it is currently too hard to automate group payouts and monitor group transactions through officially supported APIs. Developers who manage Roblox groups, development teams, and compensation systems need reliable ways to distribute Robux to members and…",
-      "score": 13.8,
-      "tags": [
-        "revenue",
-        "story",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 3
-      },
-      "first_seen": "2026-11-29T07:40:10.179Z"
-    },
-    {
-      "id": "devforum:5009067",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/hextic-stats-free-roblox-statistics-site/5009067",
-      "author": "FeudalDiana",
-      "date": "2026-11-29T15:48:21.391Z",
-      "title": "Hextic Stats - Free Roblox Statistics Site",
-      "excerpt_en": "Hextic Stats 1200×630 133 KB Hextic Stats What is Hextic Stats? Hextic Stats is a free site that tracks 4,500+ Roblox games every 10 minutes. You get live player counts, history, rankings, genre comparisons and estimated earnings without needing to login. How the earnings…",
-      "score": 13.6,
-      "tags": [
-        "revenue",
-        "monetization",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 3,
-        "replies": 0,
-        "views": 63
-      },
-      "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
       "id": "devforum:5011274",
@@ -197,46 +154,6 @@
       "first_seen": "2026-12-01T02:27:06.786Z"
     },
     {
-      "id": "devforum:5008603",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/legendary-weapon-rng-%E2%80%94-a-hack-and-slash-where-weapons-drop-from-enemies-not-gacha-solo-dev/5008603",
-      "author": "keppekicamp",
-      "date": "2026-11-29T05:53:04.239Z",
-      "title": "Legendary Weapon RNG — a hack-and-slash where weapons drop from enemies, not gacha [Solo Dev]",
-      "excerpt_en": "Legendary Weapon RNG is a free-to-play Roblox RPG made by a solo developer. You fight through areas full of enemies, and the weapons those enemies drop become your arsenal. If you want a stronger weapon, you go and take it from something stronger. How it plays 1. Fight — Battle…",
-      "score": 11.1,
-      "tags": [
-        "marketing",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 0,
-        "views": 22
-      },
-      "first_seen": "2026-11-29T07:40:10.179Z"
-    },
-    {
-      "id": "devforum:5009025",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/is-it-fine-to-say-stuff-like-join-the-discord-server-for-codes/5009025",
-      "author": "KingOfTheMeeps",
-      "date": "2026-11-29T15:00:55.060Z",
-      "title": "Is it fine to say stuff like 'Join the Discord server for codes?'",
-      "excerpt_en": "Despite having a game of around 200 CCU, I don’t have many people in my discord server since I only recently made it. I want to get people in the server since it’s a lot easier to announce stuff and talk with the community etc. The best way to get people in the server would be…",
-      "score": 10,
-      "tags": [
-        "metrics",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 3,
-        "replies": 1,
-        "views": 41
-      },
-      "first_seen": "2026-11-29T20:40:28.728Z"
-    },
-    {
       "id": "medium:https://medium.com/p/e31548211838",
       "source": "medium",
       "url": "https://medium.com/@jackjill7659/roblox-marketing-agency-us-guide-metrics-ops-fit-e31548211838?source=rss------roblox_development-5",
@@ -251,44 +168,6 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-01T02:27:06.786Z"
-    },
-    {
-      "id": "devforum:5008411",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-dropped-without-refund-and-did-not-move-to-available-balance/5008411",
-      "author": "Naviworx",
-      "date": "2026-11-29T01:22:20.972Z",
-      "title": "Creator Store Pending Revenue dropped without refund and did not move to Available Balance",
-      "excerpt_en": "On November 28, my Creator Store Pending Revenue went down alot.. Available Balance stayed the same, and there were no refunds, chargebacks, or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow…",
-      "score": 9.8,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 19
-      },
-      "first_seen": "2026-11-29T07:40:10.179Z"
-    },
-    {
-      "id": "devforum:5009300",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/devex-eligibility-after-3-day-suspension/5009300",
-      "author": "greengamer1140",
-      "date": "2026-11-29T19:48:37.445Z",
-      "title": "DevEx eligibility after 3 day suspension",
-      "excerpt_en": "So I woke up to my account being suspended for violent content and gore, this was the asset in question: image 243×256 88.3 KB I have sent an appeal to overturn this decision but with Roblox’s moderation system I doubt it will do anything. Will this affect my devex eligibility…",
-      "score": 9.7,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 15
-      },
-      "first_seen": "2026-11-29T20:40:28.728Z"
     },
     {
       "id": "devforum:5010158",
@@ -308,6 +187,119 @@
         "views": 30
       },
       "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5011848",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/the-fake-gta6-loading-scam-is-back-after-roblox-took-it-down/5011848",
+      "author": "FKJOHNNYEVD",
+      "date": "2026-12-02T02:01:16.932Z",
+      "title": "The fake gta6 loading scam is back after roblox took it down",
+      "excerpt_en": "i genuinely dont understand what roblox moderation is doing anymore. remember that fake gta6 game that got a ton of visits and robux just by showing a fake loading bar and charging people to skip it? and now we got the exact same thing happening again. a fake loading screen, a…",
+      "score": 8.8,
+      "tags": [
+        "revenue",
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 51
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5011377",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
+      "author": "C0asterK1ng",
+      "date": "2026-12-01T17:07:21.463Z",
+      "title": "Add a 7-Day Grace Period Before Permanent Account Deletion",
+      "excerpt_en": "As a Roblox developer, it is currently too risky to manage account settings on the Roblox website because the account deletion flow executes an immediate, irreversible wipe with no recovery buffer. Currently, navigating to Settings > Privacy & Content Restrictions > Account…",
+      "score": 8.6,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 3,
+        "views": 93
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5009405",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/dahlia-session-replay-for-roblox/5009405",
+      "author": "Bestspyboy",
+      "date": "2026-11-29T21:31:08.890Z",
+      "title": "Dahlia | Session replay for Roblox",
+      "excerpt_en": "DahliaBanner 1394×314 16.8 KB Dahlia | Session replay for Roblox Integrated recording for analytics, moderation or gameplay, set up in under a minute ⠀ ⠀ image 1920×984 399 KB What is Dahlia? For each player in any given server, Dahlia records their movement and behavior, and…",
+      "score": 8.1,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 9,
+        "replies": 1,
+        "views": 185
+      },
+      "first_seen": "2026-11-30T08:37:26.225Z"
+    },
+    {
+      "id": "devforum:5009887",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/keepblox-player-data-that-survives-crashes-outages-and-rollouts/5009887",
+      "author": "Chipato_BugMaker",
+      "date": "2026-11-30T09:35:38.471Z",
+      "title": "KeepBlox | Player data that survives crashes, outages and rollouts",
+      "excerpt_en": "KeepBlox Player data for Roblox that loses nothing, fails loudly, and never stutters a frame. GitHub · Documentation · Quick start I built it for my own game, maybe it will be useful to someone else. This is not a fork. KeepBlox keeps ProfileStore’s on-disk format and lock…",
+      "score": 7.7,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 2,
+        "views": 144
+      },
+      "first_seen": "2026-12-01T02:27:06.786Z"
+    },
+    {
+      "id": "devforum:5007040",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/extraction-game-devlog/5007040",
+      "author": "LiXuewen35",
+      "date": "2026-11-27T22:29:48.777Z",
+      "title": "Extraction game devlog",
+      "excerpt_en": "Devlog 1 I’ve always wanted to make a story game with action, drama, and originality on Roblox, but I guess I’ve never found the time to do such. While I’m not gonna share the story now, I will show my process in building it! The idea is a futuristic cosmonaut zombie game. I…",
+      "score": 6.2,
+      "tags": [],
+      "engagement": {
+        "likes": 23,
+        "replies": 15,
+        "views": 215
+      },
+      "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5012799",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
+      "author": "LuckyRainGG",
+      "date": "2026-12-02T23:50:34.809Z",
+      "title": "Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals",
+      "excerpt_en": "Hi Creators, As shared at RDC 2026 , we want to empower you with all the tools that you need to build expansive and diverse worlds without limits. Today, we’re adding a new wave of improvements to our Terrain Early Access Program, including: Signed Distance Fields (SDF), Virtual…",
+      "score": 4.9,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 215,
+        "replies": 25,
+        "views": 1706
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
     }
   ]
 }
