@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:02:44.364Z",
+  "generated_at": "2026-12-04T20:59:57.233Z",
   "from_files": [
     "2026-12-01.json",
     "2026-12-02.json",
@@ -158,6 +158,26 @@
       "first_seen": "2026-12-02T02:53:55.347Z"
     },
     {
+      "id": "devforum:5015991",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
+      "author": "beinglefttorot",
+      "date": "2026-12-04T15:02:27.129Z",
+      "title": "Creator Rewards Audience Expansion earnings wiping to 0 (both recent and 8-month-old payouts)",
+      "excerpt_en": "My Creator Rewards Audience Expansion earnings are repeatedly wiping down to 0 or disappearing completely on my Creator Hub dashboard. This is happening to both brand new daily entries and older payouts from 8 months ago (which are well past the 60 day validation period)…",
+      "score": 12.6,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 15
+      },
+      "first_seen": "2026-12-04T20:59:57.170Z"
+    },
+    {
       "id": "devforum:5011378",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378",
@@ -253,6 +273,26 @@
       "first_seen": "2026-12-02T02:53:55.347Z"
     },
     {
+      "id": "devforum:5016225",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/earn-200-robux-for-15-min-of-honest-game-feedback/5016225",
+      "author": "Kevinjdlb33",
+      "date": "2026-12-04T17:14:21.056Z",
+      "title": "Earn 200 Robux for 15 min of honest game feedback",
+      "excerpt_en": "Hi everyone! I’m a solo developer looking for a few testers to try two of my games, Dig It and Lucky Duck , and tell me honestly what works and what doesn’t. What you’d do • Play one game for about 15 minutes, with no help from me • Send 2–3 screenshots of moments where you…",
+      "score": 8.8,
+      "tags": [
+        "studio",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 57
+      },
+      "first_seen": "2026-12-04T20:59:57.170Z"
+    },
+    {
       "id": "devforum:5011377",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
@@ -270,44 +310,6 @@
         "views": 93
       },
       "first_seen": "2026-12-02T02:53:55.347Z"
-    },
-    {
-      "id": "devforum:5010603",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
-      "author": "ParadoxSoftwork",
-      "date": "2026-11-30T22:43:04.336Z",
-      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
-      "excerpt_en": "Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on the Creator Store · Free · Earlier…",
-      "score": 8.1,
-      "tags": [],
-      "engagement": {
-        "likes": 38,
-        "replies": 47,
-        "views": 520
-      },
-      "first_seen": "2026-12-04T08:02:44.320Z"
-    },
-    {
-      "id": "devforum:5014640",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
-      "author": "1987rab",
-      "date": "2026-12-03T23:07:38.532Z",
-      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
-      "excerpt_en": "Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access: Find where players stop playing, check a change, or set up badges by granting your agent access through MCP permissions. Fix Avatar Item Validation Errors: Learn why a UGC avatar…",
-      "score": 7.9,
-      "tags": [
-        "platform",
-        "metrics",
-        "story"
-      ],
-      "engagement": {
-        "likes": 22,
-        "replies": 2,
-        "views": 767
-      },
-      "first_seen": "2026-12-04T08:02:44.320Z"
     }
   ]
 }

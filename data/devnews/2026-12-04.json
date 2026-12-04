@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-04T08:02:44.320Z",
+  "generated_at": "2026-12-04T20:59:57.170Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 100998
+      "ms": 97953
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90426
+      "ms": 90349
     },
     "rss": {
       "ok": true,
-      "fetched": 6,
-      "ms": 3928
+      "fetched": 7,
+      "ms": 3754
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 233
+      "ms": 222
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 498
+      "ms": 223
     }
   },
   "items": [
@@ -72,6 +72,46 @@
         "views": 39
       },
       "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5015991",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
+      "author": "beinglefttorot",
+      "date": "2026-12-04T15:02:27.129Z",
+      "title": "Creator Rewards Audience Expansion earnings wiping to 0 (both recent and 8-month-old payouts)",
+      "excerpt_en": "My Creator Rewards Audience Expansion earnings are repeatedly wiping down to 0 or disappearing completely on my Creator Hub dashboard. This is happening to both brand new daily entries and older payouts from 8 months ago (which are well past the 60 day validation period)…",
+      "score": 12.6,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 15
+      },
+      "first_seen": "2026-12-04T20:59:57.170Z"
+    },
+    {
+      "id": "devforum:5016225",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/earn-200-robux-for-15-min-of-honest-game-feedback/5016225",
+      "author": "Kevinjdlb33",
+      "date": "2026-12-04T17:14:21.056Z",
+      "title": "Earn 200 Robux for 15 min of honest game feedback",
+      "excerpt_en": "Hi everyone! I’m a solo developer looking for a few testers to try two of my games, Dig It and Lucky Duck , and tell me honestly what works and what doesn’t. What you’d do • Play one game for about 15 minutes, with no help from me • Send 2–3 screenshots of moments where you…",
+      "score": 8.8,
+      "tags": [
+        "studio",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 57
+      },
+      "first_seen": "2026-12-04T20:59:57.170Z"
     },
     {
       "id": "devforum:5010603",
