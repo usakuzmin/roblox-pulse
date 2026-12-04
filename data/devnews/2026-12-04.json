@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-12-04T08:02:44.320Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 100998
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90426
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 6,
+      "ms": 3928
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 233
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 498
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5014427",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
+      "author": "Roblox_HaruHaru",
+      "date": "2026-12-03T21:05:25.751Z",
+      "title": "Offer Private Servers Right Inside Your Game",
+      "excerpt_en": "Hi Creators, We’re launching MarketplaceService:PromptVIPServerPurchase() , which lets you offer private servers to players at the moment they want one, without them leaving your game. Starting today, you can trigger a prompt that lets players set up and join a private server…",
+      "score": 17.4,
+      "tags": [
+        "platform",
+        "revenue",
+        "monetization",
+        "story",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 140,
+        "replies": 19,
+        "views": 1715
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5014247",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/game-pass-transaction-marked-as-refunded-%E2%80%93-what-happens-to-the-robux/5014247",
+      "author": "AkashDeveloper",
+      "date": "2026-12-03T19:27:09.062Z",
+      "title": "Game Pass Transaction Marked as \"Refunded\" – What Happens to the Robux?",
+      "excerpt_en": "Hey everyone, I recently had a Game Pass purchase made through my group, WildFire Studio, and noticed that the transaction is now marked as “Refunded” in my transaction history. I contacted Roblox Support to ask what happens to the Robux, but their response was fairly generic…",
+      "score": 15.9,
+      "tags": [
+        "revenue",
+        "monetization",
+        "story"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 0,
+        "views": 39
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5010603",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
+      "author": "ParadoxSoftwork",
+      "date": "2026-11-30T22:43:04.336Z",
+      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
+      "excerpt_en": "Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on the Creator Store · Free · Earlier…",
+      "score": 8.1,
+      "tags": [],
+      "engagement": {
+        "likes": 38,
+        "replies": 47,
+        "views": 520
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5014640",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
+      "author": "1987rab",
+      "date": "2026-12-03T23:07:38.532Z",
+      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
+      "excerpt_en": "Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access: Find where players stop playing, check a change, or set up badges by granting your agent access through MCP permissions. Fix Avatar Item Validation Errors: Learn why a UGC avatar…",
+      "score": 7.9,
+      "tags": [
+        "platform",
+        "metrics",
+        "story"
+      ],
+      "engagement": {
+        "likes": 22,
+        "replies": 2,
+        "views": 767
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5013263",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/really-need-feedback-i-would-appreciate-it-alot/5013263",
+      "author": "DrSchneeplestein",
+      "date": "2026-12-03T09:06:39.454Z",
+      "title": "Really need feedback, I would appreciate it alot",
+      "excerpt_en": "Hey! We’ve launched a new project: BATTLE CARS It’s been only around 2 weeks we’ve considered the project to come to a ‘full release’ state meaning it has enough content for replay-ability, and is bug-free and packed with game-modes and monetisation. It’s basically a vehicular…",
+      "score": 6.8,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 24
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5015246",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/would-texas-holdem-be-allowed-on-this-platform/5015246",
+      "author": "NautyPotato",
+      "date": "2026-12-04T05:38:51.356Z",
+      "title": "Would Texas Holdem be allowed on this platform?",
+      "excerpt_en": "I’m planning an experience where players can sit at tables and play Texas Holdem against other players, with NPC dealers handling the cards. The game would work similarly to traditional Texas Holdem: Players receive two private cards. Five community cards are dealt across…",
+      "score": 5.3,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5012863",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863",
+      "author": "GreenMan344",
+      "date": "2026-12-03T01:09:44.990Z",
+      "title": "Players joining then leaving immediately kinda dont know what to change",
+      "excerpt_en": "Players keep on joining my game Underwater Tycoon and then immediately leaving. I’ve been trying to change a lot in order to see what the main issue is, but I can’t seem to find it. Since this is my first proper game, I don’t really understand what I’m doing wrong exactly. I’m…",
+      "score": 5,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 9,
+        "views": 123
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5014767",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
+      "author": "TobotRobot",
+      "date": "2026-12-04T00:08:31.308Z",
+      "title": "Open Cloud Auth Now Available on Inventory API",
+      "excerpt_en": "Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authentication on the Inventory API. You no longer need to use cookie authentication to…",
+      "score": 4.9,
+      "tags": [
+        "platform",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 41,
+        "replies": 2,
+        "views": 732
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/",
+      "author": null,
+      "date": "2026-12-03T12:23:00.000Z",
+      "title": "Angry Birds expands to Fortnite, Roblox and more ahead of third movie",
+      "excerpt_en": "Rovio Entertainment is bringing Angry Birds to more games platforms with new experiences planned for Fortnite, Roblox, Nex Playground and Imagine Island. The move comes as the franchise prepares for the release of its third movie, which is set to hit theatres on December 23rd…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5014489",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
+      "author": "RbxWillingham",
+      "date": "2026-12-03T21:44:58.022Z",
+      "title": "New ImageCombineType Modes for EditableImage",
+      "excerpt_en": "Hi Creators, We’re introducing seven new options to Enum.ImageCombineType for EditableImage : Darken : Keep the darker of the source and destination values for each channel. Lighten : Keep the lighter of the source and destination values for each channel. Difference : Subtract…",
+      "score": 3.2,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 100,
+        "replies": 12,
+        "views": 1108
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    }
+  ]
+}
