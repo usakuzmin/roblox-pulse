@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T07:59:58.833Z",
+  "generated_at": "2026-12-05T20:39:30.662Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 99578
+      "ms": 106184
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90120
+      "ms": 30236
     },
     "rss": {
       "ok": true,
       "fetched": 7,
-      "ms": 2537
+      "ms": 3687
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 129
+      "ms": 252
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 182
+      "ms": 218
     }
   },
   "items": [
