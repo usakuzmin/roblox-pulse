@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-05T07:59:58.833Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 99578
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90120
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 7,
+      "ms": 2537
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 129
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 182
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5017476",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476",
+      "author": "Jayquie",
+      "date": "2026-12-05T07:15:49.723Z",
+      "title": "[FEEDBACK] The players are leaving the game way too early",
+      "excerpt_en": "Hello fellow developers, I recently released my new game, Tower Defense Arena , and I’m looking for some honest, constructive feedback on the player experience. Looking at my analytics, I’ve noticed a significant early drop-off most new players are leaving within the first 10…",
+      "score": 8.2,
+      "tags": [
+        "metrics",
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 20
+      },
+      "first_seen": "2026-12-05T07:59:58.833Z"
+    },
+    {
+      "id": "devforum:5016792",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792",
+      "author": "raw_ibow",
+      "date": "2026-12-04T22:51:44.329Z",
+      "title": "I made a Christmas farming game where an bear steals your growing gifts (feedback welcome)",
+      "excerpt_en": "Hello everyone I’ve just released my first Roblox game, Gift Garden: Winter Wake-Up I would love to hear your thoughts on it What is the game about It’s a winter-themed farming game that supports up to 4 players each player has their own farm with 10 plots but instead of crops…",
+      "score": 6.6,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 2,
+        "views": 45
+      },
+      "first_seen": "2026-12-05T07:59:58.833Z"
+    }
+  ]
+}

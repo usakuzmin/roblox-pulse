@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T20:59:57.233Z",
+  "generated_at": "2026-12-05T07:59:58.893Z",
   "from_files": [
-    "2026-12-01.json",
     "2026-12-02.json",
     "2026-12-03.json",
-    "2026-12-04.json"
+    "2026-12-04.json",
+    "2026-12-05.json"
   ],
   "items": [
     {
@@ -50,28 +50,6 @@
       "first_seen": "2026-12-03T07:41:38.668Z"
     },
     {
-      "id": "devforum:5010196",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/benevocon-ai-%E2%80%94-ai-thumbnails-icons-and-growth-advice-for-roblox-games/5010196",
-      "author": "mehmet184",
-      "date": "2026-11-30T17:12:50.298Z",
-      "title": "BeneVocon AI — AI thumbnails, icons and growth advice for Roblox games",
-      "excerpt_en": "Ekran görüntüsü 2026-11-26 081600 1920×1011 704 KB The picture decides the click. If you can’t draw and can’t book a GFX artist for every update, that picture usually ends up being a screenshot with text on it. We’re BeneVocon, a studio that works on Roblox games, and this is…",
-      "score": 17.5,
-      "tags": [
-        "revenue",
-        "ads",
-        "marketing",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 10,
-        "replies": 3,
-        "views": 85
-      },
-      "first_seen": "2026-12-01T02:27:06.786Z"
-    },
-    {
       "id": "devforum:5014427",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
@@ -114,27 +92,6 @@
         "views": 39
       },
       "first_seen": "2026-12-04T08:02:44.320Z"
-    },
-    {
-      "id": "devforum:5010330",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/add-total-line-to-impressions-by-thumbnail-graph/5010330",
-      "author": "Equartite",
-      "date": "2026-11-30T19:10:52.769Z",
-      "title": "Add 'Total' line to Impressions by thumbnail Graph",
-      "excerpt_en": "The graph on the Thumbnail Personalisation page has lines for each individual thumbnail but not a total line. The graph I am referring to is ' Impressions by thumbnail’ on the thumbnails page. When looking at the graph it can be hard to know if total Home Recommendations are…",
-      "score": 15.8,
-      "tags": [
-        "marketing",
-        "discovery",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 24
-      },
-      "first_seen": "2026-12-01T02:27:06.786Z"
     },
     {
       "id": "devforum:5011274",
@@ -198,61 +155,6 @@
       "first_seen": "2026-12-02T02:53:55.347Z"
     },
     {
-      "id": "devforum:5010389",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/why-is-everyone-leaving-so-quickly/5010389",
-      "author": "nowflybird",
-      "date": "2026-11-30T20:10:50.196Z",
-      "title": "Why is everyone leaving so quickly?",
-      "excerpt_en": "Hello everyone. I just released my game PROPHECY and started running sponsored ads. Basically my funnels are showing 50% of players are leaving before they get their first kill, and I’m not sure why. No one joining from ad’s is becoming a daily player and my D1 retention is 0%…",
-      "score": 11.2,
-      "tags": [
-        "metrics",
-        "ads"
-      ],
-      "engagement": {
-        "likes": 4,
-        "replies": 2,
-        "views": 146
-      },
-      "first_seen": "2026-12-01T02:27:06.786Z"
-    },
-    {
-      "id": "medium:https://medium.com/p/e31548211838",
-      "source": "medium",
-      "url": "https://medium.com/@jackjill7659/roblox-marketing-agency-us-guide-metrics-ops-fit-e31548211838?source=rss------roblox_development-5",
-      "author": "Jack jill",
-      "date": "2026-11-30T10:05:32.000Z",
-      "title": "Roblox Marketing Agency US Guide: Metrics, Ops & Fit",
-      "excerpt_en": "Evaluate any Roblox marketing agency US brands consider by looking at campaign metrics, live ops readiness, and studio fit before signing… Continue reading on Medium »",
-      "score": 10,
-      "tags": [
-        "analyst",
-        "marketing"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-01T02:27:06.786Z"
-    },
-    {
-      "id": "devforum:5010158",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/creator-store-pending-revenue-decreased-without-notice-and-didnt-move-to-available-balance/5010158",
-      "author": "sheeeeshoooochill",
-      "date": "2026-11-30T16:22:10.297Z",
-      "title": "Creator Store Pending Revenue decreased without notice and didn't move to Available Balance",
-      "excerpt_en": "On November 29, my Creator Store Pending Revenue went down considerably. Available Balance stayed the same and there were no refunds, chargebacks or notifications. Expected behavior: Pending Revenue should stay in the 30-day escrow, or move into Available Balance when the escrow…",
-      "score": 9.2,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 30
-      },
-      "first_seen": "2026-12-01T02:27:06.786Z"
-    },
-    {
       "id": "devforum:5011848",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/the-fake-gta6-loading-scam-is-back-after-roblox-took-it-down/5011848",
@@ -310,6 +212,102 @@
         "views": 93
       },
       "first_seen": "2026-12-02T02:53:55.347Z"
+    },
+    {
+      "id": "devforum:5017476",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476",
+      "author": "Jayquie",
+      "date": "2026-12-05T07:15:49.723Z",
+      "title": "[FEEDBACK] The players are leaving the game way too early",
+      "excerpt_en": "Hello fellow developers, I recently released my new game, Tower Defense Arena , and I’m looking for some honest, constructive feedback on the player experience. Looking at my analytics, I’ve noticed a significant early drop-off most new players are leaving within the first 10…",
+      "score": 8.2,
+      "tags": [
+        "metrics",
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 20
+      },
+      "first_seen": "2026-12-05T07:59:58.833Z"
+    },
+    {
+      "id": "devforum:5010603",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
+      "author": "ParadoxSoftwork",
+      "date": "2026-11-30T22:43:04.336Z",
+      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
+      "excerpt_en": "Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on the Creator Store · Free · Earlier…",
+      "score": 8.1,
+      "tags": [],
+      "engagement": {
+        "likes": 38,
+        "replies": 47,
+        "views": 520
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5014640",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
+      "author": "1987rab",
+      "date": "2026-12-03T23:07:38.532Z",
+      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
+      "excerpt_en": "Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access: Find where players stop playing, check a change, or set up badges by granting your agent access through MCP permissions. Fix Avatar Item Validation Errors: Learn why a UGC avatar…",
+      "score": 7.9,
+      "tags": [
+        "platform",
+        "metrics",
+        "story"
+      ],
+      "engagement": {
+        "likes": 22,
+        "replies": 2,
+        "views": 767
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5013263",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/really-need-feedback-i-would-appreciate-it-alot/5013263",
+      "author": "DrSchneeplestein",
+      "date": "2026-12-03T09:06:39.454Z",
+      "title": "Really need feedback, I would appreciate it alot",
+      "excerpt_en": "Hey! We’ve launched a new project: BATTLE CARS It’s been only around 2 weeks we’ve considered the project to come to a ‘full release’ state meaning it has enough content for replay-ability, and is bug-free and packed with game-modes and monetisation. It’s basically a vehicular…",
+      "score": 6.8,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 24
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5016792",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792",
+      "author": "raw_ibow",
+      "date": "2026-12-04T22:51:44.329Z",
+      "title": "I made a Christmas farming game where an bear steals your growing gifts (feedback welcome)",
+      "excerpt_en": "Hello everyone I’ve just released my first Roblox game, Gift Garden: Winter Wake-Up I would love to hear your thoughts on it What is the game about It’s a winter-themed farming game that supports up to 4 players each player has their own farm with 10 plots but instead of crops…",
+      "score": 6.6,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 2,
+        "views": 45
+      },
+      "first_seen": "2026-12-05T07:59:58.833Z"
     }
   ]
 }
