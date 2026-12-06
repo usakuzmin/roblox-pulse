@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-06T07:46:15.559Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 106651
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90366
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 7,
+      "ms": 4329
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 238
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 270
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5018974",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974",
+      "author": "orangebird3alt",
+      "date": "2026-12-05T23:05:36.035Z",
+      "title": "Oakland Psychiatric Facility (2,000 CCU) taken down for TextChatService with no detail on what caused it; looking for advice & support",
+      "excerpt_en": "Our game, Oakland Psychiatric Facility (universe 10774115938, https://www.roblox.com/games/116290597432314/Oakland-Psychiatric-Facility ; 2,000+ CCU), was taken down on Dec 5, 2026 at 22:09 UTC, for: “Your experience has failed to properly implement Roblox’s TextChatService…",
+      "score": 23.5,
+      "tags": [
+        "metrics",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 127,
+        "replies": 7,
+        "views": 726
+      },
+      "first_seen": "2026-12-06T07:46:15.559Z"
+    }
+  ]
+}

@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-05T20:39:30.710Z",
+  "generated_at": "2026-12-06T07:46:15.618Z",
   "from_files": [
-    "2026-12-02.json",
     "2026-12-03.json",
     "2026-12-04.json",
-    "2026-12-05.json"
+    "2026-12-05.json",
+    "2026-12-06.json"
   ],
   "items": [
     {
-      "id": "devforum:5011239",
+      "id": "devforum:5018974",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/established-games-with-stable-retention-are-losing-most-home-recommendations-since-augsept/5011239",
-      "author": "sayer80",
-      "date": "2026-12-01T14:41:15.216Z",
-      "title": "Established games with stable retention are losing most Home recommendations since Aug/Sept",
-      "excerpt_en": "As a Roblox developer, it is currently too hard to keep an established game discoverable, even when its retention stays stable. What’s happening Since Aug/Sept, my long-running games lost most of their Home recommendations Avg CCU dropped 55-77% Retention and playtime didn’t…",
-      "score": 20.2,
+      "url": "https://devforum.roblox.com/t/oakland-psychiatric-facility-2000-ccu-taken-down-for-textchatservice-with-no-detail-on-what-caused-it-looking-for-advice-support/5018974",
+      "author": "orangebird3alt",
+      "date": "2026-12-05T23:05:36.035Z",
+      "title": "Oakland Psychiatric Facility (2,000 CCU) taken down for TextChatService with no detail on what caused it; looking for advice & support",
+      "excerpt_en": "Our game, Oakland Psychiatric Facility (universe 10774115938, https://www.roblox.com/games/116290597432314/Oakland-Psychiatric-Facility ; 2,000+ CCU), was taken down on Dec 5, 2026 at 22:09 UTC, for: “Your experience has failed to properly implement Roblox’s TextChatService…",
+      "score": 23.5,
       "tags": [
         "metrics",
-        "discovery",
+        "story",
         "numbers"
       ],
       "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 34
+        "likes": 127,
+        "replies": 7,
+        "views": 726
       },
-      "first_seen": "2026-12-02T02:53:55.347Z"
+      "first_seen": "2026-12-06T07:46:15.559Z"
     },
     {
       "id": "devforum:5012637",
@@ -94,27 +94,6 @@
       "first_seen": "2026-12-04T08:02:44.320Z"
     },
     {
-      "id": "devforum:5011274",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roblox-creator-dashboard-mobile-app/5011274",
-      "author": "Megalodox_Official",
-      "date": "2026-12-01T15:12:35.377Z",
-      "title": "Roblox Creator Dashboard Mobile App",
-      "excerpt_en": "Roblox should introduce a dedicated mobile app for the Creator Dashboard, allowing developers to conveniently monitor experience analytics, concurrent players, retention, revenue, advertising campaigns and other statistics on the go. Considering that Roblox has already developed…",
-      "score": 13.2,
-      "tags": [
-        "revenue",
-        "metrics",
-        "ads"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 28
-      },
-      "first_seen": "2026-12-02T02:53:55.347Z"
-    },
-    {
       "id": "devforum:5015991",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
@@ -135,46 +114,6 @@
       "first_seen": "2026-12-04T20:59:57.170Z"
     },
     {
-      "id": "devforum:5011378",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roprofile-%E2%80%94-free-all-in-one-roblox-developer-toolkit/5011378",
-      "author": "Kirill2314dgj",
-      "date": "2026-12-01T17:07:33.425Z",
-      "title": "RoProfile — Free All-in-One Roblox Developer Toolkit",
-      "excerpt_en": "Hey developers! I’d like to introduce RoProfile , a free, all-in-one web toolkit designed for Roblox developers, creators, and the wider Roblox community. My goal is to bring useful Roblox exploration tools and developer calculators together in one accessible place…",
-      "score": 11.4,
-      "tags": [
-        "revenue",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 5,
-        "replies": 1,
-        "views": 64
-      },
-      "first_seen": "2026-12-02T02:53:55.347Z"
-    },
-    {
-      "id": "devforum:5011848",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/the-fake-gta6-loading-scam-is-back-after-roblox-took-it-down/5011848",
-      "author": "FKJOHNNYEVD",
-      "date": "2026-12-02T02:01:16.932Z",
-      "title": "The fake gta6 loading scam is back after roblox took it down",
-      "excerpt_en": "i genuinely dont understand what roblox moderation is doing anymore. remember that fake gta6 game that got a ton of visits and robux just by showing a fake loading bar and charging people to skip it? and now we got the exact same thing happening again. a fake loading screen, a…",
-      "score": 8.8,
-      "tags": [
-        "revenue",
-        "ads"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 51
-      },
-      "first_seen": "2026-12-02T02:53:55.347Z"
-    },
-    {
       "id": "devforum:5016225",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/earn-200-robux-for-15-min-of-honest-game-feedback/5016225",
@@ -193,25 +132,6 @@
         "views": 57
       },
       "first_seen": "2026-12-04T20:59:57.170Z"
-    },
-    {
-      "id": "devforum:5011377",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/add-a-7-day-grace-period-before-permanent-account-deletion/5011377",
-      "author": "C0asterK1ng",
-      "date": "2026-12-01T17:07:21.463Z",
-      "title": "Add a 7-Day Grace Period Before Permanent Account Deletion",
-      "excerpt_en": "As a Roblox developer, it is currently too risky to manage account settings on the Roblox website because the account deletion flow executes an immediate, irreversible wipe with no recovery buffer. Currently, navigating to Settings > Privacy & Content Restrictions > Account…",
-      "score": 8.6,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 6,
-        "replies": 3,
-        "views": 93
-      },
-      "first_seen": "2026-12-02T02:53:55.347Z"
     },
     {
       "id": "devforum:5017476",
@@ -308,6 +228,81 @@
         "views": 45
       },
       "first_seen": "2026-12-05T07:59:58.833Z"
+    },
+    {
+      "id": "devforum:5015246",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/would-texas-holdem-be-allowed-on-this-platform/5015246",
+      "author": "NautyPotato",
+      "date": "2026-12-04T05:38:51.356Z",
+      "title": "Would Texas Holdem be allowed on this platform?",
+      "excerpt_en": "I’m planning an experience where players can sit at tables and play Texas Holdem against other players, with NPC dealers handling the cards. The game would work similarly to traditional Texas Holdem: Players receive two private cards. Five community cards are dealt across…",
+      "score": 5.3,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5012863",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/players-joining-then-leaving-immediately-kinda-dont-know-what-to-change/5012863",
+      "author": "GreenMan344",
+      "date": "2026-12-03T01:09:44.990Z",
+      "title": "Players joining then leaving immediately kinda dont know what to change",
+      "excerpt_en": "Players keep on joining my game Underwater Tycoon and then immediately leaving. I’ve been trying to change a lot in order to see what the main issue is, but I can’t seem to find it. Since this is my first proper game, I don’t really understand what I’m doing wrong exactly. I’m…",
+      "score": 5,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 9,
+        "views": 123
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
+    },
+    {
+      "id": "devforum:5012799",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
+      "author": "LuckyRainGG",
+      "date": "2026-12-02T23:50:34.809Z",
+      "title": "Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals",
+      "excerpt_en": "Hi Creators, As shared at RDC 2026 , we want to empower you with all the tools that you need to build expansive and diverse worlds without limits. Today, we’re adding a new wave of improvements to our Terrain Early Access Program, including: Signed Distance Fields (SDF), Virtual…",
+      "score": 4.9,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 215,
+        "replies": 25,
+        "views": 1706
+      },
+      "first_seen": "2026-12-03T07:41:38.668Z"
+    },
+    {
+      "id": "devforum:5014767",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
+      "author": "TobotRobot",
+      "date": "2026-12-04T00:08:31.308Z",
+      "title": "Open Cloud Auth Now Available on Inventory API",
+      "excerpt_en": "Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authentication on the Inventory API. You no longer need to use cookie authentication to…",
+      "score": 4.9,
+      "tags": [
+        "platform",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 41,
+        "replies": 2,
+        "views": 732
+      },
+      "first_seen": "2026-12-04T08:02:44.320Z"
     }
   ]
 }
