@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-06T07:46:15.559Z",
+  "generated_at": "2026-12-06T20:41:36.762Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 106651
+      "ms": 103560
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90366
+      "ms": 90210
     },
     "rss": {
       "ok": true,
-      "fetched": 7,
-      "ms": 4329
+      "fetched": 6,
+      "ms": 3299
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 238
+      "ms": 127
     },
     "hackernews": {
       "ok": true,
-      "fetched": 3,
-      "ms": 270
+      "fetched": 2,
+      "ms": 219
     }
   },
   "items": [
@@ -49,6 +49,83 @@
         "views": 726
       },
       "first_seen": "2026-12-06T07:46:15.559Z"
+    },
+    {
+      "id": "devforum:5019943",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/strange-bathtub-war-500-ccu-game-taken-down-over-tsc-api/5019943",
+      "author": "Flaming511",
+      "date": "2026-12-06T11:30:02.741Z",
+      "title": "Strange Bathtub War (500 CCU) Game taken down over TSC API",
+      "excerpt_en": "This is a follow up from my previous devforum Roblox support already replied to me with an email saying they granted access for me to edit and fix the main place but im still locked out @developerengagementteamdeveloperengagementteamdeveloperengagementteamdeveloperengagementteam…",
+      "score": 17.9,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 20,
+        "replies": 2,
+        "views": 112
+      },
+      "first_seen": "2026-12-06T20:41:36.762Z"
+    },
+    {
+      "id": "devforum:5018136",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/game-unfairly-taken-down-by-moderation-text-chat-service-unable-to-edit-place/5018136",
+      "author": "Flaming511",
+      "date": "2026-12-05T15:30:58.208Z",
+      "title": "Game unfairly taken down by moderation text chat service! (unable to edit place)",
+      "excerpt_en": "Game name: “Strange Bathtub War” I own a game with 500 CCU that was ready for another update launch tonight but i suddenly got moedrated cuz of violating TextChatService API, i cant access the studio and require an appeal in order to gain acess to edit it, so it doesnt make…",
+      "score": 13.7,
+      "tags": [
+        "metrics",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1558,
+        "replies": 4,
+        "views": 2874
+      },
+      "first_seen": "2026-12-06T20:41:36.762Z"
+    },
+    {
+      "id": "devforum:5017766",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/come-try-our-samurai-combat-rpg/5017766",
+      "author": "Arikiyo",
+      "date": "2026-12-05T11:49:52.032Z",
+      "title": "Come try our Samurai Combat RPG",
+      "excerpt_en": "Hi everyone, We’re working on refining our combat RPG “Samurai Dynasty”, we’ve been developing this game on and off for a while but really want to make improvements now it’s in a playable state Please be honest with your feedback as we would really appreciate a critical insight…",
+      "score": 6.7,
+      "tags": [],
+      "engagement": {
+        "likes": 33,
+        "replies": 19,
+        "views": 198
+      },
+      "first_seen": "2026-12-06T20:41:36.762Z"
+    },
+    {
+      "id": "devforum:5014690",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/platinum-domino-crown-with-make-the-platinum-domino-crown-a-limited-tradable-item/5014690",
+      "author": "HumansColin",
+      "date": "2026-12-03T23:32:14.194Z",
+      "title": "Platinum Domino Crown with: Make the \"Platinum Domino Crown\" a Limited / Tradable Item",
+      "excerpt_en": "Screenshot 2026-12-03 173412 977×454 103 KB As a Roblox developer, it is currently too hard to… Acquire or trade the Platinum Domino Crown (Created: Nov 18, 2024), as it is currently marked Off Sale and Tradable: No . Because it is part of the classic Domino Crown…",
+      "score": 3.3,
+      "tags": [
+        "studio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 38
+      },
+      "first_seen": "2026-12-06T20:41:36.762Z"
     }
   ]
 }
