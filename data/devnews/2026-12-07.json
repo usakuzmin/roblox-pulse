@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-07T08:28:33.621Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 110524
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 30199
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 6,
+      "ms": 17545
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 187
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 231
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5021256",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5021256",
+      "author": "KaleanianLapre",
+      "date": "2026-12-07T03:05:21.137Z",
+      "title": "Why is nobody playing my game",
+      "excerpt_en": "I worked so hard on it but it has 0 ccu",
+      "score": 8.9,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 35
+      },
+      "first_seen": "2026-12-07T08:28:33.621Z"
+    },
+    {
+      "id": "devforum:5020883",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883",
+      "author": "9phot",
+      "date": "2026-12-06T20:51:42.715Z",
+      "title": "Free Roblox UI Icon Pack - 100+ Essential Vector Icons (Simulator, Cartoon, Outlined)",
+      "excerpt_en": "uibyte-banner 1600×400 301 KB Free Roblox UI Icon Pack - 100+ Essential Vector Icons Hey everyone! I’m releasing a free pack of UI icons that I’ve been developing personally that I think every Roblox game and every Roblox dev would find useful. Feel free to use them for any game…",
+      "score": 6.7,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 1,
+        "views": 147
+      },
+      "first_seen": "2026-12-07T08:28:33.621Z"
+    }
+  ]
+}
