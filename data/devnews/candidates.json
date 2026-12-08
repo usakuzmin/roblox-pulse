@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T08:28:33.664Z",
+  "generated_at": "2026-12-08T02:14:27.416Z",
   "from_files": [
-    "2026-12-04.json",
     "2026-12-05.json",
     "2026-12-06.json",
-    "2026-12-07.json"
+    "2026-12-07.json",
+    "2026-12-08.json"
   ],
   "items": [
     {
@@ -49,50 +49,6 @@
       "first_seen": "2026-12-06T20:41:36.762Z"
     },
     {
-      "id": "devforum:5014427",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
-      "author": "Roblox_HaruHaru",
-      "date": "2026-12-03T21:05:25.751Z",
-      "title": "Offer Private Servers Right Inside Your Game",
-      "excerpt_en": "Hi Creators, We’re launching MarketplaceService:PromptVIPServerPurchase() , which lets you offer private servers to players at the moment they want one, without them leaving your game. Starting today, you can trigger a prompt that lets players set up and join a private server…",
-      "score": 17.4,
-      "tags": [
-        "platform",
-        "revenue",
-        "monetization",
-        "story",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 140,
-        "replies": 19,
-        "views": 1715
-      },
-      "first_seen": "2026-12-04T08:02:44.320Z"
-    },
-    {
-      "id": "devforum:5014247",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/game-pass-transaction-marked-as-refunded-%E2%80%93-what-happens-to-the-robux/5014247",
-      "author": "AkashDeveloper",
-      "date": "2026-12-03T19:27:09.062Z",
-      "title": "Game Pass Transaction Marked as \"Refunded\" – What Happens to the Robux?",
-      "excerpt_en": "Hey everyone, I recently had a Game Pass purchase made through my group, WildFire Studio, and noticed that the transaction is now marked as “Refunded” in my transaction history. I contacted Roblox Support to ask what happens to the Robux, but their response was fairly generic…",
-      "score": 15.9,
-      "tags": [
-        "revenue",
-        "monetization",
-        "story"
-      ],
-      "engagement": {
-        "likes": 5,
-        "replies": 0,
-        "views": 39
-      },
-      "first_seen": "2026-12-04T08:02:44.320Z"
-    },
-    {
       "id": "devforum:5018136",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/game-unfairly-taken-down-by-moderation-text-chat-service-unable-to-edit-place/5018136",
@@ -114,24 +70,44 @@
       "first_seen": "2026-12-06T20:41:36.762Z"
     },
     {
-      "id": "devforum:5015991",
+      "id": "devforum:5022339",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/creator-rewards-audience-expansion-earnings-wiping-to-0-both-recent-and-8-month-old-payouts/5015991",
-      "author": "beinglefttorot",
-      "date": "2026-12-04T15:02:27.129Z",
-      "title": "Creator Rewards Audience Expansion earnings wiping to 0 (both recent and 8-month-old payouts)",
-      "excerpt_en": "My Creator Rewards Audience Expansion earnings are repeatedly wiping down to 0 or disappearing completely on my Creator Hub dashboard. This is happening to both brand new daily entries and older payouts from 8 months ago (which are well past the 60 day validation period)…",
-      "score": 12.6,
+      "url": "https://devforum.roblox.com/t/show-top-performing-moments-for-our-experiences-in-creator-analytics/5022339",
+      "author": "Ponchokings",
+      "date": "2026-12-07T20:32:04.501Z",
+      "title": "Show top-performing \"Moments\" for our experiences in Creator Analytics",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to see which Moments players are making in my experience and which ones do well . Players are already recording and sharing clips of our games in the Moments tab. Those clips show what they find fun, funny or worth sharing, but…",
+      "score": 12.8,
       "tags": [
-        "revenue",
-        "numbers"
+        "metrics",
+        "marketing",
+        "monetization"
       ],
       "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 15
+        "likes": 1,
+        "replies": 0,
+        "views": 26
       },
-      "first_seen": "2026-12-04T20:59:57.170Z"
+      "first_seen": "2026-12-08T02:14:27.355Z"
+    },
+    {
+      "id": "devforum:5022623",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-can-i-improve-the-quality-and-player-retention-of-my-racing-game/5022623",
+      "author": "MSDLF",
+      "date": "2026-12-08T01:08:25.772Z",
+      "title": "How can I improve the quality and player retention of my racing game?",
+      "excerpt_en": "How can I improve the quality and player retention of my racing game? I’ve been developing a multiplayer racing game called Downhill Rush, where players race down procedurally generated roads at extreme speeds, avoid obstacles, use weapons and compete against other players or AI…",
+      "score": 12,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 1,
+        "views": 13
+      },
+      "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
       "id": "devforum:5021256",
@@ -154,24 +130,24 @@
       "first_seen": "2026-12-07T08:28:33.621Z"
     },
     {
-      "id": "devforum:5016225",
+      "id": "devforum:5022561",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/earn-200-robux-for-15-min-of-honest-game-feedback/5016225",
-      "author": "Kevinjdlb33",
-      "date": "2026-12-04T17:14:21.056Z",
-      "title": "Earn 200 Robux for 15 min of honest game feedback",
-      "excerpt_en": "Hi everyone! I’m a solo developer looking for a few testers to try two of my games, Dig It and Lucky Duck , and tell me honestly what works and what doesn’t. What you’d do • Play one game for about 15 minutes, with no help from me • Send 2–3 screenshots of moments where you…",
-      "score": 8.8,
+      "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
+      "author": "runlola_run24",
+      "date": "2026-12-08T00:03:59.949Z",
+      "title": "Introducing Spawn Effects",
+      "excerpt_en": "Hi Creators, Starting tomorrow, players with a free or paid Plus subscription can equip their avatars with Spawn Effects, which are short animations that play when an avatar enters or respawns in a game. Players with a free Plus subscription will need to upgrade to a paid…",
+      "score": 8.3,
       "tags": [
-        "studio",
-        "numbers"
+        "platform",
+        "monetization"
       ],
       "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 57
+        "likes": 150,
+        "replies": 37,
+        "views": 1383
       },
-      "first_seen": "2026-12-04T20:59:57.170Z"
+      "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
       "id": "devforum:5017476",
@@ -194,61 +170,24 @@
       "first_seen": "2026-12-05T07:59:58.833Z"
     },
     {
-      "id": "devforum:5010603",
+      "id": "devforum:5022158",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/code-a-luau-editor-for-studio-and-your-game-with-live-type-checking-and-stylua/5010603",
-      "author": "ParadoxSoftwork",
-      "date": "2026-11-30T22:43:04.336Z",
-      "title": "Code: a Luau editor for Studio and your game, with live type checking and StyLua",
-      "excerpt_en": "Code is a script editor that runs inside Studio. It opens your place’s own scripts, checks them with Luau’s real type checker while you type, and formats them with StyLua. It does all of that without a second app or a sync server. Get it on the Creator Store · Free · Earlier…",
-      "score": 8.1,
-      "tags": [],
-      "engagement": {
-        "likes": 38,
-        "replies": 47,
-        "views": 520
-      },
-      "first_seen": "2026-12-04T08:02:44.320Z"
-    },
-    {
-      "id": "devforum:5014640",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
-      "author": "1987rab",
-      "date": "2026-12-03T23:07:38.532Z",
-      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
-      "excerpt_en": "Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access: Find where players stop playing, check a change, or set up badges by granting your agent access through MCP permissions. Fix Avatar Item Validation Errors: Learn why a UGC avatar…",
+      "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
+      "author": "quazotheduck",
+      "date": "2026-12-07T18:03:01.486Z",
+      "title": "Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management",
+      "excerpt_en": "Hi Creators, When something breaks in your game, you usually find out from player complaints, with no way to see what happened on their device. Until now, you had to reproduce the issue yourself, or ask players to send you their logs or dumps. Most players don’t know how to do…",
       "score": 7.9,
       "tags": [
         "platform",
-        "metrics",
-        "story"
-      ],
-      "engagement": {
-        "likes": 22,
-        "replies": 2,
-        "views": 767
-      },
-      "first_seen": "2026-12-04T08:02:44.320Z"
-    },
-    {
-      "id": "devforum:5013263",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/really-need-feedback-i-would-appreciate-it-alot/5013263",
-      "author": "DrSchneeplestein",
-      "date": "2026-12-03T09:06:39.454Z",
-      "title": "Really need feedback, I would appreciate it alot",
-      "excerpt_en": "Hey! We’ve launched a new project: BATTLE CARS It’s been only around 2 weeks we’ve considered the project to come to a ‘full release’ state meaning it has enough content for replay-ability, and is bug-free and packed with game-modes and monetisation. It’s basically a vehicular…",
-      "score": 6.8,
-      "tags": [
         "metrics"
       ],
       "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 24
+        "likes": 71,
+        "replies": 11,
+        "views": 1598
       },
-      "first_seen": "2026-12-04T08:02:44.320Z"
+      "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
       "id": "devforum:5017766",
@@ -304,6 +243,64 @@
         "views": 45
       },
       "first_seen": "2026-12-05T07:59:58.833Z"
+    },
+    {
+      "id": "devforum:5022211",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/be-part-of-what%E2%80%99s-next-for-2d-on-roblox/5022211",
+      "author": "missmandypanda",
+      "date": "2026-12-07T18:47:25.521Z",
+      "title": "Be Part of What’s Next for 2D on Roblox",
+      "excerpt_en": "Hi Creators, At RDC, we shared our plans to make 2D games easier to build on Roblox. Today, many of those tools are now in Studio, either fully released or in Studio Beta. We expect all these tools to be released in early 2027, so you’ll be able to publish games using any…",
+      "score": 6.5,
+      "tags": [
+        "platform",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 110,
+        "replies": 33,
+        "views": 1647
+      },
+      "first_seen": "2026-12-08T02:14:27.355Z"
+    },
+    {
+      "id": "devforum:5021916",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-players-are-leaving-the-game-too-early/5021916",
+      "author": "Jayquie",
+      "date": "2026-12-07T16:11:07.244Z",
+      "title": "[FEEDBACK] Players are leaving the game too early",
+      "excerpt_en": "Hey Fellow Developers, I’ve just pushed a new update to my project, Tower Defense Arena, focused on addressing early player retention, and I’d love to get a fresh pair of eyes on it. Previously, I noticed a heavy drop-off within the first 3 minutes of a player’s session. Since…",
+      "score": 5.9,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 39
+      },
+      "first_seen": "2026-12-08T02:14:27.355Z"
+    },
+    {
+      "id": "devforum:5022154",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/require-by-string-aliases-now-available/5022154",
+      "author": "jblox1500",
+      "date": "2026-12-07T18:00:16.414Z",
+      "title": "Require-by-String Aliases Now Available",
+      "excerpt_en": "Hi Creators, We’re adding support for require-by-string aliases in Roblox. You can now give commonly used folders or packages a short name like @Shared or @Packages and require them from anywhere beneath that folder, you don’t need to use long script.Parent.Parent chains…",
+      "score": 4,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 143,
+        "replies": 22,
+        "views": 1577
+      },
+      "first_seen": "2026-12-08T02:14:27.355Z"
     }
   ]
 }
