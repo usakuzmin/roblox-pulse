@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:14:27.416Z",
+  "generated_at": "2026-12-08T18:43:13.648Z",
   "from_files": [
     "2026-12-05.json",
     "2026-12-06.json",
@@ -49,6 +49,27 @@
       "first_seen": "2026-12-06T20:41:36.762Z"
     },
     {
+      "id": "devforum:5023155",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/our-game-reached-the-top-40-on-roblox-and-was-taken-down-how-do-we-get-it-back-up/5023155",
+      "author": "Kasper_RDS",
+      "date": "2026-12-08T11:55:01.051Z",
+      "title": "Our game reached the Top 40 on Roblox and was taken down. How do we get it back up?",
+      "excerpt_en": "Hey everyone, I’m Kasper, one of the developers of 13 Days to Escape . Our game peaked at 50,000 concurrent players, reached the Top 40 on Roblox, and was still in the Top 100 when it was taken down. Within ten minutes of the takedown, we removed the content we believed was the…",
+      "score": 15.6,
+      "tags": [
+        "metrics",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 73
+      },
+      "first_seen": "2026-12-08T18:43:13.591Z"
+    },
+    {
       "id": "devforum:5018136",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/game-unfairly-taken-down-by-moderation-text-chat-service-unable-to-edit-place/5018136",
@@ -68,6 +89,26 @@
         "views": 2874
       },
       "first_seen": "2026-12-06T20:41:36.762Z"
+    },
+    {
+      "id": "devforum:5023494",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494",
+      "author": "Flaming511",
+      "date": "2026-12-08T17:36:02.944Z",
+      "title": "Experience stuck at 16+ after being brought back",
+      "excerpt_en": "Strange Bathtub War (Game ID: 16220287667), an experience with over 100M visits that was rated All Ages for a long time. What happened: The game was taken down for a TextChatService “Misusing Roblox Systems” violation. We fixed the issue: admin messaging is owner-only…",
+      "score": 13.4,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 116,
+        "replies": 1,
+        "views": 344
+      },
+      "first_seen": "2026-12-08T18:43:13.591Z"
     },
     {
       "id": "devforum:5022339",
@@ -261,44 +302,6 @@
         "likes": 110,
         "replies": 33,
         "views": 1647
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
-    },
-    {
-      "id": "devforum:5021916",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/feedback-players-are-leaving-the-game-too-early/5021916",
-      "author": "Jayquie",
-      "date": "2026-12-07T16:11:07.244Z",
-      "title": "[FEEDBACK] Players are leaving the game too early",
-      "excerpt_en": "Hey Fellow Developers, I’ve just pushed a new update to my project, Tower Defense Arena, focused on addressing early player retention, and I’d love to get a fresh pair of eyes on it. Previously, I noticed a heavy drop-off within the first 3 minutes of a player’s session. Since…",
-      "score": 5.9,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 39
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
-    },
-    {
-      "id": "devforum:5022154",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/require-by-string-aliases-now-available/5022154",
-      "author": "jblox1500",
-      "date": "2026-12-07T18:00:16.414Z",
-      "title": "Require-by-String Aliases Now Available",
-      "excerpt_en": "Hi Creators, We’re adding support for require-by-string aliases in Roblox. You can now give commonly used folders or packages a short name like @Shared or @Packages and require them from anywhere beneath that folder, you don’t need to use long script.Parent.Parent chains…",
-      "score": 4,
-      "tags": [
-        "platform"
-      ],
-      "engagement": {
-        "likes": 143,
-        "replies": 22,
-        "views": 1577
       },
       "first_seen": "2026-12-08T02:14:27.355Z"
     }
