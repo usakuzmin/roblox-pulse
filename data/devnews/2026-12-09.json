@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-09T11:39:10.691Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 101463
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90211
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 9,
+      "ms": 3232
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 150
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 238
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5017767",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
+      "author": "90gq31",
+      "date": "2026-12-05T11:51:43.040Z",
+      "title": "Unable to Remediate TextChatService API takedown without edit access",
+      "excerpt_en": "Our game Passport Plz was recently moderated for “failing to properly implement Roblox’s TextChatService API.” However, while we have the option to appeal, we do not have any way to remediate the issue, or for that matter know what item in our game violated the policy. Since the…",
+      "score": 8.4,
+      "tags": [],
+      "engagement": {
+        "likes": 213,
+        "replies": 14,
+        "views": 869
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
+      "id": "devforum:5022531",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-game-take-down-for-textchat-api/5022531",
+      "author": "Sicko_Poofy",
+      "date": "2026-12-07T23:34:23.144Z",
+      "title": "Roblox game take down for TextChat API",
+      "excerpt_en": "My game got taken down. I had 1500+ active users everyday. Then roblox restricted it back to 16+ then I got a warning for my game and it got taken down. Roblox moderation failed to explain how I fix this. I am now worried my growing game will be dead even if I get it back up…",
+      "score": 6.9,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 2,
+        "views": 64
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
+      "id": "devforum:5023819",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819",
+      "author": "north2170",
+      "date": "2026-12-08T22:07:12.433Z",
+      "title": "Need some help with improving Day 1 Retention on obby",
+      "excerpt_en": "Hi all, we’ve released our game on 29th Nov with daily ads, we’ve improved some stats as we gone along but D1 retention seems to be the one we’re struggling with atm image 1243×420 32.6 KB image 1292×386 13.7 KB We’ve introduced: daily rewards a more engaging start to the game…",
+      "score": 5.4,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 3,
+        "views": 42
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
+      "id": "devforum:5021861",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/textchatservice-api-takedown/5021861",
+      "author": "nqjf",
+      "date": "2026-12-07T15:16:07.287Z",
+      "title": "TextChatService API Takedown",
+      "excerpt_en": "This is completely unbelievable. I am not able to fix my game because my game had been taken down due to TextChatService API. I have appealed and I am not able to edit my game at all A violation like this should not immediately lead to a game being taken down. Instead should…",
+      "score": 4.2,
+      "tags": [],
+      "engagement": {
+        "likes": 7,
+        "replies": 3,
+        "views": 89
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
+      "id": "devforum:5024002",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-genre-tag-filtering-for-audio-in-the-toolbox/5024002",
+      "author": "BasedMannn",
+      "date": "2026-12-09T01:00:04.813Z",
+      "title": "Add Genre & Tag Filtering for Audio in the Toolbox",
+      "excerpt_en": "As a Roblox developer, it is currently difficult to find specific audio assets within the toolbox due to the lack of genre and tag based filtering. Currently, developers are primarily reliant on search queries to discover audio, which can often return irrelevant results and make…",
+      "score": 3.7,
+      "tags": [],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 46
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T18:43:13.648Z",
+  "generated_at": "2026-12-09T11:39:10.735Z",
   "from_files": [
-    "2026-12-05.json",
     "2026-12-06.json",
     "2026-12-07.json",
-    "2026-12-08.json"
+    "2026-12-08.json",
+    "2026-12-09.json"
   ],
   "items": [
     {
@@ -171,6 +171,23 @@
       "first_seen": "2026-12-07T08:28:33.621Z"
     },
     {
+      "id": "devforum:5017767",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
+      "author": "90gq31",
+      "date": "2026-12-05T11:51:43.040Z",
+      "title": "Unable to Remediate TextChatService API takedown without edit access",
+      "excerpt_en": "Our game Passport Plz was recently moderated for “failing to properly implement Roblox’s TextChatService API.” However, while we have the option to appeal, we do not have any way to remediate the issue, or for that matter know what item in our game violated the policy. Since the…",
+      "score": 8.4,
+      "tags": [],
+      "engagement": {
+        "likes": 213,
+        "replies": 14,
+        "views": 869
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
       "id": "devforum:5022561",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
@@ -191,26 +208,6 @@
       "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
-      "id": "devforum:5017476",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/feedback-the-players-are-leaving-the-game-way-too-early/5017476",
-      "author": "Jayquie",
-      "date": "2026-12-05T07:15:49.723Z",
-      "title": "[FEEDBACK] The players are leaving the game way too early",
-      "excerpt_en": "Hello fellow developers, I recently released my new game, Tower Defense Arena , and I’m looking for some honest, constructive feedback on the player experience. Looking at my analytics, I’ve noticed a significant early drop-off most new players are leaving within the first 10…",
-      "score": 8.2,
-      "tags": [
-        "metrics",
-        "discovery"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 20
-      },
-      "first_seen": "2026-12-05T07:59:58.833Z"
-    },
-    {
       "id": "devforum:5022158",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
@@ -229,6 +226,25 @@
         "views": 1598
       },
       "first_seen": "2026-12-08T02:14:27.355Z"
+    },
+    {
+      "id": "devforum:5022531",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-game-take-down-for-textchat-api/5022531",
+      "author": "Sicko_Poofy",
+      "date": "2026-12-07T23:34:23.144Z",
+      "title": "Roblox game take down for TextChat API",
+      "excerpt_en": "My game got taken down. I had 1500+ active users everyday. Then roblox restricted it back to 16+ then I got a warning for my game and it got taken down. Roblox moderation failed to explain how I fix this. I am now worried my growing game will be dead even if I get it back up…",
+      "score": 6.9,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 2,
+        "views": 64
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
     },
     {
       "id": "devforum:5017766",
@@ -265,25 +281,6 @@
         "views": 147
       },
       "first_seen": "2026-12-07T08:28:33.621Z"
-    },
-    {
-      "id": "devforum:5016792",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/i-made-a-christmas-farming-game-where-an-bear-steals-your-growing-gifts-feedback-welcome/5016792",
-      "author": "raw_ibow",
-      "date": "2026-12-04T22:51:44.329Z",
-      "title": "I made a Christmas farming game where an bear steals your growing gifts (feedback welcome)",
-      "excerpt_en": "Hello everyone I’ve just released my first Roblox game, Gift Garden: Winter Wake-Up I would love to hear your thoughts on it What is the game about It’s a winter-themed farming game that supports up to 4 players each player has their own farm with 10 plots but instead of crops…",
-      "score": 6.6,
-      "tags": [
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 5,
-        "replies": 2,
-        "views": 45
-      },
-      "first_seen": "2026-12-05T07:59:58.833Z"
     },
     {
       "id": "devforum:5022211",
