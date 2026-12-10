@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-10T03:17:36.592Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 104859
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90444
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 13,
+      "ms": 3879
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 148
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 231
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5025014",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/why-did-my-games-home-impressions-drop-off/5025014",
+      "author": "Exnivo",
+      "date": "2026-12-09T20:23:39.586Z",
+      "title": "Why did my game's Home impressions drop off?",
+      "excerpt_en": "Does somebody know what I should look at when Home impressions drop like this? My thumbnail got 2,980 impressions and 95 qualified plays from Dec 2 to 9, which comes out to a 3.19% qualified play-through rate. Impressions were up for the week overall, but they dropped pretty…",
+      "score": 15.8,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 46
+      },
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5016910",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910",
+      "author": "Ray1872",
+      "date": "2026-12-05T00:09:13.301Z",
+      "title": "[PLEASE READ THIS!] Roblox Has Left Me Sick, Broke and Ignored | 5 Threads, 300+ Likes, ZERO Staff Replies",
+      "excerpt_en": "What do you want to achieve? I want Roblox to finish the age rating review on our two games, Character Talk Simulator (Universe 9482469690) and AI Characters: Futurism (Universe 9897459557), and give them whatever rating the rules require. If something is still wrong, I want…",
+      "score": 10.4,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 18,
+        "replies": 10,
+        "views": 393
+      },
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5013799",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/two-games-stuck-in-48-hour-final-review-for-5-months-requesting-arbitration/5013799",
+      "author": "PixeIsor",
+      "date": "2026-12-03T16:13:03.053Z",
+      "title": "Two Games Stuck in \"48 Hour\" Final Review for 5 MONTHS | Requesting Arbitration",
+      "excerpt_en": "Hi everyone, I own two ROBLOX games, Character Talk Simulator and AI Characters: Futurism. Both have been stuck in the under 16 “final review” since July. The Manage Audience page says this takes up to 48 hours. It has been five months. Character Talk Simulator: Character Talk…",
+      "score": 9.5,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 17,
+        "replies": 6,
+        "views": 244
+      },
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
+      "author": null,
+      "date": "2026-12-09T15:48:00.000Z",
+      "title": "What does it take to build and sustain a game on Roblox?",
+      "excerpt_en": "Roblox has become an important platform for independent developers, offering the possibility to create experiences that can reach a large audience without the infrastructure traditionally needed for multiplayer games development. For Bohdan Verteletskyi, creator of Crazy Pilots…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders/",
+      "author": null,
+      "date": "2026-12-09T15:05:00.000Z",
+      "title": "\"The users are already here\": Why Roblox's Mohamed El Sheakh wants Arab players to become builders",
+      "excerpt_en": "When Roblox's Mohamed El Sheakh asks a room who plays games, almost every hand goes up. When he asks who makes them, he expects fewer than one in a hundred. For those who do build, the hard part comes after launch. \"The number one challenge that you would face is getting users,\"…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5025106",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/atmosphere-fog-can-now-start-away-from-the-camera/5025106",
+      "author": "gelkros",
+      "date": "2026-12-09T21:34:16.228Z",
+      "title": "Atmosphere Fog Can Now Start Away From the Camera",
+      "excerpt_en": "Hi Creators, Today we’re adding a new property, Atmosphere.StartDistance , to our Atmosphere fog. Atmosphere fog has always started right at the camera. That’s great for dense, close-in haze, but it meant you couldn’t have crisp, clear foreground and atmospheric depth in the…",
+      "score": 3.5,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 138,
+        "replies": 11,
+        "views": 1270
+      },
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b1321baae8e5f7d3998c440",
+      "source": "deconstructoroffun",
+      "url": "https://www.deconstructoroffun.com/blog/dressmaker-is-a-glass-of-water-in-hell",
+      "author": "Michail Katkoff",
+      "date": "2026-12-09T15:17:29.000Z",
+      "title": "Dressmaker Is a Glass of Water in Hell",
+      "excerpt_en": "By Phillip Black , the Game Economist and a co-host of the Deconstructor of Fun podcast. Despite explosive growth in female gamers, most interestingly, and most often ignored, older female gamers, markets have been sluggish to respond. The deeper exploration of how games can…",
+      "score": 3,
+      "tags": [
+        "analyst",
+        "revenue",
+        "monetization",
+        "story",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-10T03:17:36.592Z"
+    }
+  ]
+}
