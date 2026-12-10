@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:17:36.644Z",
+  "generated_at": "2026-12-10T22:59:30.503Z",
   "from_files": [
     "2026-12-07.json",
     "2026-12-08.json",
@@ -48,6 +48,27 @@
         "views": 73
       },
       "first_seen": "2026-12-08T18:43:13.591Z"
+    },
+    {
+      "id": "devforum:5025939",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939",
+      "author": "strangefancypants",
+      "date": "2026-12-10T14:33:04.194Z",
+      "title": "Game taken down for \"Bullying and Discrimination\"",
+      "excerpt_en": "image 1421×265 41.8 KB image 629×785 23.2 KB Game (place) ID: 80120745517483 Reference ID: d51c6b2b-fe7d-4cd5-af87-d19b34f035f7 My game is a cartoon grand strategy game in the countryball style, it has nothing even remotely to do with bullying or discrimination, and there are…",
+      "score": 14.5,
+      "tags": [
+        "metrics",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 3,
+        "views": 109
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
     },
     {
       "id": "devforum:5023494",
@@ -205,6 +226,26 @@
       "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
+      "id": "devforum:5026424",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
+      "author": "AForgottenHat",
+      "date": "2026-12-10T21:01:07.175Z",
+      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
+      "excerpt_en": "Hello Creators! Based on your feedback, we’ve shipped a set of badge updates that give you more data in fewer calls. Until now, you could check only 10 badges per call, you couldn’t see when a player earned a badge, and failing badge calls were hard to spot. We’ve addressed this…",
+      "score": 8.1,
+      "tags": [
+        "platform",
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 81,
+        "replies": 17,
+        "views": 699
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
+    },
+    {
       "id": "devforum:5022158",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
@@ -258,45 +299,6 @@
         "views": 64
       },
       "first_seen": "2026-12-09T11:39:10.691Z"
-    },
-    {
-      "id": "devforum:5020883",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/free-roblox-ui-icon-pack-100-essential-vector-icons-simulator-cartoon-outlined/5020883",
-      "author": "9phot",
-      "date": "2026-12-06T20:51:42.715Z",
-      "title": "Free Roblox UI Icon Pack - 100+ Essential Vector Icons (Simulator, Cartoon, Outlined)",
-      "excerpt_en": "uibyte-banner 1600×400 301 KB Free Roblox UI Icon Pack - 100+ Essential Vector Icons Hey everyone! I’m releasing a free pack of UI icons that I’ve been developing personally that I think every Roblox game and every Roblox dev would find useful. Feel free to use them for any game…",
-      "score": 6.7,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 6,
-        "replies": 1,
-        "views": 147
-      },
-      "first_seen": "2026-12-07T08:28:33.621Z"
-    },
-    {
-      "id": "devforum:5022211",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/be-part-of-what%E2%80%99s-next-for-2d-on-roblox/5022211",
-      "author": "missmandypanda",
-      "date": "2026-12-07T18:47:25.521Z",
-      "title": "Be Part of What’s Next for 2D on Roblox",
-      "excerpt_en": "Hi Creators, At RDC, we shared our plans to make 2D games easier to build on Roblox. Today, many of those tools are now in Studio, either fully released or in Studio Beta. We expect all these tools to be released in early 2027, so you’ll be able to publish games using any…",
-      "score": 6.5,
-      "tags": [
-        "platform",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 110,
-        "replies": 33,
-        "views": 1647
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
     }
   ]
 }

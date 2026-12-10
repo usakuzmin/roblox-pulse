@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-10T03:17:36.592Z",
+  "generated_at": "2026-12-10T22:59:30.451Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 104859
+      "ms": 103902
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90444
+      "ms": 30250
     },
     "rss": {
       "ok": true,
-      "fetched": 13,
-      "ms": 3879
+      "fetched": 12,
+      "ms": 4622
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 148
+      "ms": 222
     },
     "hackernews": {
       "ok": true,
       "fetched": 1,
-      "ms": 231
+      "ms": 218
     }
   },
   "items": [
@@ -49,6 +49,27 @@
         "views": 46
       },
       "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5025939",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939",
+      "author": "strangefancypants",
+      "date": "2026-12-10T14:33:04.194Z",
+      "title": "Game taken down for \"Bullying and Discrimination\"",
+      "excerpt_en": "image 1421×265 41.8 KB image 629×785 23.2 KB Game (place) ID: 80120745517483 Reference ID: d51c6b2b-fe7d-4cd5-af87-d19b34f035f7 My game is a cartoon grand strategy game in the countryball style, it has nothing even remotely to do with bullying or discrimination, and there are…",
+      "score": 14.5,
+      "tags": [
+        "metrics",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 3,
+        "views": 109
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
     },
     {
       "id": "devforum:5016910",
@@ -89,6 +110,26 @@
       "first_seen": "2026-12-10T03:17:36.592Z"
     },
     {
+      "id": "devforum:5026424",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
+      "author": "AForgottenHat",
+      "date": "2026-12-10T21:01:07.175Z",
+      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
+      "excerpt_en": "Hello Creators! Based on your feedback, we’ve shipped a set of badge updates that give you more data in fewer calls. Until now, you could check only 10 badges per call, you couldn’t see when a player earned a badge, and failing badge calls were hard to spot. We’ve addressed this…",
+      "score": 8.1,
+      "tags": [
+        "platform",
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 81,
+        "replies": 17,
+        "views": 699
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
+    },
+    {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
       "source": "pocketgamer.biz",
       "url": "https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
@@ -103,6 +144,25 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5025577",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/officially-host-future-sale-votes-on-roblox/5025577",
+      "author": "AudioCreation1",
+      "date": "2026-12-10T05:36:37.965Z",
+      "title": "Officially Host Future Sale Votes on Roblox",
+      "excerpt_en": "Doing this allows greater control and/or moderation over votes, and should be the method going forward. Using X/Twitter for advertising is one thing but running official votes on there comes off as cheap and lack of one’s own identity. Votes can be rigged, so having a more…",
+      "score": 4.3,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 43
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders/",
@@ -137,6 +197,23 @@
         "views": 1270
       },
       "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5025907",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-1-pogo-jump-every-second-a-solo-made-simulator/5025907",
+      "author": "Closelands",
+      "date": "2026-12-10T14:05:42.264Z",
+      "title": "[Feedback] +1 Pogo Jump Every Second - a solo-made simulator",
+      "excerpt_en": "Hi everyone! I’m a solo developer behind Closelands , and I just released my latest game: +1 Pogo Jump Every Second The loop: every second you bounce, your Jump power grows. You charge a pogo jump (release in the green zone for a PERFECT jump), clear a wall, land on a WIN pad…",
+      "score": 3.5,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 2,
+        "views": 56
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
     },
     {
       "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b1321baae8e5f7d3998c440",
