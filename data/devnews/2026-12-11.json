@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-11T15:20:16.232Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 100532
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90166
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 13,
+      "ms": 3971
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 230
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 2050
+    }
+  },
+  "items": [
+    {
+      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b1baa877b23b22a35569c2d",
+      "source": "deconstructoroffun",
+      "url": "https://www.deconstructoroffun.com/blog/golden-twig-2026-nominations",
+      "author": "Michail Katkoff",
+      "date": "2026-12-11T07:47:19.000Z",
+      "title": "(VOTING OPEN) Golden TWIG 2026: The Most Honest Awards in the Industry, Year Four",
+      "excerpt_en": "Before you scroll down to see if your studio, your favorite launch, or one of our own bad takes made the ballot, a quick public service announcement from Epictetus: &mdash; Epictetus Just keep that handy. Deep breaths, everybody. It’s Golden TWIG season… The Golden TWIGs are…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-11T15:20:16.232Z"
+    },
+    {
+      "id": "devforum:5027138",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-can-i-report-suspected-downvote-botting-across-18-roblox-experiences/5027138",
+      "author": "SimplRep",
+      "date": "2026-12-11T12:20:53.041Z",
+      "title": "How can I report suspected downvote botting across 18 Roblox experiences?",
+      "excerpt_en": "Hi everyone, Since early October, I’ve noticed a pattern across 18 Roblox experiences I’ve released. It usually happens on the first or second day of a sponsored ad campaign. A new experience picks up around 20–30 downvotes within 10–15 minutes, then voting goes back to its…",
+      "score": 5.5,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 41
+      },
+      "first_seen": "2026-12-11T15:20:16.232Z"
+    }
+  ]
+}
