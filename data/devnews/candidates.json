@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T15:20:16.294Z",
+  "generated_at": "2026-12-12T09:45:11.858Z",
   "from_files": [
-    "2026-12-08.json",
     "2026-12-09.json",
     "2026-12-10.json",
-    "2026-12-11.json"
+    "2026-12-11.json",
+    "2026-12-12.json"
   ],
   "items": [
     {
@@ -29,27 +29,6 @@
       "first_seen": "2026-12-10T03:17:36.592Z"
     },
     {
-      "id": "devforum:5023155",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/our-game-reached-the-top-40-on-roblox-and-was-taken-down-how-do-we-get-it-back-up/5023155",
-      "author": "Kasper_RDS",
-      "date": "2026-12-08T11:55:01.051Z",
-      "title": "Our game reached the Top 40 on Roblox and was taken down. How do we get it back up?",
-      "excerpt_en": "Hey everyone, I’m Kasper, one of the developers of 13 Days to Escape . Our game peaked at 50,000 concurrent players, reached the Top 40 on Roblox, and was still in the Top 100 when it was taken down. Within ten minutes of the takedown, we removed the content we believed was the…",
-      "score": 15.6,
-      "tags": [
-        "metrics",
-        "story",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 3,
-        "replies": 0,
-        "views": 73
-      },
-      "first_seen": "2026-12-08T18:43:13.591Z"
-    },
-    {
       "id": "devforum:5025939",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939",
@@ -71,64 +50,23 @@
       "first_seen": "2026-12-10T22:59:30.451Z"
     },
     {
-      "id": "devforum:5023494",
+      "id": "devforum:5027773",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/experience-stuck-at-16-after-being-brought-back/5023494",
-      "author": "Flaming511",
-      "date": "2026-12-08T17:36:02.944Z",
-      "title": "Experience stuck at 16+ after being brought back",
-      "excerpt_en": "Strange Bathtub War (Game ID: 16220287667), an experience with over 100M visits that was rated All Ages for a long time. What happened: The game was taken down for a TextChatService “Misusing Roblox Systems” violation. We fixed the issue: admin messaging is owner-only…",
-      "score": 13.4,
+      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
+      "author": "Roblox",
+      "date": "2026-12-11T22:10:46.902Z",
+      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
+      "excerpt_en": "Hi Creators, We know that community-built launchers, bootstrappers, and browser extensions are created to help players personalize their gaming experiences. At the same time, keeping Roblox safe, fair, and reliable requires clear guardrails around how external software interacts…",
+      "score": 13.5,
       "tags": [
-        "metrics",
-        "numbers"
+        "ads"
       ],
       "engagement": {
-        "likes": 116,
-        "replies": 1,
-        "views": 344
+        "likes": 230,
+        "replies": 53,
+        "views": 2159
       },
-      "first_seen": "2026-12-08T18:43:13.591Z"
-    },
-    {
-      "id": "devforum:5022339",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/show-top-performing-moments-for-our-experiences-in-creator-analytics/5022339",
-      "author": "Ponchokings",
-      "date": "2026-12-07T20:32:04.501Z",
-      "title": "Show top-performing \"Moments\" for our experiences in Creator Analytics",
-      "excerpt_en": "As a Roblox developer, it is currently too hard to see which Moments players are making in my experience and which ones do well . Players are already recording and sharing clips of our games in the Moments tab. Those clips show what they find fun, funny or worth sharing, but…",
-      "score": 12.8,
-      "tags": [
-        "metrics",
-        "marketing",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 26
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
-    },
-    {
-      "id": "devforum:5022623",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-can-i-improve-the-quality-and-player-retention-of-my-racing-game/5022623",
-      "author": "MSDLF",
-      "date": "2026-12-08T01:08:25.772Z",
-      "title": "How can I improve the quality and player retention of my racing game?",
-      "excerpt_en": "How can I improve the quality and player retention of my racing game? I’ve been developing a multiplayer racing game called Downhill Rush, where players race down procedurally generated roads at extreme speeds, avoid obstacles, use weapons and compete against other players or AI…",
-      "score": 12,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 1,
-        "views": 13
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
+      "first_seen": "2026-12-12T09:45:11.810Z"
     },
     {
       "id": "devforum:5016910",
@@ -169,6 +107,25 @@
       "first_seen": "2026-12-10T03:17:36.592Z"
     },
     {
+      "id": "devforum:5021729",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/modernizing-the-shadow-pipeline-better-large-scalelong-distance-stability-and-adaptive-frame-time-scaling/5021729",
+      "author": "Dev_Harp",
+      "date": "2026-12-07T13:02:13.489Z",
+      "title": "Modernizing the Shadow Pipeline: Better Large-Scale/Long-Distance Stability and Adaptive Frame-Time Scaling",
+      "excerpt_en": "The Problems I Am Facing 1. Visual breakdown on large builds and at distance (harsh Voxel pop-in & shadow dropouts) When working with large buildings and open-world sightlines, the current Cascaded Shadow Map (CSM) pipeline breaks down visually in two major ways: Abrupt…",
+      "score": 8.5,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 15,
+        "replies": 3,
+        "views": 195
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
       "id": "devforum:5017767",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
@@ -184,26 +141,6 @@
         "views": 869
       },
       "first_seen": "2026-12-09T11:39:10.691Z"
-    },
-    {
-      "id": "devforum:5022561",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
-      "author": "runlola_run24",
-      "date": "2026-12-08T00:03:59.949Z",
-      "title": "Introducing Spawn Effects",
-      "excerpt_en": "Hi Creators, Starting tomorrow, players with a free or paid Plus subscription can equip their avatars with Spawn Effects, which are short animations that play when an avatar enters or respawns in a game. Players with a free Plus subscription will need to upgrade to a paid…",
-      "score": 8.3,
-      "tags": [
-        "platform",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 150,
-        "replies": 37,
-        "views": 1383
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
       "id": "devforum:5026424",
@@ -224,26 +161,6 @@
         "views": 699
       },
       "first_seen": "2026-12-10T22:59:30.451Z"
-    },
-    {
-      "id": "devforum:5022158",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
-      "author": "quazotheduck",
-      "date": "2026-12-07T18:03:01.486Z",
-      "title": "Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management",
-      "excerpt_en": "Hi Creators, When something breaks in your game, you usually find out from player complaints, with no way to see what happened on their device. Until now, you had to reproduce the issue yourself, or ask players to send you their logs or dumps. Most players don’t know how to do…",
-      "score": 7.9,
-      "tags": [
-        "platform",
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 71,
-        "replies": 11,
-        "views": 1598
-      },
-      "first_seen": "2026-12-08T02:14:27.355Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
@@ -296,6 +213,83 @@
         "views": 64
       },
       "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
+      "id": "devforum:5027583",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
+      "author": "reality3drocks",
+      "date": "2026-12-11T19:25:18.970Z",
+      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "excerpt_en": "Hi Creators, As shared at RDC 2026 , we’re improving the expressiveness of our materials. Today, we’re opening up Materials Early Access: Coat, Occlusion, and New Surface Controls , with the first set of those improvements. We want them in your hands as soon as possible so your…",
+      "score": 6.6,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 393,
+        "replies": 63,
+        "views": 2647
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5027138",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-can-i-report-suspected-downvote-botting-across-18-roblox-experiences/5027138",
+      "author": "SimplRep",
+      "date": "2026-12-11T12:20:53.041Z",
+      "title": "How can I report suspected downvote botting across 18 Roblox experiences?",
+      "excerpt_en": "Hi everyone, Since early October, I’ve noticed a pattern across 18 Roblox experiences I’ve released. It usually happens on the first or second day of a sponsored ad campaign. A new experience picks up around 20–30 downvotes within 10–15 minutes, then voting goes back to its…",
+      "score": 5.5,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 41
+      },
+      "first_seen": "2026-12-11T15:20:16.232Z"
+    },
+    {
+      "id": "devforum:5023819",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819",
+      "author": "north2170",
+      "date": "2026-12-08T22:07:12.433Z",
+      "title": "Need some help with improving Day 1 Retention on obby",
+      "excerpt_en": "Hi all, we’ve released our game on 29th Nov with daily ads, we’ve improved some stats as we gone along but D1 retention seems to be the one we’re struggling with atm image 1243×420 32.6 KB image 1292×386 13.7 KB We’ve introduced: daily rewards a more engaging start to the game…",
+      "score": 5.4,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 3,
+        "views": 42
+      },
+      "first_seen": "2026-12-09T11:39:10.691Z"
+    },
+    {
+      "id": "devforum:5027794",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
+      "author": "robteikoku",
+      "date": "2026-12-11T22:30:09.114Z",
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "excerpt_en": "Hi Creators, Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() will no longer populate the ProductId field when called with Enum.InfoType.Asset or Enum.InfoType.GamePass . Calls that omit the InfoType parameter default to Enum.InfoType.Asset and are also…",
+      "score": 5.1,
+      "tags": [
+        "platform",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 29,
+        "replies": 5,
+        "views": 1087
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
     }
   ]
 }

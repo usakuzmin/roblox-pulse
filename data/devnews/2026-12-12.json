@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-12T09:45:11.810Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 97576
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90431
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 13,
+      "ms": 3707
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 224
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 2390
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5027773",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
+      "author": "Roblox",
+      "date": "2026-12-11T22:10:46.902Z",
+      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
+      "excerpt_en": "Hi Creators, We know that community-built launchers, bootstrappers, and browser extensions are created to help players personalize their gaming experiences. At the same time, keeping Roblox safe, fair, and reliable requires clear guardrails around how external software interacts…",
+      "score": 13.5,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 230,
+        "replies": 53,
+        "views": 2159
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5021729",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/modernizing-the-shadow-pipeline-better-large-scalelong-distance-stability-and-adaptive-frame-time-scaling/5021729",
+      "author": "Dev_Harp",
+      "date": "2026-12-07T13:02:13.489Z",
+      "title": "Modernizing the Shadow Pipeline: Better Large-Scale/Long-Distance Stability and Adaptive Frame-Time Scaling",
+      "excerpt_en": "The Problems I Am Facing 1. Visual breakdown on large builds and at distance (harsh Voxel pop-in & shadow dropouts) When working with large buildings and open-world sightlines, the current Cascaded Shadow Map (CSM) pipeline breaks down visually in two major ways: Abrupt…",
+      "score": 8.5,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 15,
+        "replies": 3,
+        "views": 195
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5027583",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
+      "author": "reality3drocks",
+      "date": "2026-12-11T19:25:18.970Z",
+      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "excerpt_en": "Hi Creators, As shared at RDC 2026 , we’re improving the expressiveness of our materials. Today, we’re opening up Materials Early Access: Coat, Occlusion, and New Surface Controls , with the first set of those improvements. We want them in your hands as soon as possible so your…",
+      "score": 6.6,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 393,
+        "replies": 63,
+        "views": 2647
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5027794",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
+      "author": "robteikoku",
+      "date": "2026-12-11T22:30:09.114Z",
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "excerpt_en": "Hi Creators, Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() will no longer populate the ProductId field when called with Enum.InfoType.Asset or Enum.InfoType.GamePass . Calls that omit the InfoType parameter default to Enum.InfoType.Asset and are also…",
+      "score": 5.1,
+      "tags": [
+        "platform",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 29,
+        "replies": 5,
+        "views": 1087
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5027517",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
+      "author": "WallsAreForClimbing",
+      "date": "2026-12-11T18:19:37.730Z",
+      "title": "Introducing Roblox Archives (.rbx)",
+      "excerpt_en": "Hey everyone, We’re excited to introduce Roblox Archives ( .rbx ) , a new file format for Roblox places and models designed to make your content easier to access, modify, and build tools around. Archives are the first-step towards better workflows for creating, organizing, and…",
+      "score": 4.3,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 154,
+        "replies": 29,
+        "views": 2238
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5027755",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
+      "author": "archedbug886",
+      "date": "2026-12-11T21:52:51.935Z",
+      "title": "New Visual Audio Debugging Tools in Studio",
+      "excerpt_en": "Hi Creators, We’re launching two built-in Studio plugins, the Audio Viewport Visualizations and the Audio Activity Monitor, which show detailed information about every audio source in your game. Until now, finding a Sound or AudioEmitter meant digging through the Explorer, with…",
+      "score": 3,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 90,
+        "replies": 10,
+        "views": 972
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    }
+  ]
+}
