@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-13T04:38:14.734Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 99998
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90452
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 13,
+      "ms": 3711
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 416
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 302
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5029450",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450",
+      "author": "klautu88",
+      "date": "2026-12-12T21:45:38.366Z",
+      "title": "Home Recommendations barely show my game and only ~1% of viewers play it. What am I doing wrong with my thumbnails?",
+      "excerpt_en": "Hi everyone! I’m making “Anime Forest”, an idle/collection game for kids and young teens: you collect anime heroes, they chop trees for you (even while you’re offline), you sell the logs, level up heroes and axes and unlock new forests. Game: Anime Forest | Play on Roblox I want…",
+      "score": 28,
+      "tags": [
+        "revenue",
+        "metrics",
+        "ads",
+        "marketing",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 5,
+        "views": 60
+      },
+      "first_seen": "2026-12-13T04:38:14.734Z"
+    },
+    {
+      "id": "devforum:5029678",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-long-does-it-actually-take-to-receive-creator-store-payouts/5029678",
+      "author": "9GAMESBOY",
+      "date": "2026-12-13T00:35:37.882Z",
+      "title": "How long does it actually take to receive Creator Store payouts?",
+      "excerpt_en": "Hey everyone! I’d like to hear from experienced Creator Store sellers about how the payout process actually works. According to the documentation, earnings are held in escrow for 30 days and paid out monthly. However, I’m a little confused about when earnings move from Pending…",
+      "score": 11.9,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 3,
+        "views": 36
+      },
+      "first_seen": "2026-12-13T04:38:14.734Z"
+    },
+    {
+      "id": "devforum:5021924",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/sunny-farm-a-calm-farm-game-where-every-customer-judges-your-price-would-you-try-the-first-5-minutes/5021924",
+      "author": "Gerane969",
+      "date": "2026-12-07T16:20:13.896Z",
+      "title": "Sunny Farm: a calm farm game where every customer judges your price. Would you try the first 5 minutes?",
+      "excerpt_en": "Play Sunny Farm: Grow & Sell (free; rated 16+ for now, under-16 accounts can ask a parent to unlock it) Hi! Sunny Farm is a small, calm farming game. I’m looking for a few people to play the first 5 to 10 minutes and tell me where it gets confusing or boring. What you do Grow 18…",
+      "score": 3.3,
+      "tags": [],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 83
+      },
+      "first_seen": "2026-12-13T04:38:14.734Z"
+    }
+  ]
+}

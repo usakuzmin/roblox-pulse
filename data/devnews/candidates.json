@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-12T09:45:11.858Z",
+  "generated_at": "2026-12-13T04:38:14.793Z",
   "from_files": [
-    "2026-12-09.json",
     "2026-12-10.json",
     "2026-12-11.json",
-    "2026-12-12.json"
+    "2026-12-12.json",
+    "2026-12-13.json"
   ],
   "items": [
+    {
+      "id": "devforum:5029450",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450",
+      "author": "klautu88",
+      "date": "2026-12-12T21:45:38.366Z",
+      "title": "Home Recommendations barely show my game and only ~1% of viewers play it. What am I doing wrong with my thumbnails?",
+      "excerpt_en": "Hi everyone! I’m making “Anime Forest”, an idle/collection game for kids and young teens: you collect anime heroes, they chop trees for you (even while you’re offline), you sell the logs, level up heroes and axes and unlock new forests. Game: Anime Forest | Play on Roblox I want…",
+      "score": 28,
+      "tags": [
+        "revenue",
+        "metrics",
+        "ads",
+        "marketing",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 5,
+        "views": 60
+      },
+      "first_seen": "2026-12-13T04:38:14.734Z"
+    },
     {
       "id": "devforum:5025014",
       "source": "devforum",
@@ -69,6 +93,25 @@
       "first_seen": "2026-12-12T09:45:11.810Z"
     },
     {
+      "id": "devforum:5029678",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-long-does-it-actually-take-to-receive-creator-store-payouts/5029678",
+      "author": "9GAMESBOY",
+      "date": "2026-12-13T00:35:37.882Z",
+      "title": "How long does it actually take to receive Creator Store payouts?",
+      "excerpt_en": "Hey everyone! I’d like to hear from experienced Creator Store sellers about how the payout process actually works. According to the documentation, earnings are held in escrow for 30 days and paid out monthly. However, I’m a little confused about when earnings move from Pending…",
+      "score": 11.9,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 3,
+        "views": 36
+      },
+      "first_seen": "2026-12-13T04:38:14.734Z"
+    },
+    {
       "id": "devforum:5016910",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910",
@@ -126,23 +169,6 @@
       "first_seen": "2026-12-12T09:45:11.810Z"
     },
     {
-      "id": "devforum:5017767",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/unable-to-remediate-textchatservice-api-takedown-without-edit-access/5017767",
-      "author": "90gq31",
-      "date": "2026-12-05T11:51:43.040Z",
-      "title": "Unable to Remediate TextChatService API takedown without edit access",
-      "excerpt_en": "Our game Passport Plz was recently moderated for “failing to properly implement Roblox’s TextChatService API.” However, while we have the option to appeal, we do not have any way to remediate the issue, or for that matter know what item in our game violated the policy. Since the…",
-      "score": 8.4,
-      "tags": [],
-      "engagement": {
-        "likes": 213,
-        "replies": 14,
-        "views": 869
-      },
-      "first_seen": "2026-12-09T11:39:10.691Z"
-    },
-    {
       "id": "devforum:5026424",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
@@ -196,25 +222,6 @@
       "first_seen": "2026-12-11T15:20:16.232Z"
     },
     {
-      "id": "devforum:5022531",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roblox-game-take-down-for-textchat-api/5022531",
-      "author": "Sicko_Poofy",
-      "date": "2026-12-07T23:34:23.144Z",
-      "title": "Roblox game take down for TextChat API",
-      "excerpt_en": "My game got taken down. I had 1500+ active users everyday. Then roblox restricted it back to 16+ then I got a warning for my game and it got taken down. Roblox moderation failed to explain how I fix this. I am now worried my growing game will be dead even if I get it back up…",
-      "score": 6.9,
-      "tags": [
-        "story"
-      ],
-      "engagement": {
-        "likes": 7,
-        "replies": 2,
-        "views": 64
-      },
-      "first_seen": "2026-12-09T11:39:10.691Z"
-    },
-    {
       "id": "devforum:5027583",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
@@ -253,25 +260,6 @@
       "first_seen": "2026-12-11T15:20:16.232Z"
     },
     {
-      "id": "devforum:5023819",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/need-some-help-with-improving-day-1-retention-on-obby/5023819",
-      "author": "north2170",
-      "date": "2026-12-08T22:07:12.433Z",
-      "title": "Need some help with improving Day 1 Retention on obby",
-      "excerpt_en": "Hi all, we’ve released our game on 29th Nov with daily ads, we’ve improved some stats as we gone along but D1 retention seems to be the one we’re struggling with atm image 1243×420 32.6 KB image 1292×386 13.7 KB We’ve introduced: daily rewards a more engaging start to the game…",
-      "score": 5.4,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 3,
-        "replies": 3,
-        "views": 42
-      },
-      "first_seen": "2026-12-09T11:39:10.691Z"
-    },
-    {
       "id": "devforum:5027794",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
@@ -290,6 +278,25 @@
         "views": 1087
       },
       "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5025577",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/officially-host-future-sale-votes-on-roblox/5025577",
+      "author": "AudioCreation1",
+      "date": "2026-12-10T05:36:37.965Z",
+      "title": "Officially Host Future Sale Votes on Roblox",
+      "excerpt_en": "Doing this allows greater control and/or moderation over votes, and should be the method going forward. Using X/Twitter for advertising is one thing but running official votes on there comes off as cheap and lack of one’s own identity. Votes can be rigged, so having a more…",
+      "score": 4.3,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 43
+      },
+      "first_seen": "2026-12-10T22:59:30.451Z"
     }
   ]
 }
