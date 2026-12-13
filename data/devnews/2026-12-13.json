@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T04:38:14.734Z",
+  "generated_at": "2026-12-13T21:52:23.152Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 99998
+      "ms": 96039
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90452
+      "ms": 30091
     },
     "rss": {
       "ok": true,
-      "fetched": 13,
-      "ms": 3711
+      "fetched": 12,
+      "ms": 3593
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 416
+      "ms": 159
     },
     "hackernews": {
       "ok": true,
       "fetched": 0,
-      "ms": 302
+      "ms": 216
     }
   },
   "items": [
@@ -71,6 +71,59 @@
         "views": 36
       },
       "first_seen": "2026-12-13T04:38:14.734Z"
+    },
+    {
+      "id": "devforum:5028947",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947",
+      "author": "Alexandru2201913",
+      "date": "2026-12-12T16:51:56.478Z",
+      "title": "AddService - REVOLUTIONARY Invention for Roblox developers",
+      "excerpt_en": "We have designed for tens of hours. We have coded for days without break. We are happy to present AddService: A carefully crafted module, designed to save users time from writing code. Are you tired of typing this over and over? local x = 1 + 2 Watch the brilliance of AddService…",
+      "score": 10.2,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 56,
+        "replies": 17,
+        "views": 423
+      },
+      "first_seen": "2026-12-13T21:52:23.152Z"
+    },
+    {
+      "id": "devforum:5029343",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343",
+      "author": "Konjointed",
+      "date": "2026-12-12T20:40:38.692Z",
+      "title": "What are bigger games doing better than mine?",
+      "excerpt_en": "I released my first game , which I don’t take credit for since it is more or less a clone of an existing game not on Roblox I wanted to make it because I thought it would have potential since it has a lot of similar elements to these bigger games. It has a simple loop, it’s easy…",
+      "score": 4.8,
+      "tags": [],
+      "engagement": {
+        "likes": 14,
+        "replies": 3,
+        "views": 119
+      },
+      "first_seen": "2026-12-13T21:52:23.152Z"
+    },
+    {
+      "id": "devforum:5024351",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351",
+      "author": "Gerane969",
+      "date": "2026-12-09T08:19:30.353Z",
+      "title": "Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?",
+      "excerpt_en": "Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays coins, and you spend them on 7 gloves…",
+      "score": 4.7,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 8,
+        "views": 124
+      },
+      "first_seen": "2026-12-13T21:52:23.152Z"
     },
     {
       "id": "devforum:5021924",

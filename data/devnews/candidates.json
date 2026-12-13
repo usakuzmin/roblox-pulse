@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:38:14.793Z",
+  "generated_at": "2026-12-13T21:52:23.218Z",
   "from_files": [
     "2026-12-10.json",
     "2026-12-11.json",
@@ -129,6 +129,25 @@
         "views": 393
       },
       "first_seen": "2026-12-10T03:17:36.592Z"
+    },
+    {
+      "id": "devforum:5028947",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947",
+      "author": "Alexandru2201913",
+      "date": "2026-12-12T16:51:56.478Z",
+      "title": "AddService - REVOLUTIONARY Invention for Roblox developers",
+      "excerpt_en": "We have designed for tens of hours. We have coded for days without break. We are happy to present AddService: A carefully crafted module, designed to save users time from writing code. Are you tired of typing this over and over? local x = 1 + 2 Watch the brilliance of AddService…",
+      "score": 10.2,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 56,
+        "replies": 17,
+        "views": 423
+      },
+      "first_seen": "2026-12-13T21:52:23.152Z"
     },
     {
       "id": "devforum:5013799",
@@ -278,25 +297,6 @@
         "views": 1087
       },
       "first_seen": "2026-12-12T09:45:11.810Z"
-    },
-    {
-      "id": "devforum:5025577",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/officially-host-future-sale-votes-on-roblox/5025577",
-      "author": "AudioCreation1",
-      "date": "2026-12-10T05:36:37.965Z",
-      "title": "Officially Host Future Sale Votes on Roblox",
-      "excerpt_en": "Doing this allows greater control and/or moderation over votes, and should be the method going forward. Using X/Twitter for advertising is one thing but running official votes on there comes off as cheap and lack of one’s own identity. Votes can be rigged, so having a more…",
-      "score": 4.3,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 43
-      },
-      "first_seen": "2026-12-10T22:59:30.451Z"
     }
   ]
 }
