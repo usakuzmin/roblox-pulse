@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-14T14:24:50.313Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 99233
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90336
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 12,
+      "ms": 3960
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 160
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 307
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5031352",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352",
+      "author": "HotFire_44",
+      "date": "2026-12-14T03:35:44.515Z",
+      "title": "Huge CCU drop after Thumbnail Changes",
+      "excerpt_en": "Hi everyone, My game got picked up by Home recommendations around Dec 10–12 and was stable at 300–500 CCU (lowest point around 200). On Dec 13, during that wave, I added 3 new thumbnails next to my best one. Within about 30 minutes my CCU dropped by roughly 50% (300 → 155). The…",
+      "score": 23.6,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 80
+      },
+      "first_seen": "2026-12-14T14:24:50.313Z"
+    },
+    {
+      "id": "devforum:5031206",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206",
+      "author": "BlazeGamer201002",
+      "date": "2026-12-14T00:38:47.685Z",
+      "title": "Are these game stats saveable?",
+      "excerpt_en": "Hey everyone, I’ve been working on a car combat game called Battle Cars , and our average playtime has been sitting at around 6 minutes for a while now. Our PTR is really good, and some of the stats are decent, but our playtime really seems to suffer. Are these stats…",
+      "score": 8.2,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 3,
+        "views": 84
+      },
+      "first_seen": "2026-12-14T14:24:50.313Z"
+    },
+    {
+      "id": "devforum:5031140",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-simulator-ui-kit-lite-for-roblox-studio-glossy-buttons-panels-stat-bars-rarity-tags-icons-pngsvg-9-slice-values/5031140",
+      "author": "ClermontPixelCo",
+      "date": "2026-12-13T23:17:25.448Z",
+      "title": "[FREE] Simulator UI Kit LITE for Roblox Studio: glossy buttons, panels, stat bars, rarity tags + icons (PNG/SVG, 9-slice values)",
+      "excerpt_en": "Hey everyone! I’m sharing the free LITE sample of our Simulator UI Kit: a glossy cartoon UI set for simulator, clicker and pet games in Roblox Studio. It’s 38 pieces (28 UI elements + 10 icons), all original artwork, free to use in your own games, including monetized ones. cover…",
+      "score": 7.6,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 2,
+        "views": 117
+      },
+      "first_seen": "2026-12-14T14:24:50.313Z"
+    },
+    {
+      "id": "mobilegamer:https://mobilegamer.biz/?p=52666",
+      "source": "mobilegamer",
+      "url": "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-scopely-nexon-roblox-apple-sciplay-applovin-and-more/",
+      "author": "Neil Long",
+      "date": "2026-12-14T10:48:27.000Z",
+      "title": "Jobs digest: moves and promotions at Scopely, Nexon, Roblox, Apple, SciPlay, AppLovin, more",
+      "excerpt_en": "There's also recruitment news from Twin Harbour, Hutch, King, Moxen, Lessmore, Rollic, Raptor, Cypher and SuperPlay in our last round-up of the year.",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-14T14:24:50.313Z"
+    }
+  ]
+}

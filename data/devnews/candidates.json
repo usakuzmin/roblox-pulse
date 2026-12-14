@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T21:52:23.218Z",
+  "generated_at": "2026-12-14T14:24:50.359Z",
   "from_files": [
-    "2026-12-10.json",
     "2026-12-11.json",
     "2026-12-12.json",
-    "2026-12-13.json"
+    "2026-12-13.json",
+    "2026-12-14.json"
   ],
   "items": [
     {
@@ -32,46 +32,26 @@
       "first_seen": "2026-12-13T04:38:14.734Z"
     },
     {
-      "id": "devforum:5025014",
+      "id": "devforum:5031352",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/why-did-my-games-home-impressions-drop-off/5025014",
-      "author": "Exnivo",
-      "date": "2026-12-09T20:23:39.586Z",
-      "title": "Why did my game's Home impressions drop off?",
-      "excerpt_en": "Does somebody know what I should look at when Home impressions drop like this? My thumbnail got 2,980 impressions and 95 qualified plays from Dec 2 to 9, which comes out to a 3.19% qualified play-through rate. Impressions were up for the week overall, but they dropped pretty…",
-      "score": 15.8,
+      "url": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352",
+      "author": "HotFire_44",
+      "date": "2026-12-14T03:35:44.515Z",
+      "title": "Huge CCU drop after Thumbnail Changes",
+      "excerpt_en": "Hi everyone, My game got picked up by Home recommendations around Dec 10–12 and was stable at 300–500 CCU (lowest point around 200). On Dec 13, during that wave, I added 3 new thumbnails next to my best one. Within about 30 minutes my CCU dropped by roughly 50% (300 → 155). The…",
+      "score": 23.6,
       "tags": [
         "metrics",
         "marketing",
-        "discovery"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 46
-      },
-      "first_seen": "2026-12-10T03:17:36.592Z"
-    },
-    {
-      "id": "devforum:5025939",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/game-taken-down-for-bullying-and-discrimination/5025939",
-      "author": "strangefancypants",
-      "date": "2026-12-10T14:33:04.194Z",
-      "title": "Game taken down for \"Bullying and Discrimination\"",
-      "excerpt_en": "image 1421×265 41.8 KB image 629×785 23.2 KB Game (place) ID: 80120745517483 Reference ID: d51c6b2b-fe7d-4cd5-af87-d19b34f035f7 My game is a cartoon grand strategy game in the countryball style, it has nothing even remotely to do with bullying or discrimination, and there are…",
-      "score": 14.5,
-      "tags": [
-        "metrics",
-        "marketing",
+        "discovery",
         "numbers"
       ],
       "engagement": {
-        "likes": 10,
-        "replies": 3,
-        "views": 109
+        "likes": 1,
+        "replies": 0,
+        "views": 80
       },
-      "first_seen": "2026-12-10T22:59:30.451Z"
+      "first_seen": "2026-12-14T14:24:50.313Z"
     },
     {
       "id": "devforum:5027773",
@@ -112,25 +92,6 @@
       "first_seen": "2026-12-13T04:38:14.734Z"
     },
     {
-      "id": "devforum:5016910",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/please-read-this-roblox-has-left-me-sick-broke-and-ignored-5-threads-300-likes-zero-staff-replies/5016910",
-      "author": "Ray1872",
-      "date": "2026-12-05T00:09:13.301Z",
-      "title": "[PLEASE READ THIS!] Roblox Has Left Me Sick, Broke and Ignored | 5 Threads, 300+ Likes, ZERO Staff Replies",
-      "excerpt_en": "What do you want to achieve? I want Roblox to finish the age rating review on our two games, Character Talk Simulator (Universe 9482469690) and AI Characters: Futurism (Universe 9897459557), and give them whatever rating the rules require. If something is still wrong, I want…",
-      "score": 10.4,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 18,
-        "replies": 10,
-        "views": 393
-      },
-      "first_seen": "2026-12-10T03:17:36.592Z"
-    },
-    {
       "id": "devforum:5028947",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947",
@@ -148,25 +109,6 @@
         "views": 423
       },
       "first_seen": "2026-12-13T21:52:23.152Z"
-    },
-    {
-      "id": "devforum:5013799",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/two-games-stuck-in-48-hour-final-review-for-5-months-requesting-arbitration/5013799",
-      "author": "PixeIsor",
-      "date": "2026-12-03T16:13:03.053Z",
-      "title": "Two Games Stuck in \"48 Hour\" Final Review for 5 MONTHS | Requesting Arbitration",
-      "excerpt_en": "Hi everyone, I own two ROBLOX games, Character Talk Simulator and AI Characters: Futurism. Both have been stuck in the under 16 “final review” since July. The Manage Audience page says this takes up to 48 hours. It has been five months. Character Talk Simulator: Character Talk…",
-      "score": 9.5,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 17,
-        "replies": 6,
-        "views": 244
-      },
-      "first_seen": "2026-12-10T03:17:36.592Z"
     },
     {
       "id": "devforum:5021729",
@@ -188,40 +130,42 @@
       "first_seen": "2026-12-12T09:45:11.810Z"
     },
     {
-      "id": "devforum:5026424",
+      "id": "devforum:5031206",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
-      "author": "AForgottenHat",
-      "date": "2026-12-10T21:01:07.175Z",
-      "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
-      "excerpt_en": "Hello Creators! Based on your feedback, we’ve shipped a set of badge updates that give you more data in fewer calls. Until now, you could check only 10 badges per call, you couldn’t see when a player earned a badge, and failing badge calls were hard to spot. We’ve addressed this…",
-      "score": 8.1,
+      "url": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206",
+      "author": "BlazeGamer201002",
+      "date": "2026-12-14T00:38:47.685Z",
+      "title": "Are these game stats saveable?",
+      "excerpt_en": "Hey everyone, I’ve been working on a car combat game called Battle Cars , and our average playtime has been sitting at around 6 minutes for a while now. Our PTR is really good, and some of the stats are decent, but our playtime really seems to suffer. Are these stats…",
+      "score": 8.2,
       "tags": [
-        "platform",
-        "revenue"
+        "metrics"
       ],
       "engagement": {
-        "likes": 81,
-        "replies": 17,
-        "views": 699
+        "likes": 7,
+        "replies": 3,
+        "views": 84
       },
-      "first_seen": "2026-12-10T22:59:30.451Z"
+      "first_seen": "2026-12-14T14:24:50.313Z"
     },
     {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
-      "author": null,
-      "date": "2026-12-09T15:48:00.000Z",
-      "title": "What does it take to build and sustain a game on Roblox?",
-      "excerpt_en": "Roblox has become an important platform for independent developers, offering the possibility to create experiences that can reach a large audience without the infrastructure traditionally needed for multiplayer games development. For Bohdan Verteletskyi, creator of Crazy Pilots…",
-      "score": 7,
+      "id": "devforum:5031140",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-simulator-ui-kit-lite-for-roblox-studio-glossy-buttons-panels-stat-bars-rarity-tags-icons-pngsvg-9-slice-values/5031140",
+      "author": "ClermontPixelCo",
+      "date": "2026-12-13T23:17:25.448Z",
+      "title": "[FREE] Simulator UI Kit LITE for Roblox Studio: glossy buttons, panels, stat bars, rarity tags + icons (PNG/SVG, 9-slice values)",
+      "excerpt_en": "Hey everyone! I’m sharing the free LITE sample of our Simulator UI Kit: a glossy cartoon UI set for simulator, clicker and pet games in Roblox Studio. It’s 38 pieces (28 UI elements + 10 icons), all original artwork, free to use in your own games, including monetized ones. cover…",
+      "score": 7.6,
       "tags": [
-        "analyst",
-        "numbers"
+        "monetization"
       ],
-      "engagement": {},
-      "first_seen": "2026-12-10T03:17:36.592Z"
+      "engagement": {
+        "likes": 4,
+        "replies": 2,
+        "views": 117
+      },
+      "first_seen": "2026-12-14T14:24:50.313Z"
     },
     {
       "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b1baa877b23b22a35569c2d",
@@ -295,6 +239,59 @@
         "likes": 29,
         "replies": 5,
         "views": 1087
+      },
+      "first_seen": "2026-12-12T09:45:11.810Z"
+    },
+    {
+      "id": "devforum:5029343",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343",
+      "author": "Konjointed",
+      "date": "2026-12-12T20:40:38.692Z",
+      "title": "What are bigger games doing better than mine?",
+      "excerpt_en": "I released my first game , which I don’t take credit for since it is more or less a clone of an existing game not on Roblox I wanted to make it because I thought it would have potential since it has a lot of similar elements to these bigger games. It has a simple loop, it’s easy…",
+      "score": 4.8,
+      "tags": [],
+      "engagement": {
+        "likes": 14,
+        "replies": 3,
+        "views": 119
+      },
+      "first_seen": "2026-12-13T21:52:23.152Z"
+    },
+    {
+      "id": "devforum:5024351",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351",
+      "author": "Gerane969",
+      "date": "2026-12-09T08:19:30.353Z",
+      "title": "Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?",
+      "excerpt_en": "Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays coins, and you spend them on 7 gloves…",
+      "score": 4.7,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 8,
+        "views": 124
+      },
+      "first_seen": "2026-12-13T21:52:23.152Z"
+    },
+    {
+      "id": "devforum:5027517",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
+      "author": "WallsAreForClimbing",
+      "date": "2026-12-11T18:19:37.730Z",
+      "title": "Introducing Roblox Archives (.rbx)",
+      "excerpt_en": "Hey everyone, We’re excited to introduce Roblox Archives ( .rbx ) , a new file format for Roblox places and models designed to make your content easier to access, modify, and build tools around. Archives are the first-step towards better workflows for creating, organizing, and…",
+      "score": 4.3,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 154,
+        "replies": 29,
+        "views": 2238
       },
       "first_seen": "2026-12-12T09:45:11.810Z"
     }
