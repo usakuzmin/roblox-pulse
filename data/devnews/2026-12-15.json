@@ -1,0 +1,304 @@
+{
+  "generated_at": "2026-12-15T14:04:23.868Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 101223
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 30212
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 10,
+      "ms": 4000
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 134
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 675
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5032249",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
+      "author": "beatdrop_22",
+      "date": "2026-12-14T18:00:05.766Z",
+      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
+      "excerpt_en": "[Update] December 14, 2026 Hi Creators, Following our announcement at RDC 2026, we’ll begin rolling out pre-roll video ads on December 15 to a small percentage of mobile users in free-to-play games. Over the next few weeks, we’ll monitor performance and fine-tune the experience…",
+      "score": 23.5,
+      "tags": [
+        "platform",
+        "revenue",
+        "ads",
+        "monetization",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 4487,
+        "replies": 631,
+        "views": 9006
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032256",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-can-i-improve-player-retention-and-the-overall-experience-of-my-downhill-racing-game/5032256",
+      "author": "MSDLF",
+      "date": "2026-12-14T18:08:10.082Z",
+      "title": "How can I improve player retention and the overall experience of my downhill racing game?",
+      "excerpt_en": "Hello everyone! I’ve been developing a game called Downhill Rush , a fast-paced downhill cart racing game where players compete against other players and AI racers, navigate procedurally generated environments, use weapons, avoid obstacles and unlock new carts and cosmetics…",
+      "score": 15.7,
+      "tags": [
+        "metrics",
+        "discovery",
+        "story"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 22
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032374",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-support-devex-problem/5032374",
+      "author": "TKn1ght",
+      "date": "2026-12-14T19:52:04.120Z",
+      "title": "Roblox Support Devex Problem",
+      "excerpt_en": "I’ve tried relentlessly and yet Roblox support has been rejecting my support tickets or taking way too much time to reply. I’ve started around five (or more) months ago and yet they still can’t reset my details (I put the wrong ones by accident). Could someone step up and help…",
+      "score": 11.1,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 2,
+        "views": 60
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032291",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291",
+      "author": "misumaki",
+      "date": "2026-12-14T18:39:21.052Z",
+      "title": "Roblox shows more robux earned on Safety-Anti-Cheat-Robux Earned tab then what I actually earned",
+      "excerpt_en": "I was looking at the stats of my game and when I check the Safety-Anti-Cheat-Robux Earned tab I saw that it said that the game makes around 58k avg robux in the past 28 days but when I checked my mono I only saw around 33k (in game purchases and creator rewards, I dont make…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 38
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5033218",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218",
+      "author": "ChickenChickenOnion",
+      "date": "2026-12-15T08:28:37.925Z",
+      "title": "Experience transferred to group doesn't show in group Creations or Ads Manager",
+      "excerpt_en": "After transferring my experience to my group, it no longer shows up anywhere on the group side. Universe ID: 10772022099 (start place 86519624982492) Group ID: 190128735 Transferred from my account to the group around Oct 2026 Robux from in-game purchases do go to the group, so…",
+      "score": 10.2,
+      "tags": [
+        "ads",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+      "author": null,
+      "date": "2026-12-15T13:38:00.000Z",
+      "title": "Roblox begins rolling out pre-roll video ads on mobile",
+      "excerpt_en": "Roblox has begun rolling out pre-roll video ads to a small percentage of mobile players in free-to-play games as the platform gives creators another way to earn from their games. First announced at RDC 2026, the short video ads play while a game loads and can be skipped after…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "ads"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032999",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
+      "author": "charlieedevs",
+      "date": "2026-12-15T03:54:39.858Z",
+      "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
+      "excerpt_en": "Hey everyone, I’ve been looking into sites like Earnaldo, where you pay for a campaign and their users get Robux for playing your game for a while. It sounds like an easy way to get some early players, but I’m not sure it’s allowed, so I wanted to ask before spending anything. A…",
+      "score": 6.9,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 55
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5027401",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-ownership-transferred-under-a-temporary-agreement-but-not-returned-ticket-190085215/5027401",
+      "author": "Mkhada124",
+      "date": "2026-12-11T16:43:14.951Z",
+      "title": "Experience ownership transferred under a temporary agreement, but not returned [Ticket #190085215]",
+      "excerpt_en": "Experience ownership transferred under a temporary agreement, but the other user refuses to return it Hi everyone, I’m posting because I’m having a serious issue with the ownership of my Roblox experience. I originally created and developed it, but temporarily transferred its…",
+      "score": 5.9,
+      "tags": [],
+      "engagement": {
+        "likes": 5,
+        "replies": 14,
+        "views": 158
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5025618",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-anime-crying-face-was-wrongly-moderated-and-removed-from-roblox-as-wrongly-called-sexual-content-roblox-stole-80-robux-for-this-outrage/5025618",
+      "author": "AngelGirlBrianna",
+      "date": "2026-12-10T06:49:20.865Z",
+      "title": "My anime crying face was wrongly moderated and removed from Roblox as wrongly called \"sexual content\", Roblox stole 80 robux for this outrage",
+      "excerpt_en": "My anime crying face was wrongly moderated and removed from Roblox as wrongly declared as sexual content, Roblox stole 80 robux for this outrage. 6mEtxT2HQcAQiDPtOa0Ef6pQdriFqu9fxFrVL8l7BVw4lSsIq48MWPvhxqg1Abmfejy-6EUP7Az022oZ6VyY4x86IBVnAT…",
+      "score": 5.9,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 35,
+        "replies": 22,
+        "views": 313
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032359",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-emulating-super-mario-inside-roblox-against-the-rules/5032359",
+      "author": "TOEMAX_DEV",
+      "date": "2026-12-14T19:37:02.409Z",
+      "title": "Is emulating Super Mario inside Roblox against the rules?",
+      "excerpt_en": "If Emulating Super Mario Violates Roblox’s Rules, I Will Permanently Delete the Experience. Hello everyone! I have a question about Roblox’s rules and policies. Is it against Roblox’s Terms of Service or Community Standards to create an emulator inside a Roblox experience that…",
+      "score": 4.5,
+      "tags": [],
+      "engagement": {
+        "likes": 5,
+        "replies": 7,
+        "views": 135
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5030378",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-on-new-fighting-game/5030378",
+      "author": "niroqeo",
+      "date": "2026-12-13T12:06:17.348Z",
+      "title": "Feedback on New Fighting Game",
+      "excerpt_en": "I am working on a fighting game that I think has really come together now. Recently I’ve been working on monetisation and polishing and making sure everything looks great to prepare for release If you could pop in for a few minutes and try it out, id appreciate it a ton. if…",
+      "score": 4.1,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 3,
+        "views": 106
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+      "author": null,
+      "date": "2026-12-15T14:00:00.000Z",
+      "title": "Coda partners with Roblox to expand localised Robux purchases across Southeast Asia",
+      "excerpt_en": "Roblox, the global gaming and creation platform and Coda, a global leader in digital monetisation and distribution, today announced a partnership that makes the purchase of Robux available through Codashop&rsquo;s official website in Cambodia, Indonesia, Laos, Malaysia, Myanmar…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/",
+      "author": null,
+      "date": "2026-12-15T13:52:00.000Z",
+      "title": "Roblox's AI agent now reviews over 30,000 code changes a week",
+      "excerpt_en": "Roblox has revealed that its AI code review agent now handles more than 30,000 reviews a week and has autonomously approved more than 15% of all merged pull requests over the past month. In the first of a two-part blog post, Roblox said the agent has reviewed more than 400,000…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5023403",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-to-redesign-web-swinging-hero-models-to-make-them-original-and-safe-from-copyright/5023403",
+      "author": "kolar2921",
+      "date": "2026-12-08T15:59:17.237Z",
+      "title": "How to redesign web-swinging hero models to make them original and safe from copyright?",
+      "excerpt_en": "Hi everyone! I am currently working on a Tower Defense game and want to include a few units inspired by web-swinging / grappling heroes (similar in mechanics to Spider-Man). Since I want my game to be 100% original and fully compliant with Roblox ToS and copyright rules, I need…",
+      "score": 3.5,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 4,
+        "views": 105
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5033186",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/give-roblox-blue-checkmark-users-more-benefits-and-features/5033186",
+      "author": "Bobbifiy",
+      "date": "2026-12-15T07:42:18.775Z",
+      "title": "Give Roblox Blue Checkmark Users More Benefits and Features",
+      "excerpt_en": "I think Roblox should consider introducing more benefits and useful features for users with the Blue Checkmark. Currently, the Blue Checkmark mainly serves as a way to identify authentic and notable accounts. However, I believe Roblox could make it much more valuable by…",
+      "score": 3.3,
+      "tags": [],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 81
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    }
+  ]
+}

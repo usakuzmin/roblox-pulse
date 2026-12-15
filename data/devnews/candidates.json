@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T14:24:50.359Z",
+  "generated_at": "2026-12-15T14:04:23.912Z",
   "from_files": [
-    "2026-12-11.json",
     "2026-12-12.json",
     "2026-12-13.json",
-    "2026-12-14.json"
+    "2026-12-14.json",
+    "2026-12-15.json"
   ],
   "items": [
     {
@@ -54,6 +54,50 @@
       "first_seen": "2026-12-14T14:24:50.313Z"
     },
     {
+      "id": "devforum:5032249",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
+      "author": "beatdrop_22",
+      "date": "2026-12-14T18:00:05.766Z",
+      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
+      "excerpt_en": "[Update] December 14, 2026 Hi Creators, Following our announcement at RDC 2026, we’ll begin rolling out pre-roll video ads on December 15 to a small percentage of mobile users in free-to-play games. Over the next few weeks, we’ll monitor performance and fine-tune the experience…",
+      "score": 23.5,
+      "tags": [
+        "platform",
+        "revenue",
+        "ads",
+        "monetization",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 4487,
+        "replies": 631,
+        "views": 9006
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032256",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-can-i-improve-player-retention-and-the-overall-experience-of-my-downhill-racing-game/5032256",
+      "author": "MSDLF",
+      "date": "2026-12-14T18:08:10.082Z",
+      "title": "How can I improve player retention and the overall experience of my downhill racing game?",
+      "excerpt_en": "Hello everyone! I’ve been developing a game called Downhill Rush , a fast-paced downhill cart racing game where players compete against other players and AI racers, navigate procedurally generated environments, use weapons, avoid obstacles and unlock new carts and cosmetics…",
+      "score": 15.7,
+      "tags": [
+        "metrics",
+        "discovery",
+        "story"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 22
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
       "id": "devforum:5027773",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
@@ -92,6 +136,44 @@
       "first_seen": "2026-12-13T04:38:14.734Z"
     },
     {
+      "id": "devforum:5032374",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-support-devex-problem/5032374",
+      "author": "TKn1ght",
+      "date": "2026-12-14T19:52:04.120Z",
+      "title": "Roblox Support Devex Problem",
+      "excerpt_en": "I’ve tried relentlessly and yet Roblox support has been rejecting my support tickets or taking way too much time to reply. I’ve started around five (or more) months ago and yet they still can’t reset my details (I put the wrong ones by accident). Could someone step up and help…",
+      "score": 11.1,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 2,
+        "views": 60
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "devforum:5032291",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291",
+      "author": "misumaki",
+      "date": "2026-12-14T18:39:21.052Z",
+      "title": "Roblox shows more robux earned on Safety-Anti-Cheat-Robux Earned tab then what I actually earned",
+      "excerpt_en": "I was looking at the stats of my game and when I check the Safety-Anti-Cheat-Robux Earned tab I saw that it said that the game makes around 58k avg robux in the past 28 days but when I checked my mono I only saw around 33k (in game purchases and creator rewards, I dont make…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 38
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
       "id": "devforum:5028947",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947",
@@ -109,6 +191,26 @@
         "views": 423
       },
       "first_seen": "2026-12-13T21:52:23.152Z"
+    },
+    {
+      "id": "devforum:5033218",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218",
+      "author": "ChickenChickenOnion",
+      "date": "2026-12-15T08:28:37.925Z",
+      "title": "Experience transferred to group doesn't show in group Creations or Ads Manager",
+      "excerpt_en": "After transferring my experience to my group, it no longer shows up anywhere on the group side. Universe ID: 10772022099 (start place 86519624982492) Group ID: 190128735 Transferred from my account to the group around Oct 2026 Robux from in-game purchases do go to the group, so…",
+      "score": 10.2,
+      "tags": [
+        "ads",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
       "id": "devforum:5021729",
@@ -168,132 +270,39 @@
       "first_seen": "2026-12-14T14:24:50.313Z"
     },
     {
-      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b1baa877b23b22a35569c2d",
-      "source": "deconstructoroffun",
-      "url": "https://www.deconstructoroffun.com/blog/golden-twig-2026-nominations",
-      "author": "Michail Katkoff",
-      "date": "2026-12-11T07:47:19.000Z",
-      "title": "(VOTING OPEN) Golden TWIG 2026: The Most Honest Awards in the Industry, Year Four",
-      "excerpt_en": "Before you scroll down to see if your studio, your favorite launch, or one of our own bad takes made the ballot, a quick public service announcement from Epictetus: &mdash; Epictetus Just keep that handy. Deep breaths, everybody. It’s Golden TWIG season… The Golden TWIGs are…",
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+      "author": null,
+      "date": "2026-12-15T13:38:00.000Z",
+      "title": "Roblox begins rolling out pre-roll video ads on mobile",
+      "excerpt_en": "Roblox has begun rolling out pre-roll video ads to a small percentage of mobile players in free-to-play games as the platform gives creators another way to earn from their games. First announced at RDC 2026, the short video ads play while a game loads and can be skipped after…",
       "score": 7,
       "tags": [
         "analyst",
-        "revenue",
-        "numbers"
+        "ads"
       ],
       "engagement": {},
-      "first_seen": "2026-12-11T15:20:16.232Z"
+      "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
-      "id": "devforum:5027583",
+      "id": "devforum:5032999",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
-      "author": "reality3drocks",
-      "date": "2026-12-11T19:25:18.970Z",
-      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
-      "excerpt_en": "Hi Creators, As shared at RDC 2026 , we’re improving the expressiveness of our materials. Today, we’re opening up Materials Early Access: Coat, Occlusion, and New Surface Controls , with the first set of those improvements. We want them in your hands as soon as possible so your…",
-      "score": 6.6,
-      "tags": [
-        "platform"
-      ],
-      "engagement": {
-        "likes": 393,
-        "replies": 63,
-        "views": 2647
-      },
-      "first_seen": "2026-12-12T09:45:11.810Z"
-    },
-    {
-      "id": "devforum:5027138",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-can-i-report-suspected-downvote-botting-across-18-roblox-experiences/5027138",
-      "author": "SimplRep",
-      "date": "2026-12-11T12:20:53.041Z",
-      "title": "How can I report suspected downvote botting across 18 Roblox experiences?",
-      "excerpt_en": "Hi everyone, Since early October, I’ve noticed a pattern across 18 Roblox experiences I’ve released. It usually happens on the first or second day of a sponsored ad campaign. A new experience picks up around 20–30 downvotes within 10–15 minutes, then voting goes back to its…",
-      "score": 5.5,
+      "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
+      "author": "charlieedevs",
+      "date": "2026-12-15T03:54:39.858Z",
+      "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
+      "excerpt_en": "Hey everyone, I’ve been looking into sites like Earnaldo, where you pay for a campaign and their users get Robux for playing your game for a while. It sounds like an easy way to get some early players, but I’m not sure it’s allowed, so I wanted to ask before spending anything. A…",
+      "score": 6.9,
       "tags": [
         "ads"
       ],
       "engagement": {
-        "likes": 3,
-        "replies": 0,
-        "views": 41
+        "likes": 1,
+        "replies": 1,
+        "views": 55
       },
-      "first_seen": "2026-12-11T15:20:16.232Z"
-    },
-    {
-      "id": "devforum:5027794",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
-      "author": "robteikoku",
-      "date": "2026-12-11T22:30:09.114Z",
-      "title": "Sunsetting ProductId in GetProductInfoAsync()",
-      "excerpt_en": "Hi Creators, Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() will no longer populate the ProductId field when called with Enum.InfoType.Asset or Enum.InfoType.GamePass . Calls that omit the InfoType parameter default to Enum.InfoType.Asset and are also…",
-      "score": 5.1,
-      "tags": [
-        "platform",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 29,
-        "replies": 5,
-        "views": 1087
-      },
-      "first_seen": "2026-12-12T09:45:11.810Z"
-    },
-    {
-      "id": "devforum:5029343",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/what-are-bigger-games-doing-better-than-mine/5029343",
-      "author": "Konjointed",
-      "date": "2026-12-12T20:40:38.692Z",
-      "title": "What are bigger games doing better than mine?",
-      "excerpt_en": "I released my first game , which I don’t take credit for since it is more or less a clone of an existing game not on Roblox I wanted to make it because I thought it would have potential since it has a lot of similar elements to these bigger games. It has a simple loop, it’s easy…",
-      "score": 4.8,
-      "tags": [],
-      "engagement": {
-        "likes": 14,
-        "replies": 3,
-        "views": 119
-      },
-      "first_seen": "2026-12-13T21:52:23.152Z"
-    },
-    {
-      "id": "devforum:5024351",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/wall-smashers-punch-your-way-out-of-prison-wall-by-wall-the-rebirth-jump-came-from-forum-feedback-how-does-it-play/5024351",
-      "author": "Gerane969",
-      "date": "2026-12-09T08:19:30.353Z",
-      "title": "Wall Smashers: punch your way out of prison, wall by wall. The rebirth jump came from forum feedback, how does it play?",
-      "excerpt_en": "Play Wall Smashers (free; rated 16+ for now) Hi! Wall Smashers is a small punching game with a prison-escape theme. You punch through 100 walls, from the Cell Block through the Yard and the Outer Wall to the road to Freedom. Every wall pays coins, and you spend them on 7 gloves…",
-      "score": 4.7,
-      "tags": [],
-      "engagement": {
-        "likes": 6,
-        "replies": 8,
-        "views": 124
-      },
-      "first_seen": "2026-12-13T21:52:23.152Z"
-    },
-    {
-      "id": "devforum:5027517",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
-      "author": "WallsAreForClimbing",
-      "date": "2026-12-11T18:19:37.730Z",
-      "title": "Introducing Roblox Archives (.rbx)",
-      "excerpt_en": "Hey everyone, We’re excited to introduce Roblox Archives ( .rbx ) , a new file format for Roblox places and models designed to make your content easier to access, modify, and build tools around. Archives are the first-step towards better workflows for creating, organizing, and…",
-      "score": 4.3,
-      "tags": [
-        "platform"
-      ],
-      "engagement": {
-        "likes": 154,
-        "replies": 29,
-        "views": 2238
-      },
-      "first_seen": "2026-12-12T09:45:11.810Z"
+      "first_seen": "2026-12-15T14:04:23.868Z"
     }
   ]
 }
