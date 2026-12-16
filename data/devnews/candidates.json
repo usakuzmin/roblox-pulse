@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T14:04:23.912Z",
+  "generated_at": "2026-12-16T08:44:13.318Z",
   "from_files": [
-    "2026-12-12.json",
     "2026-12-13.json",
     "2026-12-14.json",
-    "2026-12-15.json"
+    "2026-12-15.json",
+    "2026-12-16.json"
   ],
   "items": [
     {
@@ -96,25 +96,6 @@
         "views": 22
       },
       "first_seen": "2026-12-15T14:04:23.868Z"
-    },
-    {
-      "id": "devforum:5027773",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
-      "author": "Roblox",
-      "date": "2026-12-11T22:10:46.902Z",
-      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
-      "excerpt_en": "Hi Creators, We know that community-built launchers, bootstrappers, and browser extensions are created to help players personalize their gaming experiences. At the same time, keeping Roblox safe, fair, and reliable requires clear guardrails around how external software interacts…",
-      "score": 13.5,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 230,
-        "replies": 53,
-        "views": 2159
-      },
-      "first_seen": "2026-12-12T09:45:11.810Z"
     },
     {
       "id": "devforum:5029678",
@@ -213,23 +194,44 @@
       "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
-      "id": "devforum:5021729",
+      "id": "devforum:5033807",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/modernizing-the-shadow-pipeline-better-large-scalelong-distance-stability-and-adaptive-frame-time-scaling/5021729",
-      "author": "Dev_Harp",
-      "date": "2026-12-07T13:02:13.489Z",
-      "title": "Modernizing the Shadow Pipeline: Better Large-Scale/Long-Distance Stability and Adaptive Frame-Time Scaling",
-      "excerpt_en": "The Problems I Am Facing 1. Visual breakdown on large builds and at distance (harsh Voxel pop-in & shadow dropouts) When working with large buildings and open-world sightlines, the current Cascaded Shadow Map (CSM) pipeline breaks down visually in two major ways: Abrupt…",
-      "score": 8.5,
+      "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
+      "author": "quazotheduck",
+      "date": "2026-12-15T18:00:10.772Z",
+      "title": "Experiments: Break Down Results by Player Segments",
+      "excerpt_en": "Hi Creators, Experiment results tell you whether a change moved your metrics overall. But an average can hide a lot. A new shop layout might lift spending among your top payers while confusing first-time players. A harder first boss might keep returning players engaged and push…",
+      "score": 9.2,
+      "tags": [
+        "platform",
+        "metrics",
+        "story"
+      ],
+      "engagement": {
+        "likes": 32,
+        "replies": 5,
+        "views": 1051
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "devforum:5033952",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952",
+      "author": "Kooraseru",
+      "date": "2026-12-15T19:10:04.900Z",
+      "title": "CaptchaService for in-experience human verification",
+      "excerpt_en": "given roblox already has the infrastructure in place for prompting users to complete captchas, it’d be nice if developers could leverage that same infrastructure within experiences. yknow rather than having developers reinvent the wheel and implement their own captcha systems…",
+      "score": 9.2,
       "tags": [
         "story"
       ],
       "engagement": {
-        "likes": 15,
-        "replies": 3,
-        "views": 195
+        "likes": 22,
+        "replies": 17,
+        "views": 124
       },
-      "first_seen": "2026-12-12T09:45:11.810Z"
+      "first_seen": "2026-12-16T08:44:13.254Z"
     },
     {
       "id": "devforum:5031206",
@@ -270,6 +272,25 @@
       "first_seen": "2026-12-14T14:24:50.313Z"
     },
     {
+      "id": "devforum:5034443",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/bundle-developer-products-and-apply-timed-price-changes/5034443",
+      "author": "text_overflow",
+      "date": "2026-12-16T02:15:53.278Z",
+      "title": "Bundle developer products and apply timed price changes",
+      "excerpt_en": "This lets you sell more items while offering a bigger “VIP” product at a small discount. You can bundle an emote pass, with a 2x Money pass, and still allow players to purchase them separately; with an extra configurable discount off the bundle. “Discounts” page allows you to…",
+      "score": 7.1,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 18
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
       "source": "pocketgamer.biz",
       "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
@@ -283,25 +304,6 @@
         "ads"
       ],
       "engagement": {},
-      "first_seen": "2026-12-15T14:04:23.868Z"
-    },
-    {
-      "id": "devforum:5032999",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/are-play-games-earn-robux-sites-like-earnaldo-allowed-to-promote-my-game/5032999",
-      "author": "charlieedevs",
-      "date": "2026-12-15T03:54:39.858Z",
-      "title": "Are \"play games, earn Robux\" sites (like Earnaldo) allowed to promote my game?",
-      "excerpt_en": "Hey everyone, I’ve been looking into sites like Earnaldo, where you pay for a campaign and their users get Robux for playing your game for a while. It sounds like an easy way to get some early players, but I’m not sure it’s allowed, so I wanted to ask before spending anything. A…",
-      "score": 6.9,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 55
-      },
       "first_seen": "2026-12-15T14:04:23.868Z"
     }
   ]

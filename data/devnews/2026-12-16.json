@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-12-16T08:44:13.254Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 102020
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 158921
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 11,
+      "ms": 3858
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 138
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 434
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5033807",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
+      "author": "quazotheduck",
+      "date": "2026-12-15T18:00:10.772Z",
+      "title": "Experiments: Break Down Results by Player Segments",
+      "excerpt_en": "Hi Creators, Experiment results tell you whether a change moved your metrics overall. But an average can hide a lot. A new shop layout might lift spending among your top payers while confusing first-time players. A harder first boss might keep returning players engaged and push…",
+      "score": 9.2,
+      "tags": [
+        "platform",
+        "metrics",
+        "story"
+      ],
+      "engagement": {
+        "likes": 32,
+        "replies": 5,
+        "views": 1051
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "devforum:5033952",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/captchaservice-for-in-experience-human-verification/5033952",
+      "author": "Kooraseru",
+      "date": "2026-12-15T19:10:04.900Z",
+      "title": "CaptchaService for in-experience human verification",
+      "excerpt_en": "given roblox already has the infrastructure in place for prompting users to complete captchas, it’d be nice if developers could leverage that same infrastructure within experiences. yknow rather than having developers reinvent the wheel and implement their own captcha systems…",
+      "score": 9.2,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 22,
+        "replies": 17,
+        "views": 124
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "devforum:5034443",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/bundle-developer-products-and-apply-timed-price-changes/5034443",
+      "author": "text_overflow",
+      "date": "2026-12-16T02:15:53.278Z",
+      "title": "Bundle developer products and apply timed price changes",
+      "excerpt_en": "This lets you sell more items while offering a bigger “VIP” product at a small discount. You can bundle an emote pass, with a 2x Money pass, and still allow players to purchase them separately; with an extra configurable discount off the bundle. “Discounts” page allows you to…",
+      "score": 7.1,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 18
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "devforum:5034276",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-to-make-your-first-viral-roblox-game-livestream-sat-jan-9-2027/5034276",
+      "author": "TrevorJoey",
+      "date": "2026-12-15T23:13:45.882Z",
+      "title": "How to Make Your First Viral Roblox Game (Livestream, Sat Jan 9, 2027)",
+      "excerpt_en": "Hi everyone! I’m hosting a free livestream for beginner and aspiring Roblox developers: How to Make Your First Viral Roblox Game . viral-roblox-game-cover 1200×628 180 KB What it’s about Many first games never get a fair shot, not because the idea is bad, but because the listing…",
+      "score": 6.9,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 59
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "devforum:5034019",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/developers-must-be-allowed-to-opt-out-the-ads-in-their-games/5034019",
+      "author": "Mkhada124",
+      "date": "2026-12-15T19:56:16.266Z",
+      "title": "Developers MUST be allowed to Opt out the Ads in their games",
+      "excerpt_en": "As a Roblox developer, being unable to disable ADS in our games is a bad decision. Developers deserve a choice. I personally don’t like how I’m forced to put Ads in my games and monetize through them. I can’t know what type of Ads my game will have, and I have no control over…",
+      "score": 6.6,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 9,
+        "replies": 0,
+        "views": 150
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "devforum:5033731",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
+      "author": "squiddykiwi2",
+      "date": "2026-12-15T17:00:32.181Z",
+      "title": "Game Notifications: Scheduled Sends and New Analytics",
+      "excerpt_en": "Hi Creators, Based on your feedback, we’re launching two updates to game notifications: Scheduled Notifications: schedule sends without building your own infrastructure New Notifications Analytics: Know whether your notifications are working Keep reading to learn how to…",
+      "score": 4,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 47,
+        "replies": 11,
+        "views": 1072
+      },
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/",
+      "author": null,
+      "date": "2026-12-15T15:43:00.000Z",
+      "title": "Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts",
+      "excerpt_en": "Roblox has held on to its place as the world's highest-grossing mobile game in November 2026 across the App Store and Google Play, according to Sensor Tower's latest monthly charts. Roblox's November lineup included anime-inspired football in NFL Universe Football, the 1.0…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-16T08:44:13.254Z"
+    }
+  ]
+}
