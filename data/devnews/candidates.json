@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:44:13.318Z",
+  "generated_at": "2026-12-16T21:12:22.155Z",
   "from_files": [
     "2026-12-13.json",
     "2026-12-14.json",
@@ -194,6 +194,26 @@
       "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
+      "id": "devforum:5035342",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-my-game-good-so-far/5035342",
+      "author": "KaleanianLapre",
+      "date": "2026-12-16T18:55:29.444Z",
+      "title": "Is my game good so far?",
+      "excerpt_en": "Screenshot 2026-01-24 113348 877×776 687 KB Screenshot 2026-01-24 113338 1248×1203 1.12 MB These are some screenshots from the game so-far, the game only has around 560 ccu while im writing this, imo its dead",
+      "score": 9.6,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 32
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
       "id": "devforum:5033807",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
@@ -234,6 +254,44 @@
       "first_seen": "2026-12-16T08:44:13.254Z"
     },
     {
+      "id": "devforum:5032176",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/farm-charm-please-try-my-game-and-share-your-feedback/5032176",
+      "author": "slavnyi18",
+      "date": "2026-12-14T17:37:47.242Z",
+      "title": "Farm Charm - Please Try My Game and Share Your Feedback!",
+      "excerpt_en": "Hi, I want to ask you to play my game Farm Charm . Tell me your impressions of the game, suggest your ideas for improvements - what to remove, what to add. I’ll read everything and implement a good idea. I’ll be glad to receive any criticism or feedback about the game. Летняя…",
+      "score": 8.9,
+      "tags": [
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 21,
+        "replies": 5,
+        "views": 125
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5035046",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/are-multiplayer-game-advertisement-just-cooked/5035046",
+      "author": "DrScruffleBum",
+      "date": "2026-12-16T14:26:57.619Z",
+      "title": "Are multiplayer game advertisement just cooked?",
+      "excerpt_en": "Are advertisements for getting the game out just mostly luck based? Since players will most likely leave is the lobby is empty, it takes a lot of luck to get players to click on the ad and play the game at the same time as well as not being bored with minimal players. This is…",
+      "score": 8.3,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
       "id": "devforum:5031206",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206",
@@ -251,60 +309,6 @@
         "views": 84
       },
       "first_seen": "2026-12-14T14:24:50.313Z"
-    },
-    {
-      "id": "devforum:5031140",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/free-simulator-ui-kit-lite-for-roblox-studio-glossy-buttons-panels-stat-bars-rarity-tags-icons-pngsvg-9-slice-values/5031140",
-      "author": "ClermontPixelCo",
-      "date": "2026-12-13T23:17:25.448Z",
-      "title": "[FREE] Simulator UI Kit LITE for Roblox Studio: glossy buttons, panels, stat bars, rarity tags + icons (PNG/SVG, 9-slice values)",
-      "excerpt_en": "Hey everyone! I’m sharing the free LITE sample of our Simulator UI Kit: a glossy cartoon UI set for simulator, clicker and pet games in Roblox Studio. It’s 38 pieces (28 UI elements + 10 icons), all original artwork, free to use in your own games, including monetized ones. cover…",
-      "score": 7.6,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 4,
-        "replies": 2,
-        "views": 117
-      },
-      "first_seen": "2026-12-14T14:24:50.313Z"
-    },
-    {
-      "id": "devforum:5034443",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/bundle-developer-products-and-apply-timed-price-changes/5034443",
-      "author": "text_overflow",
-      "date": "2026-12-16T02:15:53.278Z",
-      "title": "Bundle developer products and apply timed price changes",
-      "excerpt_en": "This lets you sell more items while offering a bigger “VIP” product at a small discount. You can bundle an emote pass, with a 2x Money pass, and still allow players to purchase them separately; with an extra configurable discount off the bundle. “Discounts” page allows you to…",
-      "score": 7.1,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 18
-      },
-      "first_seen": "2026-12-16T08:44:13.254Z"
-    },
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
-      "author": null,
-      "date": "2026-12-15T13:38:00.000Z",
-      "title": "Roblox begins rolling out pre-roll video ads on mobile",
-      "excerpt_en": "Roblox has begun rolling out pre-roll video ads to a small percentage of mobile players in free-to-play games as the platform gives creators another way to earn from their games. First announced at RDC 2026, the short video ads play while a game loads and can be skipped after…",
-      "score": 7,
-      "tags": [
-        "analyst",
-        "ads"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-15T14:04:23.868Z"
     }
   ]
 }

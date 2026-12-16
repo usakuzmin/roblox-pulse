@@ -1,34 +1,54 @@
 {
-  "generated_at": "2026-12-16T08:44:13.254Z",
+  "generated_at": "2026-12-16T21:12:22.106Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 102020
+      "ms": 97854
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 158921
+      "ms": 30263
     },
     "rss": {
       "ok": true,
       "fetched": 11,
-      "ms": 3858
+      "ms": 3827
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 138
+      "ms": 296
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 434
+      "ms": 268
     }
   },
   "items": [
+    {
+      "id": "devforum:5035342",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-my-game-good-so-far/5035342",
+      "author": "KaleanianLapre",
+      "date": "2026-12-16T18:55:29.444Z",
+      "title": "Is my game good so far?",
+      "excerpt_en": "Screenshot 2026-01-24 113348 877×776 687 KB Screenshot 2026-01-24 113338 1248×1203 1.12 MB These are some screenshots from the game so-far, the game only has around 560 ccu while im writing this, imo its dead",
+      "score": 9.6,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 32
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
     {
       "id": "devforum:5033807",
       "source": "devforum",
@@ -70,6 +90,82 @@
       "first_seen": "2026-12-16T08:44:13.254Z"
     },
     {
+      "id": "devforum:5032176",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/farm-charm-please-try-my-game-and-share-your-feedback/5032176",
+      "author": "slavnyi18",
+      "date": "2026-12-14T17:37:47.242Z",
+      "title": "Farm Charm - Please Try My Game and Share Your Feedback!",
+      "excerpt_en": "Hi, I want to ask you to play my game Farm Charm . Tell me your impressions of the game, suggest your ideas for improvements - what to remove, what to add. I’ll read everything and implement a good idea. I’ll be glad to receive any criticism or feedback about the game. Летняя…",
+      "score": 8.9,
+      "tags": [
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 21,
+        "replies": 5,
+        "views": 125
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5035046",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/are-multiplayer-game-advertisement-just-cooked/5035046",
+      "author": "DrScruffleBum",
+      "date": "2026-12-16T14:26:57.619Z",
+      "title": "Are multiplayer game advertisement just cooked?",
+      "excerpt_en": "Are advertisements for getting the game out just mostly luck based? Since players will most likely leave is the lobby is empty, it takes a lot of luck to get players to click on the ad and play the game at the same time as well as not being bored with minimal players. This is…",
+      "score": 8.3,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5035121",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-needed-draw-cart-combat/5035121",
+      "author": "yihaogamer1",
+      "date": "2026-12-16T15:43:28.008Z",
+      "title": "[FEEDBACK NEEDED] Draw Cart Combat",
+      "excerpt_en": "Hi, I created a game inspired by Draw your cart but attempted to make it better. Please let me know any feedback like retention, features, gui, etc. thank you!",
+      "score": 8.2,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 3,
+        "views": 47
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5034800",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/when-will-roblox-add-advertising-for-avatar-background-ugc/5034800",
+      "author": "SeaPunko",
+      "date": "2026-12-16T09:42:21.331Z",
+      "title": "When will Roblox add advertising for avatar background ugc?",
+      "excerpt_en": "i was wondering when it will be an option to advertise avatar backgrounds as i am struggling to get back the robux i put into uploading the backgrounds onto the market. I wonder if Roblox doesn’t add it soon if there will be a game someone can make like CAC to try on backgrounds…",
+      "score": 7.8,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 26
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
       "id": "devforum:5034443",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/bundle-developer-products-and-apply-timed-price-changes/5034443",
@@ -87,6 +183,22 @@
         "views": 18
       },
       "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/december-2026s-movers-and-shakers/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/december-2026s-movers-and-shakers/",
+      "author": null,
+      "date": "2026-12-16T13:47:00.000Z",
+      "title": "December 2026's Movers and Shakers: Wiggin, King, Roblox, Scopely, Zynga, and more",
+      "excerpt_en": "To keep you up to date with the latest movers and shakers in the mobile games industry, we've put together a regular roundup of the latest hires, promotions and, in some cases, exits. If you've recently joined a company or bagged a big promotion, or you're an employer that's…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "marketing"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-16T21:12:22.106Z"
     },
     {
       "id": "devforum:5034276",
@@ -129,6 +241,60 @@
       "first_seen": "2026-12-16T08:44:13.254Z"
     },
     {
+      "id": "devforum:5034713",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/realistic-map-for-my-game-ai-3d-models/5034713",
+      "author": "aTryAgainLater",
+      "date": "2026-12-16T07:34:25.767Z",
+      "title": "Realistic Map For My Game (AI 3D models)",
+      "excerpt_en": "So, this map was largely created using models generated by 3D AI. However, it was necessary to develop a script to optimize the meshes, reducing the triangle count by high percentages while preserving the original shape of the models. 3D AI models typically generate meshes with…",
+      "score": 6.2,
+      "tags": [],
+      "engagement": {
+        "likes": 17,
+        "replies": 11,
+        "views": 130
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5029454",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/boxsignal-%E2%80%94-low-ram-zero-alloc-signal-with-luau-new-type-solver/5029454",
+      "author": "Moroseara",
+      "date": "2026-12-12T21:48:06.323Z",
+      "title": "BoxSignal — Low RAM, Zero-Alloc Signal with Luau New Type Solver",
+      "excerpt_en": "BoxSignal v3.5 — Ultra-Low RAM, Zero-Alloc Signal with Luau New Type Solver BoxSignal is a lightweight, --!strict / --!native / --!optimize 2 Signal library for Roblox built specifically for the Luau New Type Solver . It focuses on minimal memory footprint ( 48 B idle signals…",
+      "score": 5.4,
+      "tags": [],
+      "engagement": {
+        "likes": 11,
+        "replies": 8,
+        "views": 333
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "naavik:https://naavik.co/?p=34864",
+      "source": "naavik",
+      "url": "https://naavik.co/f2p-mobile/moon-actives-hybridcasual-bet/",
+      "author": "Harshal Karvande",
+      "date": "2026-12-15T10:31:30.000Z",
+      "title": "Moon Active’s Hybridcasual Bet",
+      "excerpt_en": "Source: Naavik Moon Active’s revenue has been remarkably resilient over the last five years, even as downloads have trended downward. From January to November 2026, revenue was mostly flat at $1.3B (-1.4% YoY) while downloads hit 73.7M (+13.4% YoY). The 2025 acceleration…",
+      "score": 5,
+      "tags": [
+        "analyst",
+        "revenue",
+        "ads",
+        "marketing",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
       "id": "devforum:5033731",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
@@ -161,6 +327,40 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-16T08:44:13.254Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/",
+      "author": null,
+      "date": "2026-12-16T13:27:00.000Z",
+      "title": "Gamefam Report: 64% of Roblox brand activations came from returning brands",
+      "excerpt_en": "More than 300 brand activations took place on Roblox in 2026 with 64% coming from brands that had activated on the platform before. That's according to Gamefam's annual State of Brands on Roblox & UGC Gaming Report, which found that nearly 200 unique brands activated on Roblox…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5035446",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
+      "author": "racc00nteur",
+      "date": "2026-12-16T20:15:48.611Z",
+      "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
+      "excerpt_en": "Hi Creators, Today we’re opening up Early Access for Improved Navigation, rebuilt from the ground up to fix long-standing pathfinding quality and performance issues reported by the community. It supports multiple navmeshes for different NPC sizes, lets you define where navmesh…",
+      "score": 3.8,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 55,
+        "replies": 8,
+        "views": 498
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
     }
   ]
 }
