@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T06:03:19.711Z",
+  "generated_at": "2026-12-17T13:21:22.764Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 100345
+      "ms": 101048
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90366
+      "ms": 30261
     },
     "rss": {
       "ok": true,
-      "fetched": 11,
-      "ms": 3616
+      "fetched": 12,
+      "ms": 4136
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 109
+      "ms": 239
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 1292
+      "ms": 258
     }
   },
   "items": [
@@ -51,6 +51,62 @@
         "views": 1023
       },
       "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
+      "author": null,
+      "date": "2026-12-17T10:37:00.000Z",
+      "title": "Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup",
+      "excerpt_en": "The Esports Foundation has partnered with Roblox to bring shooter game Rivals to the inaugural Esports Nations Cup in November 2027. It marks the first time a Roblox game will feature in an organised nation-based global esports competition that'll see 32 players compete in a 1v1…",
+      "score": 11,
+      "tags": [
+        "analyst",
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-17T13:21:22.764Z"
+    },
+    {
+      "id": "devforum:5036077",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-the-expedited-review-refund-devex-eligible/5036077",
+      "author": "Pignite772",
+      "date": "2026-12-17T06:10:48.477Z",
+      "title": "Is the Expedited Review refund DevEx eligible?",
+      "excerpt_en": "I’ve got a game i’ve developed. It’s finished and I’ve attempted to run ads for it but it didn’t quite hit the mark. (25 HEP) So I’m considering the expedited review. However most of my robux I have right now are savings from previous short-life games. So I’d like to eventually…",
+      "score": 9.7,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 26
+      },
+      "first_seen": "2026-12-17T13:21:22.764Z"
+    },
+    {
+      "id": "devforum:5036191",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/looking-for-beta-testers-%E2%80%93-cart-ride-into-shreyan0906-robux-rewards/5036191",
+      "author": "shreyan0906",
+      "date": "2026-12-17T09:26:05.400Z",
+      "title": "Looking for Beta Testers – Cart Ride into Shreyan0906 (Robux Rewards!)",
+      "excerpt_en": "Hello everyone! I’m looking for Roblox players who are interested in beta testing my game, Cart Ride into Shreyan0906. I want to improve the overall gameplay experience, identify bugs, fix issues, and receive constructive feedback from the community. What I’m Looking For - Bug…",
+      "score": 8.2,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-12-17T13:21:22.764Z"
     },
     {
       "id": "devforum:5035761",
