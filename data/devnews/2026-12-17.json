@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T13:21:22.764Z",
+  "generated_at": "2026-12-17T22:13:29.315Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 101048
+      "ms": 99352
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 30261
+      "ms": 30125
     },
     "rss": {
       "ok": true,
       "fetched": 12,
-      "ms": 4136
+      "ms": 3128
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 239
+      "ms": 98
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 258
+      "ms": 233
     }
   },
   "items": [
@@ -130,6 +130,25 @@
       "first_seen": "2026-12-17T06:03:19.711Z"
     },
     {
+      "id": "devforum:5036381",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
+      "author": "stuckinthismood",
+      "date": "2026-12-17T13:29:13.182Z",
+      "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
+      "excerpt_en": "In Ads Manager → Manage ads, when “Viewing as” is set to my personal account, I can see every campaign across all my experiences at once. When I view as my group, the Experience filter is locked to one experience and there’s no “All” option, so I have to click through each game…",
+      "score": 7.3,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 31
+      },
+      "first_seen": "2026-12-17T22:13:29.315Z"
+    },
+    {
       "id": "devforum:5035813",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/how-can-i-remove-credit-card-in-roblox-ads-manager/5035813",
@@ -147,6 +166,39 @@
         "views": 28
       },
       "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+      "author": null,
+      "date": "2026-12-17T14:00:00.000Z",
+      "title": "Roblox partners with VideoAmp to measure reach of video ads",
+      "excerpt_en": "Roblox has partnered with media performance platform VideoAmp to measure the reach and incremental reach of video advertising on its platform. VideoAmp will measure Roblox video campaigns at the household level, tracking reach and frequency. It will also report how much…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "ads"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-17T22:13:29.315Z"
+    },
+    {
+      "id": "devforum:5036446",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-game/5036446",
+      "author": "shachak888",
+      "date": "2026-12-17T14:44:57.603Z",
+      "title": "Need honest feedback on this game",
+      "excerpt_en": "Need to know if the core gameplay is fun or just not made for the roblox playerbase, from looking at the analytics of those who did play my game it seems most leave within the first match. I originally got the idea from a game called Goat of Duty where they had a game mode…",
+      "score": 5,
+      "tags": [],
+      "engagement": {
+        "likes": 7,
+        "replies": 13,
+        "views": 78
+      },
+      "first_seen": "2026-12-17T22:13:29.315Z"
     },
     {
       "id": "devforum:5035650",
