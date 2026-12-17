@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-17T06:03:19.711Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 100345
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90366
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 11,
+      "ms": 3616
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 109
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 1292
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5035700",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
+      "author": "Daguerrotypewriter",
+      "date": "2026-12-16T23:35:11.981Z",
+      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
+      "excerpt_en": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest new games and get early signals. We’ve also heard from you…",
+      "score": 12.1,
+      "tags": [
+        "platform",
+        "revenue",
+        "metrics",
+        "ads",
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 31,
+        "replies": 11,
+        "views": 1023
+      },
+      "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "devforum:5035761",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
+      "author": "LeafGreen888",
+      "date": "2026-12-17T00:36:43.120Z",
+      "title": "New Open Cloud APIs for Automating Your Game Workflows",
+      "excerpt_en": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supported and documented API surface with scale, security…",
+      "score": 7.3,
+      "tags": [
+        "platform",
+        "ads",
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 19,
+        "replies": 7,
+        "views": 600
+      },
+      "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "devforum:5035813",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-can-i-remove-credit-card-in-roblox-ads-manager/5035813",
+      "author": "Ra1ni3r",
+      "date": "2026-12-17T01:26:44.543Z",
+      "title": "How can i remove credit card in roblox ads manager",
+      "excerpt_en": "This is a support category for asking questions about how to get something done on the Roblox websites or how to do something on Roblox applications such as Roblox Studio. You can write your topic however you want, but you need to answer these questions: What do you want to…",
+      "score": 7.2,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "devforum:5035650",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650",
+      "author": "BitwiseAndrea",
+      "date": "2026-12-16T22:48:11.739Z",
+      "title": "Flag Editor Now Available in Studio",
+      "excerpt_en": "Have yourself a merry little flag editor You can now access our newly redesigned, built-in Flag Editor plugin directly inside Roblox Studio! If you’ve ever dug into ClientAppSettings.json or used third-party tools to tweak local settings, you already know how handy fast flags…",
+      "score": 4.3,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 127,
+        "replies": 20,
+        "views": 1451
+      },
+      "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "devforum:5035614",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
+      "author": "WallsAreForClimbing",
+      "date": "2026-12-16T22:25:06.390Z",
+      "title": "Server Authority: Improvements and What's Next",
+      "excerpt_en": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working hard to address this feedback and have made several…",
+      "score": 3.9,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 73,
+        "replies": 27,
+        "views": 1096
+      },
+      "first_seen": "2026-12-17T06:03:19.711Z"
+    }
+  ]
+}

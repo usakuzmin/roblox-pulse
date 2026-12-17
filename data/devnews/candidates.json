@@ -1,36 +1,12 @@
 {
-  "generated_at": "2026-12-16T21:12:22.155Z",
+  "generated_at": "2026-12-17T06:03:19.771Z",
   "from_files": [
-    "2026-12-13.json",
     "2026-12-14.json",
     "2026-12-15.json",
-    "2026-12-16.json"
+    "2026-12-16.json",
+    "2026-12-17.json"
   ],
   "items": [
-    {
-      "id": "devforum:5029450",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/home-recommendations-barely-show-my-game-and-only-1-of-viewers-play-it-what-am-i-doing-wrong-with-my-thumbnails/5029450",
-      "author": "klautu88",
-      "date": "2026-12-12T21:45:38.366Z",
-      "title": "Home Recommendations barely show my game and only ~1% of viewers play it. What am I doing wrong with my thumbnails?",
-      "excerpt_en": "Hi everyone! I’m making “Anime Forest”, an idle/collection game for kids and young teens: you collect anime heroes, they chop trees for you (even while you’re offline), you sell the logs, level up heroes and axes and unlock new forests. Game: Anime Forest | Play on Roblox I want…",
-      "score": 28,
-      "tags": [
-        "revenue",
-        "metrics",
-        "ads",
-        "marketing",
-        "discovery",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 4,
-        "replies": 5,
-        "views": 60
-      },
-      "first_seen": "2026-12-13T04:38:14.734Z"
-    },
     {
       "id": "devforum:5031352",
       "source": "devforum",
@@ -98,23 +74,27 @@
       "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
-      "id": "devforum:5029678",
+      "id": "devforum:5035700",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-long-does-it-actually-take-to-receive-creator-store-payouts/5029678",
-      "author": "9GAMESBOY",
-      "date": "2026-12-13T00:35:37.882Z",
-      "title": "How long does it actually take to receive Creator Store payouts?",
-      "excerpt_en": "Hey everyone! I’d like to hear from experienced Creator Store sellers about how the payout process actually works. According to the documentation, earnings are held in escrow for 30 days and paid out monthly. However, I’m a little confused about when earnings move from Pending…",
-      "score": 11.9,
+      "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
+      "author": "Daguerrotypewriter",
+      "date": "2026-12-16T23:35:11.981Z",
+      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
+      "excerpt_en": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest new games and get early signals. We’ve also heard from you…",
+      "score": 12.1,
       "tags": [
-        "revenue"
+        "platform",
+        "revenue",
+        "metrics",
+        "ads",
+        "marketing"
       ],
       "engagement": {
-        "likes": 3,
-        "replies": 3,
-        "views": 36
+        "likes": 31,
+        "replies": 11,
+        "views": 1023
       },
-      "first_seen": "2026-12-13T04:38:14.734Z"
+      "first_seen": "2026-12-17T06:03:19.711Z"
     },
     {
       "id": "devforum:5032374",
@@ -153,25 +133,6 @@
         "views": 38
       },
       "first_seen": "2026-12-15T14:04:23.868Z"
-    },
-    {
-      "id": "devforum:5028947",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/addservice-revolutionary-invention-for-roblox-developers/5028947",
-      "author": "Alexandru2201913",
-      "date": "2026-12-12T16:51:56.478Z",
-      "title": "AddService - REVOLUTIONARY Invention for Roblox developers",
-      "excerpt_en": "We have designed for tens of hours. We have coded for days without break. We are happy to present AddService: A carefully crafted module, designed to save users time from writing code. Are you tired of typing this over and over? local x = 1 + 2 Watch the brilliance of AddService…",
-      "score": 10.2,
-      "tags": [
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 56,
-        "replies": 17,
-        "views": 423
-      },
-      "first_seen": "2026-12-13T21:52:23.152Z"
     },
     {
       "id": "devforum:5033218",
@@ -309,6 +270,44 @@
         "views": 84
       },
       "first_seen": "2026-12-14T14:24:50.313Z"
+    },
+    {
+      "id": "devforum:5035121",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-needed-draw-cart-combat/5035121",
+      "author": "yihaogamer1",
+      "date": "2026-12-16T15:43:28.008Z",
+      "title": "[FEEDBACK NEEDED] Draw Cart Combat",
+      "excerpt_en": "Hi, I created a game inspired by Draw your cart but attempted to make it better. Please let me know any feedback like retention, features, gui, etc. thank you!",
+      "score": 8.2,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 3,
+        "views": 47
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5034800",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/when-will-roblox-add-advertising-for-avatar-background-ugc/5034800",
+      "author": "SeaPunko",
+      "date": "2026-12-16T09:42:21.331Z",
+      "title": "When will Roblox add advertising for avatar background ugc?",
+      "excerpt_en": "i was wondering when it will be an option to advertise avatar backgrounds as i am struggling to get back the robux i put into uploading the backgrounds onto the market. I wonder if Roblox doesn’t add it soon if there will be a game someone can make like CAC to try on backgrounds…",
+      "score": 7.8,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 26
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
     }
   ]
 }
