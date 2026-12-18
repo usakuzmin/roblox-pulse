@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:58:36.719Z",
+  "generated_at": "2026-12-18T22:10:00.747Z",
   "from_files": [
     "2026-12-15.json",
     "2026-12-16.json",
@@ -50,6 +50,25 @@
         "views": 22
       },
       "first_seen": "2026-12-15T14:04:23.868Z"
+    },
+    {
+      "id": "gamediscoverco:https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
+      "source": "gamediscoverco",
+      "url": "https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
+      "author": "Simon Carless",
+      "date": "2026-12-18T20:42:11.000Z",
+      "title": "Revealed: the top new PC/console games of 2026",
+      "excerpt_en": "[The GameDiscoverCo game discovery newsletter is written by ‘how people find your game’ expert & company founder Simon Carless, and is a regular look at how people discover and buy video games in the 2020s.] Well, we made it to the end of… civilization as we know it? Not quite…",
+      "score": 13,
+      "tags": [
+        "analyst",
+        "metrics",
+        "discovery",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-18T22:10:00.694Z"
     },
     {
       "id": "devforum:5035700",
@@ -282,25 +301,6 @@
         "likes": 1,
         "replies": 1,
         "views": 31
-      },
-      "first_seen": "2026-12-16T21:12:22.106Z"
-    },
-    {
-      "id": "devforum:5035121",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/feedback-needed-draw-cart-combat/5035121",
-      "author": "yihaogamer1",
-      "date": "2026-12-16T15:43:28.008Z",
-      "title": "[FEEDBACK NEEDED] Draw Cart Combat",
-      "excerpt_en": "Hi, I created a game inspired by Draw your cart but attempted to make it better. Please let me know any feedback like retention, features, gui, etc. thank you!",
-      "score": 8.2,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 8,
-        "replies": 3,
-        "views": 47
       },
       "first_seen": "2026-12-16T21:12:22.106Z"
     }
