@@ -1,32 +1,52 @@
 {
-  "generated_at": "2026-12-18T05:34:39.665Z",
+  "generated_at": "2026-12-18T12:58:36.672Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 101320
+      "ms": 100949
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90395
+      "ms": 90106
     },
     "rss": {
       "ok": true,
-      "fetched": 12,
-      "ms": 3416
+      "fetched": 10,
+      "ms": 990
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 145
+      "ms": 102
     },
     "hackernews": {
       "ok": true,
-      "fetched": 2,
-      "ms": 223
+      "fetched": 1,
+      "ms": 658
     }
   },
-  "items": []
+  "items": [
+    {
+      "id": "devforum:5037632",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/first-devex-cashout-as-a-corporation-%E2%80%93-what-should-i-enter-for-first-name-and-last-name/5037632",
+      "author": "ghosted4488",
+      "date": "2026-12-18T08:53:06.739Z",
+      "title": "First DevEx Cashout as a Corporation – What Should I Enter for First Name and Last Name?",
+      "excerpt_en": "I’m preparing to submit my first DevEx cashout using a registered company rather than an individual tax profile. I’ve already completed the tax information setup on Roblox, selecting: Account Type: Corporation Company legal name and Foreign TIN (PAN) provided. However, before…",
+      "score": 10.2,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 25
+      },
+      "first_seen": "2026-12-18T12:58:36.672Z"
+    }
+  ]
 }

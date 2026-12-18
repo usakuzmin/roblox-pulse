@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:34:39.721Z",
+  "generated_at": "2026-12-18T12:58:36.719Z",
   "from_files": [
     "2026-12-15.json",
     "2026-12-16.json",
@@ -150,6 +150,25 @@
       "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
+      "id": "devforum:5037632",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/first-devex-cashout-as-a-corporation-%E2%80%93-what-should-i-enter-for-first-name-and-last-name/5037632",
+      "author": "ghosted4488",
+      "date": "2026-12-18T08:53:06.739Z",
+      "title": "First DevEx Cashout as a Corporation – What Should I Enter for First Name and Last Name?",
+      "excerpt_en": "I’m preparing to submit my first DevEx cashout using a registered company rather than an individual tax profile. I’ve already completed the tax information setup on Roblox, selecting: Account Type: Corporation Company legal name and Foreign TIN (PAN) provided. However, before…",
+      "score": 10.2,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 25
+      },
+      "first_seen": "2026-12-18T12:58:36.672Z"
+    },
+    {
       "id": "devforum:5036077",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/is-the-expedited-review-refund-devex-eligible/5036077",
@@ -284,26 +303,6 @@
         "views": 47
       },
       "first_seen": "2026-12-16T21:12:22.106Z"
-    },
-    {
-      "id": "devforum:5036191",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/looking-for-beta-testers-%E2%80%93-cart-ride-into-shreyan0906-robux-rewards/5036191",
-      "author": "shreyan0906",
-      "date": "2026-12-17T09:26:05.400Z",
-      "title": "Looking for Beta Testers – Cart Ride into Shreyan0906 (Robux Rewards!)",
-      "excerpt_en": "Hello everyone! I’m looking for Roblox players who are interested in beta testing my game, Cart Ride into Shreyan0906. I want to improve the overall gameplay experience, identify bugs, fix issues, and receive constructive feedback from the community. What I’m Looking For - Bug…",
-      "score": 8.2,
-      "tags": [
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 19
-      },
-      "first_seen": "2026-12-17T13:21:22.764Z"
     }
   ]
 }
