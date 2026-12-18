@@ -1,34 +1,12 @@
 {
-  "generated_at": "2026-12-17T22:13:29.374Z",
+  "generated_at": "2026-12-18T05:34:39.721Z",
   "from_files": [
-    "2026-12-14.json",
     "2026-12-15.json",
     "2026-12-16.json",
-    "2026-12-17.json"
+    "2026-12-17.json",
+    "2026-12-18.json"
   ],
   "items": [
-    {
-      "id": "devforum:5031352",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/huge-ccu-drop-after-thumbnail-changes/5031352",
-      "author": "HotFire_44",
-      "date": "2026-12-14T03:35:44.515Z",
-      "title": "Huge CCU drop after Thumbnail Changes",
-      "excerpt_en": "Hi everyone, My game got picked up by Home recommendations around Dec 10–12 and was stable at 300–500 CCU (lowest point around 200). On Dec 13, during that wave, I added 3 new thumbnails next to my best one. Within about 30 minutes my CCU dropped by roughly 50% (300 → 155). The…",
-      "score": 23.6,
-      "tags": [
-        "metrics",
-        "marketing",
-        "discovery",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 80
-      },
-      "first_seen": "2026-12-14T14:24:50.313Z"
-    },
     {
       "id": "devforum:5032249",
       "source": "devforum",
@@ -289,23 +267,43 @@
       "first_seen": "2026-12-16T21:12:22.106Z"
     },
     {
-      "id": "devforum:5031206",
+      "id": "devforum:5035121",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/are-these-game-stats-saveable/5031206",
-      "author": "BlazeGamer201002",
-      "date": "2026-12-14T00:38:47.685Z",
-      "title": "Are these game stats saveable?",
-      "excerpt_en": "Hey everyone, I’ve been working on a car combat game called Battle Cars , and our average playtime has been sitting at around 6 minutes for a while now. Our PTR is really good, and some of the stats are decent, but our playtime really seems to suffer. Are these stats…",
+      "url": "https://devforum.roblox.com/t/feedback-needed-draw-cart-combat/5035121",
+      "author": "yihaogamer1",
+      "date": "2026-12-16T15:43:28.008Z",
+      "title": "[FEEDBACK NEEDED] Draw Cart Combat",
+      "excerpt_en": "Hi, I created a game inspired by Draw your cart but attempted to make it better. Please let me know any feedback like retention, features, gui, etc. thank you!",
       "score": 8.2,
       "tags": [
         "metrics"
       ],
       "engagement": {
-        "likes": 7,
+        "likes": 8,
         "replies": 3,
-        "views": 84
+        "views": 47
       },
-      "first_seen": "2026-12-14T14:24:50.313Z"
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5036191",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/looking-for-beta-testers-%E2%80%93-cart-ride-into-shreyan0906-robux-rewards/5036191",
+      "author": "shreyan0906",
+      "date": "2026-12-17T09:26:05.400Z",
+      "title": "Looking for Beta Testers – Cart Ride into Shreyan0906 (Robux Rewards!)",
+      "excerpt_en": "Hello everyone! I’m looking for Roblox players who are interested in beta testing my game, Cart Ride into Shreyan0906. I want to improve the overall gameplay experience, identify bugs, fix issues, and receive constructive feedback from the community. What I’m Looking For - Bug…",
+      "score": 8.2,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-12-17T13:21:22.764Z"
     }
   ]
 }

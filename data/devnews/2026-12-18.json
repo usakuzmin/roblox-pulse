@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-18T05:34:39.665Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 101320
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90395
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 12,
+      "ms": 3416
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 145
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 223
+    }
+  },
+  "items": []
+}
