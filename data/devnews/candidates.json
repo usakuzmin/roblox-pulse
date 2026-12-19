@@ -1,56 +1,12 @@
 {
-  "generated_at": "2026-12-18T22:10:00.747Z",
+  "generated_at": "2026-12-19T05:25:55.951Z",
   "from_files": [
-    "2026-12-15.json",
     "2026-12-16.json",
     "2026-12-17.json",
-    "2026-12-18.json"
+    "2026-12-18.json",
+    "2026-12-19.json"
   ],
   "items": [
-    {
-      "id": "devforum:5032249",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
-      "author": "beatdrop_22",
-      "date": "2026-12-14T18:00:05.766Z",
-      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
-      "excerpt_en": "[Update] December 14, 2026 Hi Creators, Following our announcement at RDC 2026, we’ll begin rolling out pre-roll video ads on December 15 to a small percentage of mobile users in free-to-play games. Over the next few weeks, we’ll monitor performance and fine-tune the experience…",
-      "score": 23.5,
-      "tags": [
-        "platform",
-        "revenue",
-        "ads",
-        "monetization",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 4487,
-        "replies": 631,
-        "views": 9006
-      },
-      "first_seen": "2026-12-15T14:04:23.868Z"
-    },
-    {
-      "id": "devforum:5032256",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-can-i-improve-player-retention-and-the-overall-experience-of-my-downhill-racing-game/5032256",
-      "author": "MSDLF",
-      "date": "2026-12-14T18:08:10.082Z",
-      "title": "How can I improve player retention and the overall experience of my downhill racing game?",
-      "excerpt_en": "Hello everyone! I’ve been developing a game called Downhill Rush , a fast-paced downhill cart racing game where players compete against other players and AI racers, navigate procedurally generated environments, use weapons, avoid obstacles and unlock new carts and cosmetics…",
-      "score": 15.7,
-      "tags": [
-        "metrics",
-        "discovery",
-        "story"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 22
-      },
-      "first_seen": "2026-12-15T14:04:23.868Z"
-    },
     {
       "id": "gamediscoverco:https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
       "source": "gamediscoverco",
@@ -94,25 +50,6 @@
       "first_seen": "2026-12-17T06:03:19.711Z"
     },
     {
-      "id": "devforum:5032374",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roblox-support-devex-problem/5032374",
-      "author": "TKn1ght",
-      "date": "2026-12-14T19:52:04.120Z",
-      "title": "Roblox Support Devex Problem",
-      "excerpt_en": "I’ve tried relentlessly and yet Roblox support has been rejecting my support tickets or taking way too much time to reply. I’ve started around five (or more) months ago and yet they still can’t reset my details (I put the wrong ones by accident). Could someone step up and help…",
-      "score": 11.1,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 2,
-        "views": 60
-      },
-      "first_seen": "2026-12-15T14:04:23.868Z"
-    },
-    {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
       "source": "pocketgamer.biz",
       "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
@@ -128,45 +65,6 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-17T13:21:22.764Z"
-    },
-    {
-      "id": "devforum:5032291",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/roblox-shows-more-robux-earned-on-safety-anti-cheat-robux-earned-tab-then-what-i-actually-earned/5032291",
-      "author": "misumaki",
-      "date": "2026-12-14T18:39:21.052Z",
-      "title": "Roblox shows more robux earned on Safety-Anti-Cheat-Robux Earned tab then what I actually earned",
-      "excerpt_en": "I was looking at the stats of my game and when I check the Safety-Anti-Cheat-Robux Earned tab I saw that it said that the game makes around 58k avg robux in the past 28 days but when I checked my mono I only saw around 33k (in game purchases and creator rewards, I dont make…",
-      "score": 10.3,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 38
-      },
-      "first_seen": "2026-12-15T14:04:23.868Z"
-    },
-    {
-      "id": "devforum:5033218",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/experience-transferred-to-group-doesnt-show-in-group-creations-or-ads-manager/5033218",
-      "author": "ChickenChickenOnion",
-      "date": "2026-12-15T08:28:37.925Z",
-      "title": "Experience transferred to group doesn't show in group Creations or Ads Manager",
-      "excerpt_en": "After transferring my experience to my group, it no longer shows up anywhere on the group side. Universe ID: 10772022099 (start place 86519624982492) Group ID: 190128735 Transferred from my account to the group around Oct 2026 Robux from in-game purchases do go to the group, so…",
-      "score": 10.2,
-      "tags": [
-        "ads",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 19
-      },
-      "first_seen": "2026-12-15T14:04:23.868Z"
     },
     {
       "id": "devforum:5037632",
@@ -303,6 +201,104 @@
         "views": 31
       },
       "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5035121",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-needed-draw-cart-combat/5035121",
+      "author": "yihaogamer1",
+      "date": "2026-12-16T15:43:28.008Z",
+      "title": "[FEEDBACK NEEDED] Draw Cart Combat",
+      "excerpt_en": "Hi, I created a game inspired by Draw your cart but attempted to make it better. Please let me know any feedback like retention, features, gui, etc. thank you!",
+      "score": 8.2,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 3,
+        "views": 47
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5036191",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/looking-for-beta-testers-%E2%80%93-cart-ride-into-shreyan0906-robux-rewards/5036191",
+      "author": "shreyan0906",
+      "date": "2026-12-17T09:26:05.400Z",
+      "title": "Looking for Beta Testers – Cart Ride into Shreyan0906 (Robux Rewards!)",
+      "excerpt_en": "Hello everyone! I’m looking for Roblox players who are interested in beta testing my game, Cart Ride into Shreyan0906. I want to improve the overall gameplay experience, identify bugs, fix issues, and receive constructive feedback from the community. What I’m Looking For - Bug…",
+      "score": 8.2,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 19
+      },
+      "first_seen": "2026-12-17T13:21:22.764Z"
+    },
+    {
+      "id": "devforum:5034800",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/when-will-roblox-add-advertising-for-avatar-background-ugc/5034800",
+      "author": "SeaPunko",
+      "date": "2026-12-16T09:42:21.331Z",
+      "title": "When will Roblox add advertising for avatar background ugc?",
+      "excerpt_en": "i was wondering when it will be an option to advertise avatar backgrounds as i am struggling to get back the robux i put into uploading the backgrounds onto the market. I wonder if Roblox doesn’t add it soon if there will be a game someone can make like CAC to try on backgrounds…",
+      "score": 7.8,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 26
+      },
+      "first_seen": "2026-12-16T21:12:22.106Z"
+    },
+    {
+      "id": "devforum:5035761",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
+      "author": "LeafGreen888",
+      "date": "2026-12-17T00:36:43.120Z",
+      "title": "New Open Cloud APIs for Automating Your Game Workflows",
+      "excerpt_en": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supported and documented API surface with scale, security…",
+      "score": 7.3,
+      "tags": [
+        "platform",
+        "ads",
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 19,
+        "replies": 7,
+        "views": 600
+      },
+      "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "devforum:5036381",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
+      "author": "stuckinthismood",
+      "date": "2026-12-17T13:29:13.182Z",
+      "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
+      "excerpt_en": "In Ads Manager → Manage ads, when “Viewing as” is set to my personal account, I can see every campaign across all my experiences at once. When I view as my group, the Experience filter is locked to one experience and there’s no “All” option, so I have to click through each game…",
+      "score": 7.3,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 31
+      },
+      "first_seen": "2026-12-17T22:13:29.315Z"
     }
   ]
 }
