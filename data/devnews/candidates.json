@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:25:55.951Z",
+  "generated_at": "2026-12-19T12:26:51.842Z",
   "from_files": [
     "2026-12-16.json",
     "2026-12-17.json",
@@ -7,6 +7,52 @@
     "2026-12-19.json"
   ],
   "items": [
+    {
+      "id": "devforum:5039167",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/can-roblox-staff-check-why-my-games-home-reach-is-still-low/5039167",
+      "author": "Exnivo",
+      "date": "2026-12-19T08:46:34.603Z",
+      "title": "Can Roblox staff check why my game's Home reach is still low?",
+      "excerpt_en": "Could someone from the Discovery team check the Home recommendation status for The Frog Reads Your Mind (universe ID 7444995913 )? My Home recommendation impressions were at zero for weeks and started coming back on November 10. Roblox Support said the content quality decision…",
+      "score": 21.2,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery",
+        "story",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 26
+      },
+      "first_seen": "2026-12-19T12:26:51.795Z"
+    },
+    {
+      "id": "devforum:5039014",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014",
+      "author": "SpookyKid6",
+      "date": "2026-12-19T05:40:15.807Z",
+      "title": "Help & Feedback on new game",
+      "excerpt_en": "I recently released my game Overdraw in beta which is a balatro inspired deck builder roguelike. I’v had some problems attracting players to my game and converting clicks to plays. I put about ~15 usd into 2 ad campains, which I know isn’t a ton but I was hoping for more than 2…",
+      "score": 16.9,
+      "tags": [
+        "metrics",
+        "marketing",
+        "story",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 35
+      },
+      "first_seen": "2026-12-19T12:26:51.795Z"
+    },
     {
       "id": "gamediscoverco:https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
       "source": "gamediscoverco",
@@ -259,46 +305,6 @@
         "views": 26
       },
       "first_seen": "2026-12-16T21:12:22.106Z"
-    },
-    {
-      "id": "devforum:5035761",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
-      "author": "LeafGreen888",
-      "date": "2026-12-17T00:36:43.120Z",
-      "title": "New Open Cloud APIs for Automating Your Game Workflows",
-      "excerpt_en": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supported and documented API surface with scale, security…",
-      "score": 7.3,
-      "tags": [
-        "platform",
-        "ads",
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 19,
-        "replies": 7,
-        "views": 600
-      },
-      "first_seen": "2026-12-17T06:03:19.711Z"
-    },
-    {
-      "id": "devforum:5036381",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
-      "author": "stuckinthismood",
-      "date": "2026-12-17T13:29:13.182Z",
-      "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
-      "excerpt_en": "In Ads Manager → Manage ads, when “Viewing as” is set to my personal account, I can see every campaign across all my experiences at once. When I view as my group, the Experience filter is locked to one experience and there’s no “All” option, so I have to click through each game…",
-      "score": 7.3,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 31
-      },
-      "first_seen": "2026-12-17T22:13:29.315Z"
     }
   ]
 }

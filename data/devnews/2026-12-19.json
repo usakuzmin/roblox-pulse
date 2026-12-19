@@ -1,34 +1,80 @@
 {
-  "generated_at": "2026-12-19T05:25:55.891Z",
+  "generated_at": "2026-12-19T12:26:51.795Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 100853
+      "ms": 99527
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90242
+      "ms": 90537
     },
     "rss": {
       "ok": true,
       "fetched": 13,
-      "ms": 3482
+      "ms": 3700
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 101
+      "ms": 145
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 307
+      "ms": 252
     }
   },
   "items": [
+    {
+      "id": "devforum:5039167",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/can-roblox-staff-check-why-my-games-home-reach-is-still-low/5039167",
+      "author": "Exnivo",
+      "date": "2026-12-19T08:46:34.603Z",
+      "title": "Can Roblox staff check why my game's Home reach is still low?",
+      "excerpt_en": "Could someone from the Discovery team check the Home recommendation status for The Frog Reads Your Mind (universe ID 7444995913 )? My Home recommendation impressions were at zero for weeks and started coming back on November 10. Roblox Support said the content quality decision…",
+      "score": 21.2,
+      "tags": [
+        "metrics",
+        "marketing",
+        "discovery",
+        "story",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 26
+      },
+      "first_seen": "2026-12-19T12:26:51.795Z"
+    },
+    {
+      "id": "devforum:5039014",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014",
+      "author": "SpookyKid6",
+      "date": "2026-12-19T05:40:15.807Z",
+      "title": "Help & Feedback on new game",
+      "excerpt_en": "I recently released my game Overdraw in beta which is a balatro inspired deck builder roguelike. I’v had some problems attracting players to my game and converting clicks to plays. I put about ~15 usd into 2 ad campains, which I know isn’t a ton but I was hoping for more than 2…",
+      "score": 16.9,
+      "tags": [
+        "metrics",
+        "marketing",
+        "story",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 35
+      },
+      "first_seen": "2026-12-19T12:26:51.795Z"
+    },
     {
       "id": "devforum:5038569",
       "source": "devforum",
