@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-20T05:15:37.184Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 100201
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90153
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 13,
+      "ms": 3910
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 108
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 349
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5040302",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302",
+      "author": "yihaogamer1",
+      "date": "2026-12-20T01:48:00.089Z",
+      "title": "[Feedback needed] How to increase retention?",
+      "excerpt_en": "**Hello, please consider leaving any and all feedback for my new game inspired by Draw a cart. I need advice on how to improve retention and session time. Thank you! **",
+      "score": 9.8,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 42
+      },
+      "first_seen": "2026-12-20T05:15:37.184Z"
+    }
+  ]
+}
