@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-20T12:32:40.849Z",
+  "generated_at": "2026-12-20T21:45:22.659Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 97436
+      "ms": 100316
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90355
+      "ms": 30227
     },
     "rss": {
       "ok": true,
       "fetched": 13,
-      "ms": 3824
+      "ms": 3834
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 146
+      "ms": 138
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 221
+      "ms": 1454
     }
   },
   "items": [
@@ -67,6 +67,40 @@
         "views": 42
       },
       "first_seen": "2026-12-20T05:15:37.184Z"
+    },
+    {
+      "id": "devforum:5036127",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/samurai-era-battlefields-pvp-clan-war-is-my-game-boring-or-interesting/5036127",
+      "author": "HubMong",
+      "date": "2026-12-17T07:37:28.057Z",
+      "title": "Samurai Era Battlefields PvP clan war Is my game boring or interesting?",
+      "excerpt_en": "I appreciate if you give me any feedback for my new work. My concern is it might to be too hard to become Samurai class from Ashigaru class (The default class).",
+      "score": 4.5,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 6,
+        "views": 119
+      },
+      "first_seen": "2026-12-20T21:45:22.659Z"
+    },
+    {
+      "id": "devforum:5036419",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-game-has-horrible-stats-please-help/5036419",
+      "author": "BeneBDev",
+      "date": "2026-12-17T14:16:33.314Z",
+      "title": "My game has horrible stats, please help!",
+      "excerpt_en": "Hello! Recently my game [ My Ear Clinic | Play on Roblox ] Has been getting an increase in Players, but my stats are really bad, so I can’t retain any of the players I’m getting! Screenshot 2026-12-17 090429 1048×433 40.7 KB I’ve tried many things, but I think it would be really…",
+      "score": 4.4,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 3,
+        "views": 123
+      },
+      "first_seen": "2026-12-20T21:45:22.659Z"
     }
   ]
 }
