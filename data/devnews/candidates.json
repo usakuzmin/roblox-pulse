@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:15:37.231Z",
+  "generated_at": "2026-12-20T12:32:40.895Z",
   "from_files": [
     "2026-12-17.json",
     "2026-12-18.json",
@@ -94,6 +94,26 @@
         "views": 1023
       },
       "first_seen": "2026-12-17T06:03:19.711Z"
+    },
+    {
+      "id": "devforum:5040619",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619",
+      "author": "mtmtyuyu",
+      "date": "2026-12-20T08:55:07.454Z",
+      "title": "Difficulty Operating Non-Commercial Experiences Due to Automatic Creator Rewards",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to run a completely non-commercial experience without unintentionally earning Robux through the Creator Rewards program. Not all experiences are built for financial gain; many are created for education, community activities, or…",
+      "score": 11.2,
+      "tags": [
+        "revenue",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 1,
+        "views": 32
+      },
+      "first_seen": "2026-12-20T12:32:40.849Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
@@ -285,25 +305,6 @@
         "views": 738
       },
       "first_seen": "2026-12-19T05:25:55.891Z"
-    },
-    {
-      "id": "devforum:5039580",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580",
-      "author": "real_zxxz",
-      "date": "2026-12-19T15:11:53.374Z",
-      "title": "Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)",
-      "excerpt_en": "Kanır RBX Face Animator & Importer Blender Add-on v3.18.4 (Blender 4.2+ & 5.x) • Roblox Studio Plugin v5.16 • Runtime RBXFacePlayer v4.13 Roblox Creator Store (1-Click Plugin) | GitHub Releases ( v3.18.4 ) | Visual Button Guide (9 Slides / PDF) | Source Code Side-by-Side…",
-      "score": 6.4,
-      "tags": [
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 5,
-        "replies": 0,
-        "views": 56
-      },
-      "first_seen": "2026-12-19T21:29:11.363Z"
     }
   ]
 }

@@ -1,34 +1,54 @@
 {
-  "generated_at": "2026-12-20T05:15:37.184Z",
+  "generated_at": "2026-12-20T12:32:40.849Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 100201
+      "ms": 97436
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90153
+      "ms": 90355
     },
     "rss": {
       "ok": true,
       "fetched": 13,
-      "ms": 3910
+      "ms": 3824
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 108
+      "ms": 146
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 349
+      "ms": 221
     }
   },
   "items": [
+    {
+      "id": "devforum:5040619",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619",
+      "author": "mtmtyuyu",
+      "date": "2026-12-20T08:55:07.454Z",
+      "title": "Difficulty Operating Non-Commercial Experiences Due to Automatic Creator Rewards",
+      "excerpt_en": "As a Roblox developer, it is currently too hard to run a completely non-commercial experience without unintentionally earning Robux through the Creator Rewards program. Not all experiences are built for financial gain; many are created for education, community activities, or…",
+      "score": 11.2,
+      "tags": [
+        "revenue",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 1,
+        "views": 32
+      },
+      "first_seen": "2026-12-20T12:32:40.849Z"
+    },
     {
       "id": "devforum:5040302",
       "source": "devforum",
