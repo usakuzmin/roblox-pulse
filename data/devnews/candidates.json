@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:53:02.539Z",
+  "generated_at": "2026-12-21T15:41:56.197Z",
   "from_files": [
     "2026-12-18.json",
     "2026-12-19.json",
@@ -150,6 +150,59 @@
       "first_seen": "2026-12-20T05:15:37.184Z"
     },
     {
+      "id": "naavik:https://naavik.co/?p=34869",
+      "source": "naavik",
+      "url": "https://naavik.co/weekly-digest/2026-a-year-of-contradictions/",
+      "author": "Miikka Ahonen",
+      "date": "2026-12-20T12:15:13.000Z",
+      "title": "2026: A Year of Contradictions",
+      "excerpt_en": "Source: Rockstar In 2026, good news and bad news kept arriving in the same time frame. Grand Theft Auto VI became the biggest entertainment launch in a year of layoffs across the industry. Game studios rushed to adopt AI while players pushed back. Saudi money kept the biggest…",
+      "score": 9,
+      "tags": [
+        "analyst",
+        "revenue",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-21T15:41:56.148Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+      "author": null,
+      "date": "2026-12-21T10:50:00.000Z",
+      "title": "Roblox acquires Customuse and Flowstate to expand AI capabilities",
+      "excerpt_en": "Roblox has acquired AI platforms Customuse and Flowstate as it invests further in tools that help creators build games and improve the technology supporting its platform. Customuse allows users to create 3D content without complex modelling tools, while Flowstate specialises in…",
+      "score": 8,
+      "tags": [
+        "analyst",
+        "studio"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-21T15:41:56.148Z"
+    },
+    {
+      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b253a21d229151b5ed0a8fd",
+      "source": "deconstructoroffun",
+      "url": "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio",
+      "author": "Michail Katkoff",
+      "date": "2026-12-21T08:46:55.000Z",
+      "title": "Legal Mistakes That Kill Game Studios",
+      "excerpt_en": "Studios are running legal questions through chatbots, clearing game names after launch, and treating child-safety compliance as a policy document. Skadden's Brianna Dollinger and Odin Law's Michele K. Robichaux explain the legal issues that matter to game makers today. Listen to…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "revenue",
+        "story",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-21T15:41:56.148Z"
+    },
+    {
       "id": "devforum:5038569",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
@@ -242,55 +295,6 @@
         "views": 123
       },
       "first_seen": "2026-12-20T21:45:22.659Z"
-    },
-    {
-      "id": "devforum:5030726",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/new-capitalist-simulator-project-click-loot/5030726",
-      "author": "Antiael",
-      "date": "2026-12-13T17:14:58.680Z",
-      "title": "New Capitalist Simulator project (click loot)",
-      "excerpt_en": "The basic game mechanics Click to Gain Money (active clicking earns money faster than passive worker afk farming) Spend Cash to unlock new zones Buildings are meta upgrades (such as 100 steel for a skyscraper that gives +10% Profitability) Any feedback appreciated, good or bad!…",
-      "score": 4.3,
-      "tags": [],
-      "engagement": {
-        "likes": 4,
-        "replies": 6,
-        "views": 163
-      },
-      "first_seen": "2026-12-18T22:10:00.694Z"
-    },
-    {
-      "id": "devforum:5037939",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/plugin-open-source-library-geode-080-data-framework-with-07-s-server-hops-plus-loupe-a-free-studio-plugin-for-your-saved-data/5037939",
-      "author": "taitama",
-      "date": "2026-12-18T14:48:46.591Z",
-      "title": "[Plugin + Open-source library] Geode 0.8.0: data framework with ~0.7 s server hops, plus Loupe, a free Studio plugin for your saved data",
-      "excerpt_en": "When a player hops servers, Geode has their data ready on the new server in about 0.7 s. ProfileStore takes 5.5 s and ProfileService 7.2 s. That’s the median of 15 hops over the last five bench runs, Oct 31 to Dec 2, on live Roblox servers. Every number, request and timeline is…",
-      "score": 4.2,
-      "tags": [],
-      "engagement": {
-        "likes": 1,
-        "replies": 2,
-        "views": 59
-      },
-      "first_seen": "2026-12-18T22:10:00.694Z"
-    },
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/",
-      "author": null,
-      "date": "2026-12-18T17:00:00.000Z",
-      "title": "EA and Savvy's future, creator concerns over Roblox ads and Spyke Games' recipe for repeat success | Week in Views",
-      "excerpt_en": "The games industry moves quickly and while stories may come and go there are some that we just can't let go of&hellip; So, to give those particularly thorny topics a further going over we've created a weekly digest where the members of the PocketGamer.biz team share their…",
-      "score": 4,
-      "tags": [
-        "analyst"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-18T22:10:00.694Z"
     }
   ]
 }

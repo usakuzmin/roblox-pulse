@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-21T05:53:02.492Z",
+  "generated_at": "2026-12-21T15:41:56.148Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 104752
+      "ms": 104208
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90352
+      "ms": 90423
     },
     "rss": {
       "ok": true,
-      "fetched": 12,
-      "ms": 2480
+      "fetched": 16,
+      "ms": 4848
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 866
+      "ms": 307
     },
     "hackernews": {
       "ok": true,
       "fetched": 1,
-      "ms": 394
+      "ms": 275
     }
   },
   "items": [
@@ -47,6 +47,59 @@
         "views": 76
       },
       "first_seen": "2026-12-21T05:53:02.492Z"
+    },
+    {
+      "id": "naavik:https://naavik.co/?p=34869",
+      "source": "naavik",
+      "url": "https://naavik.co/weekly-digest/2026-a-year-of-contradictions/",
+      "author": "Miikka Ahonen",
+      "date": "2026-12-20T12:15:13.000Z",
+      "title": "2026: A Year of Contradictions",
+      "excerpt_en": "Source: Rockstar In 2026, good news and bad news kept arriving in the same time frame. Grand Theft Auto VI became the biggest entertainment launch in a year of layoffs across the industry. Game studios rushed to adopt AI while players pushed back. Saudi money kept the biggest…",
+      "score": 9,
+      "tags": [
+        "analyst",
+        "revenue",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-21T15:41:56.148Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+      "author": null,
+      "date": "2026-12-21T10:50:00.000Z",
+      "title": "Roblox acquires Customuse and Flowstate to expand AI capabilities",
+      "excerpt_en": "Roblox has acquired AI platforms Customuse and Flowstate as it invests further in tools that help creators build games and improve the technology supporting its platform. Customuse allows users to create 3D content without complex modelling tools, while Flowstate specialises in…",
+      "score": 8,
+      "tags": [
+        "analyst",
+        "studio"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-21T15:41:56.148Z"
+    },
+    {
+      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b253a21d229151b5ed0a8fd",
+      "source": "deconstructoroffun",
+      "url": "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio",
+      "author": "Michail Katkoff",
+      "date": "2026-12-21T08:46:55.000Z",
+      "title": "Legal Mistakes That Kill Game Studios",
+      "excerpt_en": "Studios are running legal questions through chatbots, clearing game names after launch, and treating child-safety compliance as a policy document. Skadden's Brianna Dollinger and Odin Law's Michele K. Robichaux explain the legal issues that matter to game makers today. Listen to…",
+      "score": 7,
+      "tags": [
+        "analyst",
+        "revenue",
+        "story",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-21T15:41:56.148Z"
     },
     {
       "id": "devforum:5040531",
