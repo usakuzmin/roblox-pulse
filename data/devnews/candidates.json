@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T21:45:22.705Z",
+  "generated_at": "2026-12-21T05:53:02.539Z",
   "from_files": [
-    "2026-12-17.json",
     "2026-12-18.json",
     "2026-12-19.json",
-    "2026-12-20.json"
+    "2026-12-20.json",
+    "2026-12-21.json"
   ],
   "items": [
     {
@@ -73,27 +73,23 @@
       "first_seen": "2026-12-18T22:10:00.694Z"
     },
     {
-      "id": "devforum:5035700",
+      "id": "devforum:5041578",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
-      "author": "Daguerrotypewriter",
-      "date": "2026-12-16T23:35:11.981Z",
-      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
-      "excerpt_en": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest new games and get early signals. We’ve also heard from you…",
-      "score": 12.1,
+      "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
+      "author": "kaya14eric",
+      "date": "2026-12-20T23:30:20.428Z",
+      "title": "New Game; Planning a lot of Robux into advertising; need feedback",
+      "excerpt_en": "Before we start this game is 16+ because of the engaged players requirement Hello everyone, I’m planning to release a new game for noteric’s studio and I need all the feedback I can get before release. If you would like to respond (which means a lot!!) please feature these in…",
+      "score": 11.5,
       "tags": [
-        "platform",
-        "revenue",
-        "metrics",
-        "ads",
-        "marketing"
+        "ads"
       ],
       "engagement": {
-        "likes": 31,
-        "replies": 11,
-        "views": 1023
+        "likes": 14,
+        "replies": 12,
+        "views": 76
       },
-      "first_seen": "2026-12-17T06:03:19.711Z"
+      "first_seen": "2026-12-21T05:53:02.492Z"
     },
     {
       "id": "devforum:5040619",
@@ -114,23 +110,6 @@
         "views": 32
       },
       "first_seen": "2026-12-20T12:32:40.849Z"
-    },
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
-      "author": null,
-      "date": "2026-12-17T10:37:00.000Z",
-      "title": "Esports Foundation pens Roblox deal to bring Rivals to the Esports Nations Cup",
-      "excerpt_en": "The Esports Foundation has partnered with Roblox to bring shooter game Rivals to the inaugural Esports Nations Cup in November 2027. It marks the first time a Roblox game will feature in an organised nation-based global esports competition that'll see 32 players compete in a 1v1…",
-      "score": 11,
-      "tags": [
-        "analyst",
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-17T13:21:22.764Z"
     },
     {
       "id": "devforum:5037632",
@@ -171,120 +150,6 @@
       "first_seen": "2026-12-20T05:15:37.184Z"
     },
     {
-      "id": "devforum:5036077",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/is-the-expedited-review-refund-devex-eligible/5036077",
-      "author": "Pignite772",
-      "date": "2026-12-17T06:10:48.477Z",
-      "title": "Is the Expedited Review refund DevEx eligible?",
-      "excerpt_en": "I’ve got a game i’ve developed. It’s finished and I’ve attempted to run ads for it but it didn’t quite hit the mark. (25 HEP) So I’m considering the expedited review. However most of my robux I have right now are savings from previous short-life games. So I’d like to eventually…",
-      "score": 9.7,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 26
-      },
-      "first_seen": "2026-12-17T13:21:22.764Z"
-    },
-    {
-      "id": "devforum:5036191",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/looking-for-beta-testers-%E2%80%93-cart-ride-into-shreyan0906-robux-rewards/5036191",
-      "author": "shreyan0906",
-      "date": "2026-12-17T09:26:05.400Z",
-      "title": "Looking for Beta Testers – Cart Ride into Shreyan0906 (Robux Rewards!)",
-      "excerpt_en": "Hello everyone! I’m looking for Roblox players who are interested in beta testing my game, Cart Ride into Shreyan0906. I want to improve the overall gameplay experience, identify bugs, fix issues, and receive constructive feedback from the community. What I’m Looking For - Bug…",
-      "score": 8.2,
-      "tags": [
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 19
-      },
-      "first_seen": "2026-12-17T13:21:22.764Z"
-    },
-    {
-      "id": "devforum:5035761",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
-      "author": "LeafGreen888",
-      "date": "2026-12-17T00:36:43.120Z",
-      "title": "New Open Cloud APIs for Automating Your Game Workflows",
-      "excerpt_en": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supported and documented API surface with scale, security…",
-      "score": 7.3,
-      "tags": [
-        "platform",
-        "ads",
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 19,
-        "replies": 7,
-        "views": 600
-      },
-      "first_seen": "2026-12-17T06:03:19.711Z"
-    },
-    {
-      "id": "devforum:5036381",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/ads-manager-no-all-experiences-option-when-viewing-as-a-group/5036381",
-      "author": "stuckinthismood",
-      "date": "2026-12-17T13:29:13.182Z",
-      "title": "Ads Manager: no \"All experiences\" option when viewing as a group",
-      "excerpt_en": "In Ads Manager → Manage ads, when “Viewing as” is set to my personal account, I can see every campaign across all my experiences at once. When I view as my group, the Experience filter is locked to one experience and there’s no “All” option, so I have to click through each game…",
-      "score": 7.3,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 31
-      },
-      "first_seen": "2026-12-17T22:13:29.315Z"
-    },
-    {
-      "id": "devforum:5035813",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-can-i-remove-credit-card-in-roblox-ads-manager/5035813",
-      "author": "Ra1ni3r",
-      "date": "2026-12-17T01:26:44.543Z",
-      "title": "How can i remove credit card in roblox ads manager",
-      "excerpt_en": "This is a support category for asking questions about how to get something done on the Roblox websites or how to do something on Roblox applications such as Roblox Studio. You can write your topic however you want, but you need to answer these questions: What do you want to…",
-      "score": 7.2,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 28
-      },
-      "first_seen": "2026-12-17T06:03:19.711Z"
-    },
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
-      "author": null,
-      "date": "2026-12-17T14:00:00.000Z",
-      "title": "Roblox partners with VideoAmp to measure reach of video ads",
-      "excerpt_en": "Roblox has partnered with media performance platform VideoAmp to measure the reach and incremental reach of video advertising on its platform. VideoAmp will measure Roblox video campaigns at the household level, tracking reach and frequency. It will also report how much…",
-      "score": 7,
-      "tags": [
-        "analyst",
-        "ads"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-17T22:13:29.315Z"
-    },
-    {
       "id": "devforum:5038569",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
@@ -305,6 +170,127 @@
         "views": 738
       },
       "first_seen": "2026-12-19T05:25:55.891Z"
+    },
+    {
+      "id": "devforum:5039580",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580",
+      "author": "real_zxxz",
+      "date": "2026-12-19T15:11:53.374Z",
+      "title": "Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)",
+      "excerpt_en": "Kanır RBX Face Animator & Importer Blender Add-on v3.18.4 (Blender 4.2+ & 5.x) • Roblox Studio Plugin v5.16 • Runtime RBXFacePlayer v4.13 Roblox Creator Store (1-Click Plugin) | GitHub Releases ( v3.18.4 ) | Visual Button Guide (9 Slides / PDF) | Source Code Side-by-Side…",
+      "score": 6.4,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 0,
+        "views": 56
+      },
+      "first_seen": "2026-12-19T21:29:11.363Z"
+    },
+    {
+      "id": "devforum:5038555",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+      "author": "ThisMightGetLoud",
+      "date": "2026-12-18T22:34:16.659Z",
+      "title": "[Early Access Program] Headless Roblox Studio MCP",
+      "excerpt_en": "Hi Creators, Today, we’re launching an Early Access Program for headless Studio , which lets your AI agent work without opening a Studio window. Headless Studio runs in the background and connects to Claude Code, Cursor, Codex, or any MCP client through Studio’s built-in MCP…",
+      "score": 4.9,
+      "tags": [
+        "platform"
+      ],
+      "engagement": {
+        "likes": 161,
+        "replies": 37,
+        "views": 1919
+      },
+      "first_seen": "2026-12-19T05:25:55.891Z"
+    },
+    {
+      "id": "devforum:5036127",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/samurai-era-battlefields-pvp-clan-war-is-my-game-boring-or-interesting/5036127",
+      "author": "HubMong",
+      "date": "2026-12-17T07:37:28.057Z",
+      "title": "Samurai Era Battlefields PvP clan war Is my game boring or interesting?",
+      "excerpt_en": "I appreciate if you give me any feedback for my new work. My concern is it might to be too hard to become Samurai class from Ashigaru class (The default class).",
+      "score": 4.5,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 6,
+        "views": 119
+      },
+      "first_seen": "2026-12-20T21:45:22.659Z"
+    },
+    {
+      "id": "devforum:5036419",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-game-has-horrible-stats-please-help/5036419",
+      "author": "BeneBDev",
+      "date": "2026-12-17T14:16:33.314Z",
+      "title": "My game has horrible stats, please help!",
+      "excerpt_en": "Hello! Recently my game [ My Ear Clinic | Play on Roblox ] Has been getting an increase in Players, but my stats are really bad, so I can’t retain any of the players I’m getting! Screenshot 2026-12-17 090429 1048×433 40.7 KB I’ve tried many things, but I think it would be really…",
+      "score": 4.4,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 3,
+        "views": 123
+      },
+      "first_seen": "2026-12-20T21:45:22.659Z"
+    },
+    {
+      "id": "devforum:5030726",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-capitalist-simulator-project-click-loot/5030726",
+      "author": "Antiael",
+      "date": "2026-12-13T17:14:58.680Z",
+      "title": "New Capitalist Simulator project (click loot)",
+      "excerpt_en": "The basic game mechanics Click to Gain Money (active clicking earns money faster than passive worker afk farming) Spend Cash to unlock new zones Buildings are meta upgrades (such as 100 steel for a skyscraper that gives +10% Profitability) Any feedback appreciated, good or bad!…",
+      "score": 4.3,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 6,
+        "views": 163
+      },
+      "first_seen": "2026-12-18T22:10:00.694Z"
+    },
+    {
+      "id": "devforum:5037939",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/plugin-open-source-library-geode-080-data-framework-with-07-s-server-hops-plus-loupe-a-free-studio-plugin-for-your-saved-data/5037939",
+      "author": "taitama",
+      "date": "2026-12-18T14:48:46.591Z",
+      "title": "[Plugin + Open-source library] Geode 0.8.0: data framework with ~0.7 s server hops, plus Loupe, a free Studio plugin for your saved data",
+      "excerpt_en": "When a player hops servers, Geode has their data ready on the new server in about 0.7 s. ProfileStore takes 5.5 s and ProfileService 7.2 s. That’s the median of 15 hops over the last five bench runs, Oct 31 to Dec 2, on live Roblox servers. Every number, request and timeline is…",
+      "score": 4.2,
+      "tags": [],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 59
+      },
+      "first_seen": "2026-12-18T22:10:00.694Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/",
+      "author": null,
+      "date": "2026-12-18T17:00:00.000Z",
+      "title": "EA and Savvy's future, creator concerns over Roblox ads and Spyke Games' recipe for repeat success | Week in Views",
+      "excerpt_en": "The games industry moves quickly and while stories may come and go there are some that we just can't let go of&hellip; So, to give those particularly thorny topics a further going over we've created a weekly digest where the members of the PocketGamer.biz team share their…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-18T22:10:00.694Z"
     }
   ]
 }

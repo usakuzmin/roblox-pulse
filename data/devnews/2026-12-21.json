@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-21T05:53:02.492Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 104752
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90352
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 12,
+      "ms": 2480
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 866
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 394
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5041578",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
+      "author": "kaya14eric",
+      "date": "2026-12-20T23:30:20.428Z",
+      "title": "New Game; Planning a lot of Robux into advertising; need feedback",
+      "excerpt_en": "Before we start this game is 16+ because of the engaged players requirement Hello everyone, I’m planning to release a new game for noteric’s studio and I need all the feedback I can get before release. If you would like to respond (which means a lot!!) please feature these in…",
+      "score": 11.5,
+      "tags": [
+        "ads"
+      ],
+      "engagement": {
+        "likes": 14,
+        "replies": 12,
+        "views": 76
+      },
+      "first_seen": "2026-12-21T05:53:02.492Z"
+    },
+    {
+      "id": "devforum:5040531",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/tutorial-layered-fake-realistic-volumetric-clouds/5040531",
+      "author": "EntireGhostDev",
+      "date": "2026-12-20T06:58:31.124Z",
+      "title": "[Tutorial] Layered Fake Realistic \"Volumetric\" Clouds",
+      "excerpt_en": "image 1852×977 270 KB Step - 1: Create a large-scale 2D noise pattern of your choice until it takes on the shapes of clouds. Use the software of your preference. I used Substance 3D Painter. (For better results, add fade border mask) image 1847×971 208 KB Step - 2: Clone the…",
+      "score": 3.7,
+      "tags": [],
+      "engagement": {
+        "likes": 10,
+        "replies": 1,
+        "views": 188
+      },
+      "first_seen": "2026-12-21T05:53:02.492Z"
+    }
+  ]
+}
