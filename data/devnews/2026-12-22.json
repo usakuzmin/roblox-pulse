@@ -1,34 +1,55 @@
 {
-  "generated_at": "2026-12-22T14:18:09.682Z",
+  "generated_at": "2026-12-22T23:17:26.794Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 142689
+      "ms": 181674
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90441
+      "ms": 30226
     },
     "rss": {
       "ok": true,
-      "fetched": 6,
-      "ms": 24811
+      "fetched": 12,
+      "ms": 3791
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 137
+      "ms": 192
     },
     "hackernews": {
       "ok": true,
-      "fetched": 1,
-      "ms": 254
+      "fetched": 2,
+      "ms": 236
     }
   },
   "items": [
+    {
+      "id": "devforum:5037642",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-only-free-limited-ugc-sold-out-in-3-minutes-outside-the-experience-marketplace-setting-re-enabled-itself/5037642",
+      "author": "Gurimahou",
+      "date": "2026-12-18T09:01:00.819Z",
+      "title": "Experience-only free Limited UGC sold out in 3 minutes outside the experience, Marketplace setting re-enabled itself",
+      "excerpt_en": "I’m a developer at Playoffnations Studio (group 34380024), the owner of the affected items. On December 16, 2026, our group published two free Limited UGC items: Santa Torito - Roblox Tie-Dye Torito - Roblox Setup: 100 units each, 1 per user, sale location “Experiences by place…",
+      "score": 14.1,
+      "tags": [
+        "revenue",
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 88
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
+    },
     {
       "id": "devforum:5043146",
       "source": "devforum",
@@ -68,6 +89,25 @@
       "first_seen": "2026-12-22T00:48:44.453Z"
     },
     {
+      "id": "devforum:5043827",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827",
+      "author": "WillGraviGames",
+      "date": "2026-12-22T16:30:49.124Z",
+      "title": "Trick Race Quiz: Who Really Won? - a voting game where the first finisher is rarely the winner",
+      "excerpt_en": "Hey everyone - I just published my first game and I’d love feedback from actual developers, especially on round pacing and readability. The concept: four runners race, but the finish line lies. One runner started 2 seconds late, another lane is secretly shorter, someone clipped…",
+      "score": 6.7,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 0,
+        "views": 31
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
+    },
+    {
       "id": "devforum:5040300",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
@@ -83,6 +123,25 @@
         "views": 200
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
+    },
+    {
+      "id": "devforum:5044245",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/tipalti-issue-no-response-since-24-days/5044245",
+      "author": "Amine731",
+      "date": "2026-12-22T21:48:11.780Z",
+      "title": "Tipalti Issue / No response since 24 days",
+      "excerpt_en": "Hello everyone, I’m posting here because I’ve been unable to get a response from Roblox Support regarding an ongoing DevEx / Tipalti issue. Here’s a summary of my situation: 1. Account verification (November 1) I contacted Roblox Support to request verification of my Tipalti…",
+      "score": 5.1,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 13
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
     },
     {
       "id": "devforum:5038613",
@@ -102,6 +161,23 @@
       "first_seen": "2026-12-22T14:18:09.682Z"
     },
     {
+      "id": "devforum:5035970",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/ink-luau-a-branching-npc-dialogue-editor-for-roblox-studio/5035970",
+      "author": "yunya0w0",
+      "date": "2026-12-17T04:08:17.425Z",
+      "title": "Ink-luau | A branching NPC dialogue editor for Roblox Studio",
+      "excerpt_en": "ink-luau, inkle’s narrative scripting language ported to Luau 2930×1100 100 KB Write NPC dialogue in plain text. Play each branch right beside your script. ink-luau brings the ink compiler and runtime to Luau. It includes a free Roblox Studio plugin and tools for running…",
+      "score": 4.6,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 2,
+        "views": 248
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
+    },
+    {
       "id": "mobilegamer:https://mobilegamer.biz/?p=52906",
       "source": "mobilegamer",
       "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/",
@@ -115,6 +191,21 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-22T14:18:09.682Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/",
+      "author": null,
+      "date": "2026-12-22T13:20:00.000Z",
+      "title": "FTC sues Roblox over alleged deception about child safety",
+      "excerpt_en": "The US Federal Trade Commission (FTC) has sued Roblox and its CEO David Baszucki, alleging that the company misled parents about the safety of its platform for children. As reported by Reuters, the lawsuit was filed in a Utah federal court on Monday and claims Roblox&rsquo;s…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-22T23:17:26.794Z"
     },
     {
       "id": "devforum:5037846",

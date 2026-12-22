@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:18:09.733Z",
+  "generated_at": "2026-12-22T23:17:26.849Z",
   "from_files": [
     "2026-12-19.json",
     "2026-12-20.json",
@@ -52,6 +52,27 @@
         "views": 35
       },
       "first_seen": "2026-12-19T12:26:51.795Z"
+    },
+    {
+      "id": "devforum:5037642",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-only-free-limited-ugc-sold-out-in-3-minutes-outside-the-experience-marketplace-setting-re-enabled-itself/5037642",
+      "author": "Gurimahou",
+      "date": "2026-12-18T09:01:00.819Z",
+      "title": "Experience-only free Limited UGC sold out in 3 minutes outside the experience, Marketplace setting re-enabled itself",
+      "excerpt_en": "I’m a developer at Playoffnations Studio (group 34380024), the owner of the affected items. On December 16, 2026, our group published two free Limited UGC items: Santa Torito - Roblox Tie-Dye Torito - Roblox Setup: 100 units each, 1 per user, sale location “Experiences by place…",
+      "score": 14.1,
+      "tags": [
+        "revenue",
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 88
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
     },
     {
       "id": "devforum:5041578",
@@ -225,6 +246,25 @@
       "first_seen": "2026-12-19T05:25:55.891Z"
     },
     {
+      "id": "devforum:5043827",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827",
+      "author": "WillGraviGames",
+      "date": "2026-12-22T16:30:49.124Z",
+      "title": "Trick Race Quiz: Who Really Won? - a voting game where the first finisher is rarely the winner",
+      "excerpt_en": "Hey everyone - I just published my first game and I’d love feedback from actual developers, especially on round pacing and readability. The concept: four runners race, but the finish line lies. One runner started 2 seconds late, another lane is secretly shorter, someone clipped…",
+      "score": 6.7,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 0,
+        "views": 31
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
+    },
+    {
       "id": "devforum:5039580",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580",
@@ -259,42 +299,6 @@
         "views": 200
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
-    },
-    {
-      "id": "devforum:5038555",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
-      "author": "ThisMightGetLoud",
-      "date": "2026-12-18T22:34:16.659Z",
-      "title": "[Early Access Program] Headless Roblox Studio MCP",
-      "excerpt_en": "Hi Creators, Today, we’re launching an Early Access Program for headless Studio , which lets your AI agent work without opening a Studio window. Headless Studio runs in the background and connects to Claude Code, Cursor, Codex, or any MCP client through Studio’s built-in MCP…",
-      "score": 4.9,
-      "tags": [
-        "platform"
-      ],
-      "engagement": {
-        "likes": 161,
-        "replies": 37,
-        "views": 1919
-      },
-      "first_seen": "2026-12-19T05:25:55.891Z"
-    },
-    {
-      "id": "devforum:5038613",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613",
-      "author": "21_v0id",
-      "date": "2026-12-18T23:29:24.880Z",
-      "title": "[RELEASE] Universal Performance Engine (UPE) v3.1.0 | Graphics & Optimization",
-      "excerpt_en": "Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance. My main goal was to create something…",
-      "score": 4.8,
-      "tags": [],
-      "engagement": {
-        "likes": 5,
-        "replies": 4,
-        "views": 273
-      },
-      "first_seen": "2026-12-22T14:18:09.682Z"
     }
   ]
 }
