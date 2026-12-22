@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T15:41:56.197Z",
+  "generated_at": "2026-12-22T00:48:44.516Z",
   "from_files": [
-    "2026-12-18.json",
     "2026-12-19.json",
     "2026-12-20.json",
-    "2026-12-21.json"
+    "2026-12-21.json",
+    "2026-12-22.json"
   ],
   "items": [
     {
@@ -54,25 +54,6 @@
       "first_seen": "2026-12-19T12:26:51.795Z"
     },
     {
-      "id": "gamediscoverco:https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
-      "source": "gamediscoverco",
-      "url": "https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games",
-      "author": "Simon Carless",
-      "date": "2026-12-18T20:42:11.000Z",
-      "title": "Revealed: the top new PC/console games of 2026",
-      "excerpt_en": "[The GameDiscoverCo game discovery newsletter is written by ‘how people find your game’ expert & company founder Simon Carless, and is a regular look at how people discover and buy video games in the 2020s.] Well, we made it to the end of… civilization as we know it? Not quite…",
-      "score": 13,
-      "tags": [
-        "analyst",
-        "metrics",
-        "discovery",
-        "monetization",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-18T22:10:00.694Z"
-    },
-    {
       "id": "devforum:5041578",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
@@ -112,25 +93,6 @@
       "first_seen": "2026-12-20T12:32:40.849Z"
     },
     {
-      "id": "devforum:5037632",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/first-devex-cashout-as-a-corporation-%E2%80%93-what-should-i-enter-for-first-name-and-last-name/5037632",
-      "author": "ghosted4488",
-      "date": "2026-12-18T08:53:06.739Z",
-      "title": "First DevEx Cashout as a Corporation – What Should I Enter for First Name and Last Name?",
-      "excerpt_en": "I’m preparing to submit my first DevEx cashout using a registered company rather than an individual tax profile. I’ve already completed the tax information setup on Roblox, selecting: Account Type: Corporation Company legal name and Foreign TIN (PAN) provided. However, before…",
-      "score": 10.2,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 0,
-        "views": 25
-      },
-      "first_seen": "2026-12-18T12:58:36.672Z"
-    },
-    {
       "id": "devforum:5040302",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302",
@@ -166,6 +128,25 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-21T15:41:56.148Z"
+    },
+    {
+      "id": "devforum:5042101",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/cull-roblox-cleanup-library-ultra-fast-and-safer-janitortrovemaid-alternative/5042101",
+      "author": "YoheiKung",
+      "date": "2026-12-21T10:16:33.155Z",
+      "title": "Cull - Roblox cleanup library & Ultra fast and safer Janitor/Trove/Maid alternative",
+      "excerpt_en": "Cull Cull isn’t designed to be the fastest cleanup library at all costs. Instead, it focuses on making cleanup operations predictable and reliable, ensuring that one failure doesn’t unnecessarily affect the rest of the cleanup process. Performance still matters, but reliability…",
+      "score": 8.8,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 18,
+        "replies": 10,
+        "views": 190
+      },
+      "first_seen": "2026-12-22T00:48:44.453Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
@@ -242,6 +223,23 @@
         "views": 56
       },
       "first_seen": "2026-12-19T21:29:11.363Z"
+    },
+    {
+      "id": "devforum:5040300",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
+      "author": "TadachiiRyu",
+      "date": "2026-12-20T01:43:41.225Z",
+      "title": "Collision Groups for Camera",
+      "excerpt_en": "Please Note: This context, and reasons why this would make game development easier, especially for newer developers getting into creating Roblox experiences. Please scroll to see the “ What I’m Asking For ” section to see what this post is asking for.) Background / Context: I…",
+      "score": 5.3,
+      "tags": [],
+      "engagement": {
+        "likes": 7,
+        "replies": 7,
+        "views": 200
+      },
+      "first_seen": "2026-12-22T00:48:44.453Z"
     },
     {
       "id": "devforum:5038555",
