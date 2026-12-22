@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:48:44.516Z",
+  "generated_at": "2026-12-22T14:18:09.733Z",
   "from_files": [
     "2026-12-19.json",
     "2026-12-20.json",
@@ -91,6 +91,25 @@
         "views": 32
       },
       "first_seen": "2026-12-20T12:32:40.849Z"
+    },
+    {
+      "id": "devforum:5043146",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-payment-rejected-due-to-bank-sanction-despite-bank-not-being-sanctioned/5043146",
+      "author": "Vikramidy",
+      "date": "2026-12-22T03:29:52.195Z",
+      "title": "Devex Payment Rejected due to Bank Sanction despite Bank not being sanctioned",
+      "excerpt_en": "image 1139×109 3.43 KB I have recently had a DevEX rejected due to my bank being on the international sanctions list. I did some digging, and the sanctions are only on the UAE side of my bank. After asking tipalti, they told me to contact Roblox. However, Roblox support has not…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 39
+      },
+      "first_seen": "2026-12-22T14:18:09.682Z"
     },
     {
       "id": "devforum:5040302",
@@ -261,38 +280,21 @@
       "first_seen": "2026-12-19T05:25:55.891Z"
     },
     {
-      "id": "devforum:5036127",
+      "id": "devforum:5038613",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/samurai-era-battlefields-pvp-clan-war-is-my-game-boring-or-interesting/5036127",
-      "author": "HubMong",
-      "date": "2026-12-17T07:37:28.057Z",
-      "title": "Samurai Era Battlefields PvP clan war Is my game boring or interesting?",
-      "excerpt_en": "I appreciate if you give me any feedback for my new work. My concern is it might to be too hard to become Samurai class from Ashigaru class (The default class).",
-      "score": 4.5,
+      "url": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613",
+      "author": "21_v0id",
+      "date": "2026-12-18T23:29:24.880Z",
+      "title": "[RELEASE] Universal Performance Engine (UPE) v3.1.0 | Graphics & Optimization",
+      "excerpt_en": "Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance. My main goal was to create something…",
+      "score": 4.8,
       "tags": [],
       "engagement": {
-        "likes": 6,
-        "replies": 6,
-        "views": 119
+        "likes": 5,
+        "replies": 4,
+        "views": 273
       },
-      "first_seen": "2026-12-20T21:45:22.659Z"
-    },
-    {
-      "id": "devforum:5036419",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/my-game-has-horrible-stats-please-help/5036419",
-      "author": "BeneBDev",
-      "date": "2026-12-17T14:16:33.314Z",
-      "title": "My game has horrible stats, please help!",
-      "excerpt_en": "Hello! Recently my game [ My Ear Clinic | Play on Roblox ] Has been getting an increase in Players, but my stats are really bad, so I can’t retain any of the players I’m getting! Screenshot 2026-12-17 090429 1048×433 40.7 KB I’ve tried many things, but I think it would be really…",
-      "score": 4.4,
-      "tags": [],
-      "engagement": {
-        "likes": 8,
-        "replies": 3,
-        "views": 123
-      },
-      "first_seen": "2026-12-20T21:45:22.659Z"
+      "first_seen": "2026-12-22T14:18:09.682Z"
     }
   ]
 }

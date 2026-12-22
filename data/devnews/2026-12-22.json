@@ -1,34 +1,53 @@
 {
-  "generated_at": "2026-12-22T00:48:44.453Z",
+  "generated_at": "2026-12-22T14:18:09.682Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 202365
+      "ms": 142689
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90434
+      "ms": 90441
     },
     "rss": {
       "ok": true,
-      "fetched": 16,
-      "ms": 3751
+      "fetched": 6,
+      "ms": 24811
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 192
+      "ms": 137
     },
     "hackernews": {
       "ok": true,
-      "fetched": 0,
-      "ms": 344
+      "fetched": 1,
+      "ms": 254
     }
   },
   "items": [
+    {
+      "id": "devforum:5043146",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-payment-rejected-due-to-bank-sanction-despite-bank-not-being-sanctioned/5043146",
+      "author": "Vikramidy",
+      "date": "2026-12-22T03:29:52.195Z",
+      "title": "Devex Payment Rejected due to Bank Sanction despite Bank not being sanctioned",
+      "excerpt_en": "image 1139×109 3.43 KB I have recently had a DevEX rejected due to my bank being on the international sanctions list. I did some digging, and the sanctions are only on the UAE side of my bank. After asking tipalti, they told me to contact Roblox. However, Roblox support has not…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 39
+      },
+      "first_seen": "2026-12-22T14:18:09.682Z"
+    },
     {
       "id": "devforum:5042101",
       "source": "devforum",
@@ -64,6 +83,55 @@
         "views": 200
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
+    },
+    {
+      "id": "devforum:5038613",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613",
+      "author": "21_v0id",
+      "date": "2026-12-18T23:29:24.880Z",
+      "title": "[RELEASE] Universal Performance Engine (UPE) v3.1.0 | Graphics & Optimization",
+      "excerpt_en": "Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance. My main goal was to create something…",
+      "score": 4.8,
+      "tags": [],
+      "engagement": {
+        "likes": 5,
+        "replies": 4,
+        "views": 273
+      },
+      "first_seen": "2026-12-22T14:18:09.682Z"
+    },
+    {
+      "id": "mobilegamer:https://mobilegamer.biz/?p=52906",
+      "source": "mobilegamer",
+      "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/",
+      "author": "Neil Long",
+      "date": "2026-12-22T11:22:43.000Z",
+      "title": "Roblox has quietly published five standalone mobile games",
+      "excerpt_en": "Cook King, Drifters, Nemesis, Starforged and Swarm Rush are all live now on Google Play; only one title, Nemesis, is live on the App Store.",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-22T14:18:09.682Z"
+    },
+    {
+      "id": "devforum:5037846",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-much-should-a-short-minigame-teach-before-the-first-round-starts/5037846",
+      "author": "PKSGms",
+      "date": "2026-12-18T13:21:32.472Z",
+      "title": "How much should a short minigame teach before the first round starts?",
+      "excerpt_en": "I’m trying to make the first round of a multiplayer party game understandable without making the lobby wait. The game switches between modes after a vote. One asks you to capture territory by closing a loop, while others ask you to stay alive on falling keys or dodge moving…",
+      "score": 3.3,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 2,
+        "views": 73
+      },
+      "first_seen": "2026-12-22T14:18:09.682Z"
     }
   ]
 }
