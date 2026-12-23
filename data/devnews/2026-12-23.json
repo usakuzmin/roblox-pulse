@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-23T14:02:01.002Z",
+  "generated_at": "2026-12-23T23:11:25.773Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 183187
+      "ms": 199224
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90292
+      "ms": 30183
     },
     "rss": {
       "ok": true,
-      "fetched": 11,
-      "ms": 5759
+      "fetched": 10,
+      "ms": 6150
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 263
+      "ms": 100
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 6664
+      "ms": 403
     }
   },
   "items": [
@@ -70,6 +70,78 @@
       "first_seen": "2026-12-23T06:12:21.790Z"
     },
     {
+      "id": "devforum:5037790",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
+      "author": "Nareki21",
+      "date": "2026-12-18T12:40:22.207Z",
+      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
+      "excerpt_en": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here Showcase thumbnail 1920×1080 1.26 MB",
+      "score": 7.9,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 9,
+        "views": 271
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
+      "id": "devforum:5036005",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/sr-road-builder/5036005",
+      "author": "Scripter_Rickster",
+      "date": "2026-12-17T04:47:58.094Z",
+      "title": "[SR] Road Builder",
+      "excerpt_en": "Road Builder Roads, intersections and bridges for your game, built in a few clicks. Introducing Road Builder , a Roblox Studio plugin by SR Studios that makes building road infrastructure easy. Place your points, pick your settings, and it builds the rest. What you can build…",
+      "score": 6.4,
+      "tags": [
+        "studio"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 4,
+        "views": 377
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
+      "id": "devforum:5036272",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-my-game-ready-for-release/5036272",
+      "author": "MOSHI_DEV",
+      "date": "2026-12-17T11:29:01.786Z",
+      "title": "Is my game ready for release?",
+      "excerpt_en": "I have been working on my game for a while now, and was wondering whether my game is ready for release or if it needs more work. I am aware that more content is needed, but any suggestions for the game(QOL, polishing, bugs, improvements) at all is appreciated! Also please ignore…",
+      "score": 6.3,
+      "tags": [],
+      "engagement": {
+        "likes": 27,
+        "replies": 11,
+        "views": 382
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
+      "id": "devforum:5038842",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/new-developer-looking-for-starting-advice/5038842",
+      "author": "LocoTheDev",
+      "date": "2026-12-19T02:43:50.810Z",
+      "title": "New Developer - Looking for Starting Advice",
+      "excerpt_en": "Hey Devforum! I’m Loco, and I’ve been trying to get access to the forum for about a week at this point to ask a few questions about scripting from you guys which I assume are pretty advanced and knowledged in LuaU. What advice would you give to a new developer like me in regard…",
+      "score": 6.1,
+      "tags": [],
+      "engagement": {
+        "likes": 22,
+        "replies": 12,
+        "views": 310
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
       "id": "devforum:5044719",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/count-the-swarm-brain-trick-test-a-counting-party-game-where-margins-shrink-to-a-single-ball/5044719",
@@ -106,6 +178,40 @@
       "first_seen": "2026-12-23T14:02:01.002Z"
     },
     {
+      "id": "devforum:5042136",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/looking-for-honest-feedback-on-my-pve-artillery-game-%E2%80%94-shell-shock-tanks-artillery-sst/5042136",
+      "author": "RioShockGames",
+      "date": "2026-12-21T11:01:33.415Z",
+      "title": "Looking for honest feedback on my PvE artillery game — Shell Shock Tanks: Artillery [SST]",
+      "excerpt_en": "Hey everyone! I’m looking for honest feedback on my PvE artillery game, Shell Shock Tanks: Artillery [SST] : Shell Shock Tanks: Artillery [SST] - Roblox It’s built for players who want physics, tracers, destruction, and a real challenge rather than a one-click arcade game. It…",
+      "score": 5,
+      "tags": [],
+      "engagement": {
+        "likes": 12,
+        "replies": 6,
+        "views": 103
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
+      "id": "devforum:5038939",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-a-better-way-for-textchatservice-customization/5038939",
+      "author": "TenebrisNoctua",
+      "date": "2026-12-19T04:18:35.838Z",
+      "title": "Add a better way for TextChatService customization",
+      "excerpt_en": "As a Roblox developer, I cannot understand why Roblox has not implemented additional instances which it uses to expand the customization for TextChannelWindow and the native text chat window. We have some already existing instances that allows a certain amount of customization…",
+      "score": 4.8,
+      "tags": [],
+      "engagement": {
+        "likes": 6,
+        "replies": 9,
+        "views": 175
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
       "id": "devforum:5044408",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/asciieditableimage-ascii-text-in-editable-images/5044408",
@@ -136,6 +242,23 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-23T14:02:01.002Z"
+    },
+    {
+      "id": "devforum:5045668",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/allow-all-constantly-visible-coregui-to-be-modifiable/5045668",
+      "author": "Yarik_superpro",
+      "date": "2026-12-23T21:16:05.819Z",
+      "title": "Allow all constantly visible CoreGui to be modifiable",
+      "excerpt_en": "Allow all constantly visible CoreGui to be modifiable Currently, developers cannot fully integrate Roblox’s CoreGui into their experience’s visual design. As a developer, I would like to be able to modify all constantly visible CoreGui elements, excluding purchase prompts…",
+      "score": 3.1,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 1,
+        "views": 26
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
     }
   ]
 }

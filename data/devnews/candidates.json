@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:02:01.068Z",
+  "generated_at": "2026-12-23T23:11:25.831Z",
   "from_files": [
     "2026-12-20.json",
     "2026-12-21.json",
@@ -199,6 +199,25 @@
       "first_seen": "2026-12-21T15:41:56.148Z"
     },
     {
+      "id": "devforum:5037790",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
+      "author": "Nareki21",
+      "date": "2026-12-18T12:40:22.207Z",
+      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
+      "excerpt_en": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here Showcase thumbnail 1920×1080 1.26 MB",
+      "score": 7.9,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 9,
+        "views": 271
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
       "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b253a21d229151b5ed0a8fd",
       "source": "deconstructoroffun",
       "url": "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio",
@@ -237,59 +256,40 @@
       "first_seen": "2026-12-22T23:17:26.794Z"
     },
     {
-      "id": "devforum:5040300",
+      "id": "devforum:5036005",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
-      "author": "TadachiiRyu",
-      "date": "2026-12-20T01:43:41.225Z",
-      "title": "Collision Groups for Camera",
-      "excerpt_en": "Please Note: This context, and reasons why this would make game development easier, especially for newer developers getting into creating Roblox experiences. Please scroll to see the “ What I’m Asking For ” section to see what this post is asking for.) Background / Context: I…",
-      "score": 5.3,
+      "url": "https://devforum.roblox.com/t/sr-road-builder/5036005",
+      "author": "Scripter_Rickster",
+      "date": "2026-12-17T04:47:58.094Z",
+      "title": "[SR] Road Builder",
+      "excerpt_en": "Road Builder Roads, intersections and bridges for your game, built in a few clicks. Introducing Road Builder , a Roblox Studio plugin by SR Studios that makes building road infrastructure easy. Place your points, pick your settings, and it builds the rest. What you can build…",
+      "score": 6.4,
+      "tags": [
+        "studio"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 4,
+        "views": 377
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
+    },
+    {
+      "id": "devforum:5036272",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-my-game-ready-for-release/5036272",
+      "author": "MOSHI_DEV",
+      "date": "2026-12-17T11:29:01.786Z",
+      "title": "Is my game ready for release?",
+      "excerpt_en": "I have been working on my game for a while now, and was wondering whether my game is ready for release or if it needs more work. I am aware that more content is needed, but any suggestions for the game(QOL, polishing, bugs, improvements) at all is appreciated! Also please ignore…",
+      "score": 6.3,
       "tags": [],
       "engagement": {
-        "likes": 7,
-        "replies": 7,
-        "views": 200
+        "likes": 27,
+        "replies": 11,
+        "views": 382
       },
-      "first_seen": "2026-12-22T00:48:44.453Z"
-    },
-    {
-      "id": "devforum:5044245",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/tipalti-issue-no-response-since-24-days/5044245",
-      "author": "Amine731",
-      "date": "2026-12-22T21:48:11.780Z",
-      "title": "Tipalti Issue / No response since 24 days",
-      "excerpt_en": "Hello everyone, I’m posting here because I’ve been unable to get a response from Roblox Support regarding an ongoing DevEx / Tipalti issue. Here’s a summary of my situation: 1. Account verification (November 1) I contacted Roblox Support to request verification of my Tipalti…",
-      "score": 5.1,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 13
-      },
-      "first_seen": "2026-12-22T23:17:26.794Z"
-    },
-    {
-      "id": "devforum:5044719",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/count-the-swarm-brain-trick-test-a-counting-party-game-where-margins-shrink-to-a-single-ball/5044719",
-      "author": "WillGraviGames",
-      "date": "2026-12-23T05:28:00.102Z",
-      "title": "Count the Swarm: Brain Trick Test - a counting party game where margins shrink to a single ball",
-      "excerpt_en": "I just published my second game, Count the Swarm: Brain Trick Test, and I would love feedback from actual developers before I keep iterating. The concept: a glass box full of colored balls bounces around for 9 seconds, then freezes. Everyone votes on which color is most (or…",
-      "score": 5.1,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 12
-      },
-      "first_seen": "2026-12-23T06:12:21.790Z"
+      "first_seen": "2026-12-23T23:11:25.773Z"
     }
   ]
 }
