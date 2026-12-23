@@ -1,34 +1,54 @@
 {
-  "generated_at": "2026-12-23T06:12:21.790Z",
+  "generated_at": "2026-12-23T14:02:01.002Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 118686
+      "ms": 183187
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 30084
+      "ms": 90292
     },
     "rss": {
       "ok": true,
-      "fetched": 12,
-      "ms": 3010
+      "fetched": 11,
+      "ms": 5759
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 108
+      "ms": 263
     },
     "hackernews": {
       "ok": true,
       "fetched": 2,
-      "ms": 538
+      "ms": 6664
     }
   },
   "items": [
+    {
+      "id": "devforum:5044935",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/working-on-a-scpoutlast-inspired-horror-game-feedback-needed/5044935",
+      "author": "Modalrich",
+      "date": "2026-12-23T10:16:25.242Z",
+      "title": "Working on a SCP/Outlast inspired horror game [FEEDBACK NEEDED]",
+      "excerpt_en": "I would love to hear you guy’s opinion, had the idea & storyline since 2022 and just now finally begun taking it serious, this is a heavily inspired Backrooms Outlast SCP styled game, where you, and a team of up to 4 journalists go through hell and back, to document and expose…",
+      "score": 10.6,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 2,
+        "views": 48
+      },
+      "first_seen": "2026-12-23T14:02:01.002Z"
+    },
     {
       "id": "devforum:5041951",
       "source": "devforum",
@@ -67,6 +87,55 @@
         "views": 12
       },
       "first_seen": "2026-12-23T06:12:21.790Z"
+    },
+    {
+      "id": "devforum:5043048",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-need-some-feedback-for-the-start-of-my-game/5043048",
+      "author": "BeneBDev",
+      "date": "2026-12-22T01:42:19.340Z",
+      "title": "I need some feedback for the start of my game!",
+      "excerpt_en": "My game has some pretty bad stats! image 1061×442 39.4 KB The game is all ages, so if you have any feedback on why the player play time is so low please let me know. Thanks!",
+      "score": 5,
+      "tags": [],
+      "engagement": {
+        "likes": 14,
+        "replies": 4,
+        "views": 131
+      },
+      "first_seen": "2026-12-23T14:02:01.002Z"
+    },
+    {
+      "id": "devforum:5044408",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/asciieditableimage-ascii-text-in-editable-images/5044408",
+      "author": "Yarik_superpro",
+      "date": "2026-12-23T00:15:19.233Z",
+      "title": "ASCIIEditableImage - ASCII Text in Editable Images",
+      "excerpt_en": "ASCIIEditableImage - ASCII Text in Editable Images image 560×356 78.6 KB I wanted Class-D uniforms in my game to have unique numbers, such as Class-D #9341 , drawn directly onto their textures. The idea was simple: take the clothing texture, draw the player’s number onto it, and…",
+      "score": 4.3,
+      "tags": [],
+      "engagement": {
+        "likes": 5,
+        "replies": 2,
+        "views": 124
+      },
+      "first_seen": "2026-12-23T14:02:01.002Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/",
+      "author": null,
+      "date": "2026-12-23T12:28:00.000Z",
+      "title": "Roblox CEO David Baszucki hits back at FTC lawsuit",
+      "excerpt_en": "Roblox CEO David Baszucki has hit back at the Federal Trade Commission's lawsuit against the company as he calls for industry-wide child safety standards instead. The FTC sued Roblox and Baszucki this week, alleging they misled parents about the platform's safety for children…",
+      "score": 4,
+      "tags": [
+        "analyst"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-23T14:02:01.002Z"
     }
   ]
 }

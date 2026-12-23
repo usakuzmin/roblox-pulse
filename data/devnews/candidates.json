@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:12:21.850Z",
+  "generated_at": "2026-12-23T14:02:01.068Z",
   "from_files": [
     "2026-12-20.json",
     "2026-12-21.json",
@@ -66,6 +66,26 @@
         "views": 32
       },
       "first_seen": "2026-12-20T12:32:40.849Z"
+    },
+    {
+      "id": "devforum:5044935",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/working-on-a-scpoutlast-inspired-horror-game-feedback-needed/5044935",
+      "author": "Modalrich",
+      "date": "2026-12-23T10:16:25.242Z",
+      "title": "Working on a SCP/Outlast inspired horror game [FEEDBACK NEEDED]",
+      "excerpt_en": "I would love to hear you guy’s opinion, had the idea & storyline since 2022 and just now finally begun taking it serious, this is a heavily inspired Backrooms Outlast SCP styled game, where you, and a team of up to 4 journalists go through hell and back, to document and expose…",
+      "score": 10.6,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 2,
+        "views": 48
+      },
+      "first_seen": "2026-12-23T14:02:01.002Z"
     },
     {
       "id": "devforum:5043146",
@@ -270,23 +290,6 @@
         "views": 12
       },
       "first_seen": "2026-12-23T06:12:21.790Z"
-    },
-    {
-      "id": "devforum:5038613",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613",
-      "author": "21_v0id",
-      "date": "2026-12-18T23:29:24.880Z",
-      "title": "[RELEASE] Universal Performance Engine (UPE) v3.1.0 | Graphics & Optimization",
-      "excerpt_en": "Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance. My main goal was to create something…",
-      "score": 4.8,
-      "tags": [],
-      "engagement": {
-        "likes": 5,
-        "replies": 4,
-        "views": 273
-      },
-      "first_seen": "2026-12-22T14:18:09.682Z"
     }
   ]
 }
