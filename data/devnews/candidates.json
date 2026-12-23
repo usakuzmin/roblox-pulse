@@ -1,58 +1,12 @@
 {
-  "generated_at": "2026-12-22T23:17:26.849Z",
+  "generated_at": "2026-12-23T06:12:21.850Z",
   "from_files": [
-    "2026-12-19.json",
     "2026-12-20.json",
     "2026-12-21.json",
-    "2026-12-22.json"
+    "2026-12-22.json",
+    "2026-12-23.json"
   ],
   "items": [
-    {
-      "id": "devforum:5039167",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/can-roblox-staff-check-why-my-games-home-reach-is-still-low/5039167",
-      "author": "Exnivo",
-      "date": "2026-12-19T08:46:34.603Z",
-      "title": "Can Roblox staff check why my game's Home reach is still low?",
-      "excerpt_en": "Could someone from the Discovery team check the Home recommendation status for The Frog Reads Your Mind (universe ID 7444995913 )? My Home recommendation impressions were at zero for weeks and started coming back on November 10. Roblox Support said the content quality decision…",
-      "score": 21.2,
-      "tags": [
-        "metrics",
-        "marketing",
-        "discovery",
-        "story",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 1,
-        "views": 26
-      },
-      "first_seen": "2026-12-19T12:26:51.795Z"
-    },
-    {
-      "id": "devforum:5039014",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/help-feedback-on-new-game/5039014",
-      "author": "SpookyKid6",
-      "date": "2026-12-19T05:40:15.807Z",
-      "title": "Help & Feedback on new game",
-      "excerpt_en": "I recently released my game Overdraw in beta which is a balatro inspired deck builder roguelike. I’v had some problems attracting players to my game and converting clicks to plays. I put about ~15 usd into 2 ad campains, which I know isn’t a ton but I was hoping for more than 2…",
-      "score": 16.9,
-      "tags": [
-        "metrics",
-        "marketing",
-        "story",
-        "studio",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 35
-      },
-      "first_seen": "2026-12-19T12:26:51.795Z"
-    },
     {
       "id": "devforum:5037642",
       "source": "devforum",
@@ -152,6 +106,26 @@
       "first_seen": "2026-12-20T05:15:37.184Z"
     },
     {
+      "id": "devforum:5041951",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/paid-32-roblox-model-packs-modular-buildings-furniture-props/5041951",
+      "author": "KraviBear",
+      "date": "2026-12-21T06:41:56.811Z",
+      "title": "[Paid] 32 Roblox Model Packs | Modular Buildings, Furniture & Props",
+      "excerpt_en": "Build entire streets, themed locations, shops and gameplay areas with 32 model packs by KraviBear. The collection includes modular buildings, furniture, food, scenery, fantasy props and more. Each pack is available separately on the Roblox Creator Store. $2.99–$9.99 USD per pack…",
+      "score": 9.5,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 152
+      },
+      "first_seen": "2026-12-23T06:12:21.790Z"
+    },
+    {
       "id": "naavik:https://naavik.co/?p=34869",
       "source": "naavik",
       "url": "https://naavik.co/weekly-digest/2026-a-year-of-contradictions/",
@@ -224,28 +198,6 @@
       "first_seen": "2026-12-21T15:41:56.148Z"
     },
     {
-      "id": "devforum:5038569",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
-      "author": "frecklesnspectacles",
-      "date": "2026-12-18T22:48:23.739Z",
-      "title": "Weekly Recap: December 14 – 18, 2026",
-      "excerpt_en": "Check out our Updates page in Creator Hub where you can find a scrollable changelog of all product announcements and updates, updated in real time. Betas and Tests Pre-Roll Ads: A New Way to Earn on Roblox Short pre-roll video ads, skippable after 5 seconds, begin rolling out on…",
-      "score": 6.7,
-      "tags": [
-        "platform",
-        "revenue",
-        "ads",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 27,
-        "replies": 7,
-        "views": 738
-      },
-      "first_seen": "2026-12-19T05:25:55.891Z"
-    },
-    {
       "id": "devforum:5043827",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827",
@@ -265,25 +217,6 @@
       "first_seen": "2026-12-22T23:17:26.794Z"
     },
     {
-      "id": "devforum:5039580",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/kan%C4%B1r-rbx-face-animator-%E2%80%94-2d-face-animation-tool-for-blender-roblox-studio-r6-r15/5039580",
-      "author": "real_zxxz",
-      "date": "2026-12-19T15:11:53.374Z",
-      "title": "Kanır RBX Face Animator — 2D Face Animation Tool for Blender & Roblox Studio (R6 & R15)",
-      "excerpt_en": "Kanır RBX Face Animator & Importer Blender Add-on v3.18.4 (Blender 4.2+ & 5.x) • Roblox Studio Plugin v5.16 • Runtime RBXFacePlayer v4.13 Roblox Creator Store (1-Click Plugin) | GitHub Releases ( v3.18.4 ) | Visual Button Guide (9 Slides / PDF) | Source Code Side-by-Side…",
-      "score": 6.4,
-      "tags": [
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 5,
-        "replies": 0,
-        "views": 56
-      },
-      "first_seen": "2026-12-19T21:29:11.363Z"
-    },
-    {
       "id": "devforum:5040300",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/collision-groups-for-camera/5040300",
@@ -299,6 +232,61 @@
         "views": 200
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
+    },
+    {
+      "id": "devforum:5044245",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/tipalti-issue-no-response-since-24-days/5044245",
+      "author": "Amine731",
+      "date": "2026-12-22T21:48:11.780Z",
+      "title": "Tipalti Issue / No response since 24 days",
+      "excerpt_en": "Hello everyone, I’m posting here because I’ve been unable to get a response from Roblox Support regarding an ongoing DevEx / Tipalti issue. Here’s a summary of my situation: 1. Account verification (November 1) I contacted Roblox Support to request verification of my Tipalti…",
+      "score": 5.1,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 13
+      },
+      "first_seen": "2026-12-22T23:17:26.794Z"
+    },
+    {
+      "id": "devforum:5044719",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/count-the-swarm-brain-trick-test-a-counting-party-game-where-margins-shrink-to-a-single-ball/5044719",
+      "author": "WillGraviGames",
+      "date": "2026-12-23T05:28:00.102Z",
+      "title": "Count the Swarm: Brain Trick Test - a counting party game where margins shrink to a single ball",
+      "excerpt_en": "I just published my second game, Count the Swarm: Brain Trick Test, and I would love feedback from actual developers before I keep iterating. The concept: a glass box full of colored balls bounces around for 9 seconds, then freezes. Everyone votes on which color is most (or…",
+      "score": 5.1,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 12
+      },
+      "first_seen": "2026-12-23T06:12:21.790Z"
+    },
+    {
+      "id": "devforum:5038613",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/release-universal-performance-engine-upe-v310-graphics-optimization/5038613",
+      "author": "21_v0id",
+      "date": "2026-12-18T23:29:24.880Z",
+      "title": "[RELEASE] Universal Performance Engine (UPE) v3.1.0 | Graphics & Optimization",
+      "excerpt_en": "Hey everyone, I’ve been working on a project called Universal Performance Engine (UPE) , a Roblox graphics and optimization framework designed to improve rendering efficiency while giving developers more control over their game’s appearance. My main goal was to create something…",
+      "score": 4.8,
+      "tags": [],
+      "engagement": {
+        "likes": 5,
+        "replies": 4,
+        "views": 273
+      },
+      "first_seen": "2026-12-22T14:18:09.682Z"
     }
   ]
 }

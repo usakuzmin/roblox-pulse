@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-23T06:12:21.790Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 118686
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 30084
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 12,
+      "ms": 3010
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 108
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 2,
+      "ms": 538
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5041951",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/paid-32-roblox-model-packs-modular-buildings-furniture-props/5041951",
+      "author": "KraviBear",
+      "date": "2026-12-21T06:41:56.811Z",
+      "title": "[Paid] 32 Roblox Model Packs | Modular Buildings, Furniture & Props",
+      "excerpt_en": "Build entire streets, themed locations, shops and gameplay areas with 32 model packs by KraviBear. The collection includes modular buildings, furniture, food, scenery, fantasy props and more. Each pack is available separately on the Roblox Creator Store. $2.99–$9.99 USD per pack…",
+      "score": 9.5,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 152
+      },
+      "first_seen": "2026-12-23T06:12:21.790Z"
+    },
+    {
+      "id": "devforum:5044719",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/count-the-swarm-brain-trick-test-a-counting-party-game-where-margins-shrink-to-a-single-ball/5044719",
+      "author": "WillGraviGames",
+      "date": "2026-12-23T05:28:00.102Z",
+      "title": "Count the Swarm: Brain Trick Test - a counting party game where margins shrink to a single ball",
+      "excerpt_en": "I just published my second game, Count the Swarm: Brain Trick Test, and I would love feedback from actual developers before I keep iterating. The concept: a glass box full of colored balls bounces around for 9 seconds, then freezes. Everyone votes on which color is most (or…",
+      "score": 5.1,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 12
+      },
+      "first_seen": "2026-12-23T06:12:21.790Z"
+    }
+  ]
+}
