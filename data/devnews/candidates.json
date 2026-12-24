@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:10:36.807Z",
+  "generated_at": "2026-12-24T23:05:28.597Z",
   "from_files": [
     "2026-12-21.json",
     "2026-12-22.json",
@@ -23,6 +23,29 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "devforum:5046817",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/highly-polished-game-not-working-and-with-trash-stats/5046817",
+      "author": "leviatan119",
+      "date": "2026-12-24T16:30:10.063Z",
+      "title": "Highly polished game not working and with trash stats",
+      "excerpt_en": "I’ve released my game exactly a week ago an ran ads for it, so far i’ve spent roughly $65 on play campaigns having thumbnails hitting around 6-7% CTR with a pretty low CPP ($0.015 - $0.009). I am also soon at the 100 Highly Engaged Player mark sitting at 84 when I am writing…",
+      "score": 16.7,
+      "tags": [
+        "revenue",
+        "metrics",
+        "discovery",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 10,
+        "views": 109
+      },
+      "first_seen": "2026-12-24T23:05:28.550Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
@@ -223,6 +246,26 @@
       "first_seen": "2026-12-23T06:12:21.790Z"
     },
     {
+      "id": "devforum:5040977",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977",
+      "author": "Tem9v",
+      "date": "2026-12-20T15:06:13.582Z",
+      "title": "Rbxtest - Run Roblox Luau tests from the terminal without Studio",
+      "excerpt_en": "I wrote a headless test runner for Roblox Luau called rbxtest . It runs on embedded Luau 748 via mlua , so you can run tests, code coverage, benchmarks and mutation tests from the terminal or CI without opening Studio. GitHub: Virtualdesign0/rbxtest Why I made it Testing server…",
+      "score": 9.2,
+      "tags": [
+        "revenue",
+        "story"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 129
+      },
+      "first_seen": "2026-12-24T23:05:28.550Z"
+    },
+    {
       "id": "naavik:https://naavik.co/?p=34869",
       "source": "naavik",
       "url": "https://naavik.co/weekly-digest/2026-a-year-of-contradictions/",
@@ -258,41 +301,6 @@
         "views": 190
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
-    },
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
-      "author": null,
-      "date": "2026-12-21T10:50:00.000Z",
-      "title": "Roblox acquires Customuse and Flowstate to expand AI capabilities",
-      "excerpt_en": "Roblox has acquired AI platforms Customuse and Flowstate as it invests further in tools that help creators build games and improve the technology supporting its platform. Customuse allows users to create 3D content without complex modelling tools, while Flowstate specialises in…",
-      "score": 8,
-      "tags": [
-        "analyst",
-        "studio"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-21T15:41:56.148Z"
-    },
-    {
-      "id": "devforum:5037790",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
-      "author": "Nareki21",
-      "date": "2026-12-18T12:40:22.207Z",
-      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
-      "excerpt_en": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here Showcase thumbnail 1920×1080 1.26 MB",
-      "score": 7.9,
-      "tags": [
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 6,
-        "replies": 9,
-        "views": 271
-      },
-      "first_seen": "2026-12-23T23:11:25.773Z"
     }
   ]
 }

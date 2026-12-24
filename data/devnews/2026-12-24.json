@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-24T14:10:36.762Z",
+  "generated_at": "2026-12-24T23:05:28.550Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 144648
+      "ms": 199773
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90431
+      "ms": 30259
     },
     "rss": {
       "ok": true,
       "fetched": 11,
-      "ms": 3436
+      "ms": 3503
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 121
+      "ms": 151
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 753
+      "ms": 463
     }
   },
   "items": [
@@ -45,6 +45,29 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "devforum:5046817",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/highly-polished-game-not-working-and-with-trash-stats/5046817",
+      "author": "leviatan119",
+      "date": "2026-12-24T16:30:10.063Z",
+      "title": "Highly polished game not working and with trash stats",
+      "excerpt_en": "I’ve released my game exactly a week ago an ran ads for it, so far i’ve spent roughly $65 on play campaigns having thumbnails hitting around 6-7% CTR with a pretty low CPP ($0.015 - $0.009). I am also soon at the 100 Highly Engaged Player mark sitting at 84 when I am writing…",
+      "score": 16.7,
+      "tags": [
+        "revenue",
+        "metrics",
+        "discovery",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 10,
+        "views": 109
+      },
+      "first_seen": "2026-12-24T23:05:28.550Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
@@ -144,6 +167,26 @@
         "views": 44
       },
       "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
+      "id": "devforum:5040977",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977",
+      "author": "Tem9v",
+      "date": "2026-12-20T15:06:13.582Z",
+      "title": "Rbxtest - Run Roblox Luau tests from the terminal without Studio",
+      "excerpt_en": "I wrote a headless test runner for Roblox Luau called rbxtest . It runs on embedded Luau 748 via mlua , so you can run tests, code coverage, benchmarks and mutation tests from the terminal or CI without opening Studio. GitHub: Virtualdesign0/rbxtest Why I made it Testing server…",
+      "score": 9.2,
+      "tags": [
+        "revenue",
+        "story"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 129
+      },
+      "first_seen": "2026-12-24T23:05:28.550Z"
     },
     {
       "id": "devforum:5042741",
