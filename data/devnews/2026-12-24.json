@@ -1,34 +1,111 @@
 {
-  "generated_at": "2026-12-24T06:19:41.157Z",
+  "generated_at": "2026-12-24T14:10:36.762Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 99165
+      "ms": 144648
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90175
+      "ms": 90431
     },
     "rss": {
       "ok": true,
-      "fetched": 10,
-      "ms": 4219
+      "fetched": 11,
+      "ms": 3436
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 129
+      "ms": 121
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 333
+      "ms": 753
     }
   },
   "items": [
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+      "author": null,
+      "date": "2026-12-24T10:15:00.000Z",
+      "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+      "excerpt_en": "Roblox has agreed to pay Texas $75 million to settle a lawsuit over child safety on its platform. Under the agreed final judgment, Roblox will pay the sum in five annual instalments of $15m, with the first due by February 3rd, 2027. Of that first instalment, $10m covers the…",
+      "score": 17,
+      "tags": [
+        "analyst",
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
+      "author": null,
+      "date": "2026-12-24T11:00:00.000Z",
+      "title": "Key MENA trends 2026: Saudi ownership era, the publisher debate, Roblox and the role of AI",
+      "excerpt_en": "The MENA games industry spent 2026 turning last year's partnerships and promises into ownership stakes and console releases while studios across the region leaned on AI and the web to build more with less. Once again, Saudi Arabia remained the region's centre of gravity, with…",
+      "score": 15,
+      "tags": [
+        "analyst",
+        "revenue",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "devforum:5046351",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/passion-project-that-got-players-but-then-died-off/5046351",
+      "author": "pineapple4293",
+      "date": "2026-12-24T08:50:33.501Z",
+      "title": "Passion Project that got players but then died off",
+      "excerpt_en": "Hello, I work on a game called studrush(roguelike) It used to be popular getting around 100-200 peak ccu per day, but slowly died out due to big bug fixes and needed changes being put in a 4 month long big update. (I privated and unprivated the game once and home recomendations…",
+      "score": 13.8,
+      "tags": [
+        "metrics",
+        "ads",
+        "story"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 3,
+        "views": 76
+      },
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "devforum:5046369",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/advertising-my-game-and-feedback/5046369",
+      "author": "clarenziong",
+      "date": "2026-12-24T09:12:54.982Z",
+      "title": "Advertising my game and Feedback",
+      "excerpt_en": "I need players to this game Im very Sorry for the AI thumbnail. Saving your donations for future uses. Current saving: 36 robux Im a small roblox developer using studio lite (mobile studio). Im currently creating a new game thats why I posted this game to earn robux and…",
+      "score": 13.2,
+      "tags": [
+        "ads",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
     {
       "id": "hn:51032053",
       "source": "hackernews",

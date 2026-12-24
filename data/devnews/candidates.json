@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:19:41.218Z",
+  "generated_at": "2026-12-24T14:10:36.807Z",
   "from_files": [
     "2026-12-21.json",
     "2026-12-22.json",
@@ -7,6 +7,41 @@
     "2026-12-24.json"
   ],
   "items": [
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+      "author": null,
+      "date": "2026-12-24T10:15:00.000Z",
+      "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+      "excerpt_en": "Roblox has agreed to pay Texas $75 million to settle a lawsuit over child safety on its platform. Under the agreed final judgment, Roblox will pay the sum in five annual instalments of $15m, with the first due by February 3rd, 2027. Of that first instalment, $10m covers the…",
+      "score": 17,
+      "tags": [
+        "analyst",
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "pocketgamer.biz:https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
+      "source": "pocketgamer.biz",
+      "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
+      "author": null,
+      "date": "2026-12-24T11:00:00.000Z",
+      "title": "Key MENA trends 2026: Saudi ownership era, the publisher debate, Roblox and the role of AI",
+      "excerpt_en": "The MENA games industry spent 2026 turning last year's partnerships and promises into ownership stakes and console releases while studios across the region leaned on AI and the web to build more with less. Once again, Saudi Arabia remained the region's centre of gravity, with…",
+      "score": 15,
+      "tags": [
+        "analyst",
+        "revenue",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
     {
       "id": "devforum:5037642",
       "source": "devforum",
@@ -27,6 +62,48 @@
         "views": 88
       },
       "first_seen": "2026-12-22T23:17:26.794Z"
+    },
+    {
+      "id": "devforum:5046351",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/passion-project-that-got-players-but-then-died-off/5046351",
+      "author": "pineapple4293",
+      "date": "2026-12-24T08:50:33.501Z",
+      "title": "Passion Project that got players but then died off",
+      "excerpt_en": "Hello, I work on a game called studrush(roguelike) It used to be popular getting around 100-200 peak ccu per day, but slowly died out due to big bug fixes and needed changes being put in a 4 month long big update. (I privated and unprivated the game once and home recomendations…",
+      "score": 13.8,
+      "tags": [
+        "metrics",
+        "ads",
+        "story"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 3,
+        "views": 76
+      },
+      "first_seen": "2026-12-24T14:10:36.762Z"
+    },
+    {
+      "id": "devforum:5046369",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/advertising-my-game-and-feedback/5046369",
+      "author": "clarenziong",
+      "date": "2026-12-24T09:12:54.982Z",
+      "title": "Advertising my game and Feedback",
+      "excerpt_en": "I need players to this game Im very Sorry for the AI thumbnail. Saving your donations for future uses. Current saving: 36 robux Im a small roblox developer using studio lite (mobile studio). Im currently creating a new game thats why I posted this game to earn robux and…",
+      "score": 13.2,
+      "tags": [
+        "ads",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-12-24T14:10:36.762Z"
     },
     {
       "id": "hn:51032053",
@@ -214,80 +291,6 @@
         "likes": 6,
         "replies": 9,
         "views": 271
-      },
-      "first_seen": "2026-12-23T23:11:25.773Z"
-    },
-    {
-      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b253a21d229151b5ed0a8fd",
-      "source": "deconstructoroffun",
-      "url": "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio",
-      "author": "Michail Katkoff",
-      "date": "2026-12-21T08:46:55.000Z",
-      "title": "Legal Mistakes That Kill Game Studios",
-      "excerpt_en": "Studios are running legal questions through chatbots, clearing game names after launch, and treating child-safety compliance as a policy document. Skadden's Brianna Dollinger and Odin Law's Michele K. Robichaux explain the legal issues that matter to game makers today. Listen to…",
-      "score": 7,
-      "tags": [
-        "analyst",
-        "revenue",
-        "story",
-        "studio",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-21T15:41:56.148Z"
-    },
-    {
-      "id": "devforum:5043827",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/trick-race-quiz-who-really-won-a-voting-game-where-the-first-finisher-is-rarely-the-winner/5043827",
-      "author": "WillGraviGames",
-      "date": "2026-12-22T16:30:49.124Z",
-      "title": "Trick Race Quiz: Who Really Won? - a voting game where the first finisher is rarely the winner",
-      "excerpt_en": "Hey everyone - I just published my first game and I’d love feedback from actual developers, especially on round pacing and readability. The concept: four runners race, but the finish line lies. One runner started 2 seconds late, another lane is secretly shorter, someone clipped…",
-      "score": 6.7,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 4,
-        "replies": 0,
-        "views": 31
-      },
-      "first_seen": "2026-12-22T23:17:26.794Z"
-    },
-    {
-      "id": "devforum:5036005",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/sr-road-builder/5036005",
-      "author": "Scripter_Rickster",
-      "date": "2026-12-17T04:47:58.094Z",
-      "title": "[SR] Road Builder",
-      "excerpt_en": "Road Builder Roads, intersections and bridges for your game, built in a few clicks. Introducing Road Builder , a Roblox Studio plugin by SR Studios that makes building road infrastructure easy. Place your points, pick your settings, and it builds the rest. What you can build…",
-      "score": 6.4,
-      "tags": [
-        "studio"
-      ],
-      "engagement": {
-        "likes": 5,
-        "replies": 4,
-        "views": 377
-      },
-      "first_seen": "2026-12-23T23:11:25.773Z"
-    },
-    {
-      "id": "devforum:5036272",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/is-my-game-ready-for-release/5036272",
-      "author": "MOSHI_DEV",
-      "date": "2026-12-17T11:29:01.786Z",
-      "title": "Is my game ready for release?",
-      "excerpt_en": "I have been working on my game for a while now, and was wondering whether my game is ready for release or if it needs more work. I am aware that more content is needed, but any suggestions for the game(QOL, polishing, bugs, improvements) at all is appreciated! Also please ignore…",
-      "score": 6.3,
-      "tags": [],
-      "engagement": {
-        "likes": 27,
-        "replies": 11,
-        "views": 382
       },
       "first_seen": "2026-12-23T23:11:25.773Z"
     }
