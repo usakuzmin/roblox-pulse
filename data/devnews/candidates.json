@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T23:11:25.831Z",
+  "generated_at": "2026-12-24T06:19:41.218Z",
   "from_files": [
-    "2026-12-20.json",
     "2026-12-21.json",
     "2026-12-22.json",
-    "2026-12-23.json"
+    "2026-12-23.json",
+    "2026-12-24.json"
   ],
   "items": [
     {
@@ -29,6 +29,25 @@
       "first_seen": "2026-12-22T23:17:26.794Z"
     },
     {
+      "id": "hn:51032053",
+      "source": "hackernews",
+      "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
+      "author": "masoncarpenter",
+      "date": "2026-12-24T02:06:43Z",
+      "title": "Texas AG announces settlements with Roblox, GM totaling $125.5M",
+      "excerpt_en": "",
+      "score": 11.6,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "points": 1,
+        "replies": 0
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
       "id": "devforum:5041578",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
@@ -46,26 +65,6 @@
         "views": 76
       },
       "first_seen": "2026-12-21T05:53:02.492Z"
-    },
-    {
-      "id": "devforum:5040619",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/difficulty-operating-non-commercial-experiences-due-to-automatic-creator-rewards/5040619",
-      "author": "mtmtyuyu",
-      "date": "2026-12-20T08:55:07.454Z",
-      "title": "Difficulty Operating Non-Commercial Experiences Due to Automatic Creator Rewards",
-      "excerpt_en": "As a Roblox developer, it is currently too hard to run a completely non-commercial experience without unintentionally earning Robux through the Creator Rewards program. Not all experiences are built for financial gain; many are created for education, community activities, or…",
-      "score": 11.2,
-      "tags": [
-        "revenue",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 1,
-        "views": 32
-      },
-      "first_seen": "2026-12-20T12:32:40.849Z"
     },
     {
       "id": "devforum:5044935",
@@ -107,23 +106,24 @@
       "first_seen": "2026-12-22T14:18:09.682Z"
     },
     {
-      "id": "devforum:5040302",
+      "id": "devforum:5045925",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/feedback-needed-how-to-increase-retention/5040302",
-      "author": "yihaogamer1",
-      "date": "2026-12-20T01:48:00.089Z",
-      "title": "[Feedback needed] How to increase retention?",
-      "excerpt_en": "**Hello, please consider leaving any and all feedback for my new game inspired by Draw a cart. I need advice on how to improve retention and session time. Thank you! **",
-      "score": 9.8,
+      "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-car-game/5045925",
+      "author": "B6Z7L",
+      "date": "2026-12-24T00:45:50.695Z",
+      "title": "Need honest feedback on this car game",
+      "excerpt_en": "Hi, I have this game called Park It! which has good overall stats, but I’m wondering what could I improve to fix my monetization, playtime and 60-180s bounce rate, and I’ve been seeing people disliking the game which leaves me confused why does that happen. Full honest feedback…",
+      "score": 9.9,
       "tags": [
-        "metrics"
+        "metrics",
+        "monetization"
       ],
       "engagement": {
-        "likes": 0,
+        "likes": 1,
         "replies": 1,
-        "views": 42
+        "views": 44
       },
-      "first_seen": "2026-12-20T05:15:37.184Z"
+      "first_seen": "2026-12-24T06:19:41.157Z"
     },
     {
       "id": "devforum:5041951",

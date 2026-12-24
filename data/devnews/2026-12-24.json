@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-24T06:19:41.157Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 99165
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90175
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 10,
+      "ms": 4219
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 129
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 333
+    }
+  },
+  "items": [
+    {
+      "id": "hn:51032053",
+      "source": "hackernews",
+      "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
+      "author": "masoncarpenter",
+      "date": "2026-12-24T02:06:43Z",
+      "title": "Texas AG announces settlements with Roblox, GM totaling $125.5M",
+      "excerpt_en": "",
+      "score": 11.6,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "points": 1,
+        "replies": 0
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
+      "id": "devforum:5045925",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-car-game/5045925",
+      "author": "B6Z7L",
+      "date": "2026-12-24T00:45:50.695Z",
+      "title": "Need honest feedback on this car game",
+      "excerpt_en": "Hi, I have this game called Park It! which has good overall stats, but I’m wondering what could I improve to fix my monetization, playtime and 60-180s bounce rate, and I’ve been seeing people disliking the game which leaves me confused why does that happen. Full honest feedback…",
+      "score": 9.9,
+      "tags": [
+        "metrics",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 44
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
+      "id": "devforum:5042741",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-open-source-rolocalegrid-%E2%80%93-a-spreadsheet-style-localization-editor-for-roblox-studio/5042741",
+      "author": "seb29172XD",
+      "date": "2026-12-21T20:17:53.215Z",
+      "title": "[Free & Open Source] RoLocaleGrid – A Spreadsheet-Style Localization Editor for Roblox Studio",
+      "excerpt_en": "RoLocaleGrid | Localization tables inside Roblox Studio Hey developers! I built RoLocaleGrid so I could jump from a translation to the button that uses it without leaving Roblox Studio. It’s a free, open-source plugin that edits Roblox’s native LocalizationTable instances. You…",
+      "score": 4.5,
+      "tags": [],
+      "engagement": {
+        "likes": 7,
+        "replies": 4,
+        "views": 169
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
+      "id": "devforum:5045131",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/remove-unwanted-assets-from-asset-manager/5045131",
+      "author": "basebawll_online",
+      "date": "2026-12-23T13:33:27.449Z",
+      "title": "Remove Unwanted Assets from Asset Manager",
+      "excerpt_en": "Hi all, Poking around on the Toolbox on my Roblox project, I sometimes insert a random asset because I want to take a look at it, sometimes I insert something and find it doesn’t work so I remove it. However, I noticed that for some reason, these random assets that I insert are…",
+      "score": 4.3,
+      "tags": [
+        "studio"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 34
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
+      "id": "devforum:5042233",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-do-you-actually-join-the-allowfeaturerequests-group/5042233",
+      "author": "XBiraru",
+      "date": "2026-12-21T12:51:19.944Z",
+      "title": "How do you actually join the @AllowFeatureRequests group?",
+      "excerpt_en": "Hey uh, I have already applied to join the @AllowFeatureRequests but have yet to hear back. I was wondering if there is any specific criteria required to be approved to join or if applications are considered at certain times. On top of that, I also have a number of feature…",
+      "score": 3.7,
+      "tags": [],
+      "engagement": {
+        "likes": 3,
+        "replies": 4,
+        "views": 92
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    },
+    {
+      "id": "devforum:5044548",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/liteadmin-lightweight-admin-system-%E2%80%94-basic-admin-essentials-reimagined/5044548",
+      "author": "imbonezs",
+      "date": "2026-12-23T02:35:37.627Z",
+      "title": "LiteAdmin | Lightweight Admin System — Basic Admin Essentials Reimagined",
+      "excerpt_en": "1569×325 8.78 KB 🎮 Download Roblox Model What is LiteAdmin? LiteAdmin is a lightweight admin system designed to be a modern alternative to Basic Admin Essentials 2.0 (BAE) by @r_r . It focuses on providing the core moderation and server management tools, while maintaining the…",
+      "score": 3.5,
+      "tags": [],
+      "engagement": {
+        "likes": 2,
+        "replies": 4,
+        "views": 119
+      },
+      "first_seen": "2026-12-24T06:19:41.157Z"
+    }
+  ]
+}
