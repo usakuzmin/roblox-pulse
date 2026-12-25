@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-12-25T06:21:25.126Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 161839
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90341
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 11,
+      "ms": 3223
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 73
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 7361
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5047477",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/fixing-average-session-time/5047477",
+      "author": "SwiftlyXDev",
+      "date": "2026-12-25T03:16:01.330Z",
+      "title": "Fixing Average Session Time",
+      "excerpt_en": "I reached 40 ccu and then turned off ads and dropped to 20 I need help finding out why my average session time is so low 80% of users are getting past the tutorial which is exceptional so I don’t think thats the issue also my ctr for both my ad campaigns were 6% so im getting a…",
+      "score": 15.7,
+      "tags": [
+        "metrics",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 16
+      },
+      "first_seen": "2026-12-25T06:21:25.126Z"
+    },
+    {
+      "id": "devforum:5044571",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571",
+      "author": "Ap0sentada",
+      "date": "2026-12-23T02:57:25.944Z",
+      "title": "Add void as a type in Luau",
+      "excerpt_en": "As a Roblox developer, it is currently too uncomfortable to express functions that do not return a value using an intuitive and widely recognized type annotation. Luau currently uses () to represent a function that returns no values. While this is technically valid and serves…",
+      "score": 7.5,
+      "tags": [],
+      "engagement": {
+        "likes": 43,
+        "replies": 38,
+        "views": 522
+      },
+      "first_seen": "2026-12-25T06:21:25.126Z"
+    },
+    {
+      "id": "devforum:5047427",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/silly-winking-face/5047427",
+      "author": "gam0900",
+      "date": "2026-12-25T02:06:49.696Z",
+      "title": "Silly winking face",
+      "excerpt_en": "**Hello, guys! I am alive and full of motivation and inspiration. I created and designed a new dynamic head called silly winking face. Leave a feedback about it and also buy it if you want The face -** Silly Winking Face изображение 354×342 24.5 KB изображение 731×564 169 KB It…",
+      "score": 3.6,
+      "tags": [],
+      "engagement": {
+        "likes": 2,
+        "replies": 6,
+        "views": 47
+      },
+      "first_seen": "2026-12-25T06:21:25.126Z"
+    }
+  ]
+}

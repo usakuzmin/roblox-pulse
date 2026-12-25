@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T23:05:28.597Z",
+  "generated_at": "2026-12-25T06:21:25.180Z",
   "from_files": [
-    "2026-12-21.json",
     "2026-12-22.json",
     "2026-12-23.json",
-    "2026-12-24.json"
+    "2026-12-24.json",
+    "2026-12-25.json"
   ],
   "items": [
     {
@@ -46,6 +46,27 @@
         "views": 109
       },
       "first_seen": "2026-12-24T23:05:28.550Z"
+    },
+    {
+      "id": "devforum:5047477",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/fixing-average-session-time/5047477",
+      "author": "SwiftlyXDev",
+      "date": "2026-12-25T03:16:01.330Z",
+      "title": "Fixing Average Session Time",
+      "excerpt_en": "I reached 40 ccu and then turned off ads and dropped to 20 I need help finding out why my average session time is so low 80% of users are getting past the tutorial which is exceptional so I don’t think thats the issue also my ctr for both my ad campaigns were 6% so im getting a…",
+      "score": 15.7,
+      "tags": [
+        "metrics",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 16
+      },
+      "first_seen": "2026-12-25T06:21:25.126Z"
     },
     {
       "id": "pocketgamer.biz:https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
@@ -148,25 +169,6 @@
       "first_seen": "2026-12-24T06:19:41.157Z"
     },
     {
-      "id": "devforum:5041578",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/new-game-planning-a-lot-of-robux-into-advertising-need-feedback/5041578",
-      "author": "kaya14eric",
-      "date": "2026-12-20T23:30:20.428Z",
-      "title": "New Game; Planning a lot of Robux into advertising; need feedback",
-      "excerpt_en": "Before we start this game is 16+ because of the engaged players requirement Hello everyone, I’m planning to release a new game for noteric’s studio and I need all the feedback I can get before release. If you would like to respond (which means a lot!!) please feature these in…",
-      "score": 11.5,
-      "tags": [
-        "ads"
-      ],
-      "engagement": {
-        "likes": 14,
-        "replies": 12,
-        "views": 76
-      },
-      "first_seen": "2026-12-21T05:53:02.492Z"
-    },
-    {
       "id": "devforum:5044935",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/working-on-a-scpoutlast-inspired-horror-game-feedback-needed/5044935",
@@ -266,24 +268,6 @@
       "first_seen": "2026-12-24T23:05:28.550Z"
     },
     {
-      "id": "naavik:https://naavik.co/?p=34869",
-      "source": "naavik",
-      "url": "https://naavik.co/weekly-digest/2026-a-year-of-contradictions/",
-      "author": "Miikka Ahonen",
-      "date": "2026-12-20T12:15:13.000Z",
-      "title": "2026: A Year of Contradictions",
-      "excerpt_en": "Source: Rockstar In 2026, good news and bad news kept arriving in the same time frame. Grand Theft Auto VI became the biggest entertainment launch in a year of layoffs across the industry. Game studios rushed to adopt AI while players pushed back. Saudi money kept the biggest…",
-      "score": 9,
-      "tags": [
-        "analyst",
-        "revenue",
-        "studio",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-21T15:41:56.148Z"
-    },
-    {
       "id": "devforum:5042101",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/cull-roblox-cleanup-library-ultra-fast-and-safer-janitortrovemaid-alternative/5042101",
@@ -301,6 +285,25 @@
         "views": 190
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
+    },
+    {
+      "id": "devforum:5037790",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
+      "author": "Nareki21",
+      "date": "2026-12-18T12:40:22.207Z",
+      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
+      "excerpt_en": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here Showcase thumbnail 1920×1080 1.26 MB",
+      "score": 7.9,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 9,
+        "views": 271
+      },
+      "first_seen": "2026-12-23T23:11:25.773Z"
     }
   ]
 }
