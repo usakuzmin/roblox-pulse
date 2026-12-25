@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-25T06:21:25.126Z",
+  "generated_at": "2026-12-25T14:08:51.902Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 161839
+      "ms": 125984
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90341
+      "ms": 90334
     },
     "rss": {
       "ok": true,
-      "fetched": 11,
-      "ms": 3223
+      "fetched": 9,
+      "ms": 2042
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 73
+      "ms": 882
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 7361
+      "ms": 273
     }
   },
   "items": [
@@ -51,6 +51,46 @@
       "first_seen": "2026-12-25T06:21:25.126Z"
     },
     {
+      "id": "devforum:5047762",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/can-i-use-robloxs-mr-bling-bling-as-an-npc-in-a-monetized-game/5047762",
+      "author": "Kx1xp",
+      "date": "2026-12-25T10:36:19.091Z",
+      "title": "Can I use Roblox's Mr. Bling Bling as an NPC in a monetized game?",
+      "excerpt_en": "Hi! My tycoon has an NPC dressed as Mr. Bling Bling, using catalog items made by Roblox (Golden Suit of Bling Squared, Golden Top Hat of Bling Bling, Shiny Teeth). He appears in cutscenes and offers the player a rebirth. I’ve found older threads saying Roblox-made items are fine…",
+      "score": 11.8,
+      "tags": [
+        "marketing",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 3,
+        "views": 33
+      },
+      "first_seen": "2026-12-25T14:08:51.902Z"
+    },
+    {
+      "id": "devforum:5047635",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635",
+      "author": "clarenziong",
+      "date": "2026-12-25T07:13:32.307Z",
+      "title": "Idea for my simulator game",
+      "excerpt_en": "Im lazy because I have no Idea what to add. Titel: Be The Richest About: Its an idle game where time = $1 IMG_20261225_151126 760×760 276 KB",
+      "score": 8.8,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 30
+      },
+      "first_seen": "2026-12-25T14:08:51.902Z"
+    },
+    {
       "id": "devforum:5044571",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571",
@@ -66,6 +106,25 @@
         "views": 522
       },
       "first_seen": "2026-12-25T06:21:25.126Z"
+    },
+    {
+      "id": "devforum:5047706",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/replayability-for-a-roguelike/5047706",
+      "author": "pineapple4293",
+      "date": "2026-12-25T08:58:53.963Z",
+      "title": "Replayability for a roguelike",
+      "excerpt_en": "I’ve had generally positive reviews of my roguelike game, but i feel like the replayability and retention is kinda garbo over time past the first 1-2 wins, with only a few people playing the game past like 10 hours of playtime, due to home recomendations kinda stopping the…",
+      "score": 5.6,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 18
+      },
+      "first_seen": "2026-12-25T14:08:51.902Z"
     },
     {
       "id": "devforum:5047427",

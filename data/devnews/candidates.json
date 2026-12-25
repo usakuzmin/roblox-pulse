@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:21:25.180Z",
+  "generated_at": "2026-12-25T14:08:51.948Z",
   "from_files": [
     "2026-12-22.json",
     "2026-12-23.json",
@@ -150,6 +150,26 @@
       "first_seen": "2026-12-24T14:10:36.762Z"
     },
     {
+      "id": "devforum:5047762",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/can-i-use-robloxs-mr-bling-bling-as-an-npc-in-a-monetized-game/5047762",
+      "author": "Kx1xp",
+      "date": "2026-12-25T10:36:19.091Z",
+      "title": "Can I use Roblox's Mr. Bling Bling as an NPC in a monetized game?",
+      "excerpt_en": "Hi! My tycoon has an NPC dressed as Mr. Bling Bling, using catalog items made by Roblox (Golden Suit of Bling Squared, Golden Top Hat of Bling Bling, Shiny Teeth). He appears in cutscenes and offers the player a rebirth. I’ve found older threads saying Roblox-made items are fine…",
+      "score": 11.8,
+      "tags": [
+        "marketing",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 3,
+        "views": 33
+      },
+      "first_seen": "2026-12-25T14:08:51.902Z"
+    },
+    {
       "id": "hn:51032053",
       "source": "hackernews",
       "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
@@ -285,25 +305,6 @@
         "views": 190
       },
       "first_seen": "2026-12-22T00:48:44.453Z"
-    },
-    {
-      "id": "devforum:5037790",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/free-included-modular-pipe-and-ladder-pack-v15-update/5037790",
-      "author": "Nareki21",
-      "date": "2026-12-18T12:40:22.207Z",
-      "title": "[Free included] Modular Pipe and Ladder pack V1.5 update",
-      "excerpt_en": "V1.5 Changelog: Converted almost everything into meshes, reducing instance count by around 85% from the original Slightly reorganized names and files to make everything appear cleaner Get the Full version here and the Basics version here Showcase thumbnail 1920×1080 1.26 MB",
-      "score": 7.9,
-      "tags": [
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 6,
-        "replies": 9,
-        "views": 271
-      },
-      "first_seen": "2026-12-23T23:11:25.773Z"
     }
   ]
 }
