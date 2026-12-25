@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-25T14:08:51.902Z",
+  "generated_at": "2026-12-25T23:05:44.324Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 125984
+      "ms": 184561
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90334
+      "ms": 90324
     },
     "rss": {
       "ok": true,
-      "fetched": 9,
-      "ms": 2042
+      "fetched": 8,
+      "ms": 4135
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 882
+      "ms": 219
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 273
+      "ms": 1024
     }
   },
   "items": [
@@ -91,6 +91,26 @@
       "first_seen": "2026-12-25T14:08:51.902Z"
     },
     {
+      "id": "devforum:5043569",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/14-million-robux-stolen/5043569",
+      "author": "Tunnells",
+      "date": "2026-12-22T12:50:34.087Z",
+      "title": "1.4 Million Robux Stolen",
+      "excerpt_en": "Hey everyone, not really sure where else to go with this so I’m posting here. In March my computer got hacked and they got into my Roblox account. I had 2-step on and it did nothing. They made a new role in our group, ranked their own account, then paid out 1,490,761 Robux over…",
+      "score": 7.8,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 13,
+        "replies": 3,
+        "views": 151
+      },
+      "first_seen": "2026-12-25T23:05:44.324Z"
+    },
+    {
       "id": "devforum:5044571",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571",
@@ -106,6 +126,25 @@
         "views": 522
       },
       "first_seen": "2026-12-25T06:21:25.126Z"
+    },
+    {
+      "id": "devforum:5048020",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/home-impressions-fell-about-87-in-two-days-starting-the-night-of-dec-22-23-no-reduced-exposure-banner-universe-id-10771228461/5048020",
+      "author": "yaaweol",
+      "date": "2026-12-25T15:35:45.835Z",
+      "title": "Home impressions fell about 87% in two days, starting the night of Dec 22-23, no reduced exposure banner (Universe ID: 10771228461)",
+      "excerpt_en": "Home stopped showing our game to most players overnight on Dec 22-23, and it has kept falling since. Peak Home impressions per hour each evening: Dec 22: about 8,200 (our highest ever) Dec 23: about 2,900 Dec 24: about 1,100 On the morning of Dec 25 we were under 400 an hour…",
+      "score": 7.4,
+      "tags": [
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 52
+      },
+      "first_seen": "2026-12-25T23:05:44.324Z"
     },
     {
       "id": "devforum:5047706",
@@ -125,6 +164,25 @@
         "views": 18
       },
       "first_seen": "2026-12-25T14:08:51.902Z"
+    },
+    {
+      "id": "devforum:5048013",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/uncertain-about-review-processes/5048013",
+      "author": "39person",
+      "date": "2026-12-25T15:29:21.541Z",
+      "title": "Uncertain about review processes",
+      "excerpt_en": "Hey, I am a developer for a game that maintains a constant CCU of younger players at all times. This game is currently rated minimal - suited for everyone. I plan to release an update that adds a small bit of very mild violence in a specific part of the game. In filling out the…",
+      "score": 5.2,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 28
+      },
+      "first_seen": "2026-12-25T23:05:44.324Z"
     },
     {
       "id": "devforum:5047427",
