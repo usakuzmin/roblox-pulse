@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-26T06:07:33.246Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 123420
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 30176
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 8,
+      "ms": 3368
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 68
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 416
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5048764",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/free-6-prop-packs-backrooms-town-street-library-dungeon-rooms-trees-car/5048764",
+      "author": "FATALE_N1",
+      "date": "2026-12-26T01:42:42.794Z",
+      "title": "(FREE) 6 prop packs: backrooms, town street, library, dungeon rooms, trees, car",
+      "excerpt_en": "Hi everyone, Here are six free packs taken from my maps and kits. You can use them in any game. No scripts inside, every part is anchored, and every object is its own model, so you can copy only the pieces you need. Backrooms wall, floor and light props 22 props (wall, floor…",
+      "score": 11,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 2,
+        "views": 65
+      },
+      "first_seen": "2026-12-26T06:07:33.246Z"
+    }
+  ]
+}
