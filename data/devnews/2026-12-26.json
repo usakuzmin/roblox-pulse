@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-26T06:07:33.246Z",
+  "generated_at": "2026-12-26T13:24:34.377Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 123420
+      "ms": 240453
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 30176
+      "ms": 90260
     },
     "rss": {
       "ok": true,
       "fetched": 8,
-      "ms": 3368
+      "ms": 3083
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 68
+      "ms": 207
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 416
+      "ms": 277
     }
   },
   "items": [
@@ -48,6 +48,46 @@
         "views": 65
       },
       "first_seen": "2026-12-26T06:07:33.246Z"
+    },
+    {
+      "id": "devforum:5049331",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/4k-ccu-game-removed-with-no-violation-shown-issues-appeals-is-empty-universe-id-9272395657/5049331",
+      "author": "Den4ik_Dev",
+      "date": "2026-12-26T12:34:28.930Z",
+      "title": "4K CCU game removed with no violation shown, Issues & appeals is empty (Universe ID 9272395657)",
+      "excerpt_en": "Hi! I’m a developer of Forsaken Combat Fighting. I’m posting for the owner, BettersakenDevAlt, because he is still a Visitor here and can’t post. Our game became unplayable on December 26, 2026 at about 11:58 UTC, with around 4,000 players online. Everyone was kicked. Game…",
+      "score": 9.6,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 1,
+        "views": 22
+      },
+      "first_seen": "2026-12-26T13:24:34.377Z"
+    },
+    {
+      "id": "devforum:5049237",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/rift-engine-custom-game-engine-with-a-roblox-style-api/5049237",
+      "author": "Samo_VR",
+      "date": "2026-12-26T10:46:30.119Z",
+      "title": "RIFT Engine | Custom Game Engine with a Roblox-Style API",
+      "excerpt_en": "Hi everyone, I started RIFT in December 2024 as a small render engine. Two years later it has grown into a full game engine with its own editor, and also my graduation project. This is the first time I’m showing it outside a small group of testers. I’d like honest opinions while…",
+      "score": 9.3,
+      "tags": [
+        "revenue",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 1,
+        "views": 53
+      },
+      "first_seen": "2026-12-26T13:24:34.377Z"
     }
   ]
 }
