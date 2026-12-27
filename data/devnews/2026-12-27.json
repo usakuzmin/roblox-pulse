@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-12-27T05:58:20.388Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 199811
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 30262
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 8,
+      "ms": 3249
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 107
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 486
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5049116",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/liquid-haulers-%E2%80%94-looking-for-feedback-playtesters/5049116",
+      "author": "aTryAgainLater",
+      "date": "2026-12-26T08:34:09.268Z",
+      "title": "Liquid Haulers — Looking for Feedback & Playtesters!",
+      "excerpt_en": "Hey, opening a playtest for Liquid Haulers. It’s a liquid transport game with supply-and-demand pricing and contracts, built around a custom chassis and realistic suspension I made myself. Game: https://www.roblox.com/games/130634003269277/ Mainly looking for feedback on the…",
+      "score": 7.7,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 11,
+        "replies": 4,
+        "views": 96
+      },
+      "first_seen": "2026-12-27T05:58:20.388Z"
+    },
+    {
+      "id": "devforum:5050312",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/mandatory-ai-generated-content-disclosure/5050312",
+      "author": "AB_XIl",
+      "date": "2026-12-27T01:29:02.289Z",
+      "title": "Mandatory AI generated content disclosure",
+      "excerpt_en": "Right now, theres a huge influx of roblox games coming out. The problem with this is that they’re made by people who have no expirience and any knowage in game development other than opening up a AI chatbot and telling it to do stuff. This causes games made by actually…",
+      "score": 4.5,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 11,
+        "views": 81
+      },
+      "first_seen": "2026-12-27T05:58:20.388Z"
+    },
+    {
+      "id": "devforum:5050294",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/who-have-a-game-idea/5050294",
+      "author": "clarenziong",
+      "date": "2026-12-27T01:14:07.069Z",
+      "title": "Who have a game idea?",
+      "excerpt_en": "I quit developing for months due to lack of ideas and now im going back but i still dont have an idea thats why im looking for it please comment your ideas and ill try to make it if i could.",
+      "score": 3.8,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 4,
+        "views": 61
+      },
+      "first_seen": "2026-12-27T05:58:20.388Z"
+    }
+  ]
+}
