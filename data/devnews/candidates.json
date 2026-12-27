@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:32:51.732Z",
+  "generated_at": "2026-12-27T22:26:22.658Z",
   "from_files": [
     "2026-12-24.json",
     "2026-12-25.json",
@@ -270,6 +270,26 @@
       "first_seen": "2026-12-26T13:24:34.377Z"
     },
     {
+      "id": "devforum:5051551",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/paid-plugin-maptimizer-%E2%80%93-6-roblox-studio-optimization-tools-terrain-meshes-duplicates-more/5051551",
+      "author": "VRHighLow",
+      "date": "2026-12-27T21:12:41.815Z",
+      "title": "[Paid Plugin] Maptimizer – 6 Roblox Studio Optimization Tools | Terrain, Meshes, Duplicates & More",
+      "excerpt_en": "How many crates can you see on this dock? There are five visible, but the folder contains eight. I stacked three extra copies in the same spots to show how easy they are to miss. Together, those three copies added 51 parts . I wanted a way to catch problems like that in Studio…",
+      "score": 9.6,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 2,
+        "views": 30
+      },
+      "first_seen": "2026-12-27T22:26:22.603Z"
+    },
+    {
       "id": "devforum:5049237",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/rift-engine-custom-game-engine-with-a-roblox-style-api/5049237",
@@ -288,26 +308,6 @@
         "views": 53
       },
       "first_seen": "2026-12-26T13:24:34.377Z"
-    },
-    {
-      "id": "devforum:5040977",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/rbxtest-run-roblox-luau-tests-from-the-terminal-without-studio/5040977",
-      "author": "Tem9v",
-      "date": "2026-12-20T15:06:13.582Z",
-      "title": "Rbxtest - Run Roblox Luau tests from the terminal without Studio",
-      "excerpt_en": "I wrote a headless test runner for Roblox Luau called rbxtest . It runs on embedded Luau 748 via mlua , so you can run tests, code coverage, benchmarks and mutation tests from the terminal or CI without opening Studio. GitHub: Virtualdesign0/rbxtest Why I made it Testing server…",
-      "score": 9.2,
-      "tags": [
-        "revenue",
-        "story"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 129
-      },
-      "first_seen": "2026-12-24T23:05:28.550Z"
     }
   ]
 }
