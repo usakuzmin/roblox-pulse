@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-27T05:58:20.388Z",
+  "generated_at": "2026-12-27T13:32:51.688Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 199811
+      "ms": 119964
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 30262
+      "ms": 90297
     },
     "rss": {
       "ok": true,
-      "fetched": 8,
-      "ms": 3249
+      "fetched": 7,
+      "ms": 3489
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 107
+      "ms": 165
     },
     "hackernews": {
       "ok": true,
       "fetched": 3,
-      "ms": 486
+      "ms": 219
     }
   },
   "items": [
@@ -66,6 +66,25 @@
       "first_seen": "2026-12-27T05:58:20.388Z"
     },
     {
+      "id": "devforum:5050043",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/need-some-feedback-on-my-dynamic-fps-game/5050043",
+      "author": "TryReportMeHeh",
+      "date": "2026-12-26T21:56:37.841Z",
+      "title": "Need some feedback on my dynamic fps game",
+      "excerpt_en": "Hey everyone. After 6 month my newest game called Headshot III was finally released. It’s a FPS game that includes parkour mechanics and overall pretty chaotic ( I think ) when playing with other players, however since there are currently no players at all which is.. obviously…",
+      "score": 4.4,
+      "tags": [
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 37
+      },
+      "first_seen": "2026-12-27T13:32:51.688Z"
+    },
+    {
       "id": "devforum:5050294",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/who-have-a-game-idea/5050294",
@@ -81,6 +100,23 @@
         "views": 61
       },
       "first_seen": "2026-12-27T05:58:20.388Z"
+    },
+    {
+      "id": "devforum:5050552",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/roblox-studio-bootstrapper-port-of-roblox-studio-mod-manager-in-luau/5050552",
+      "author": "TenebrisNoctua",
+      "date": "2026-12-27T06:31:58.058Z",
+      "title": "Roblox Studio Bootstrapper | Port of Roblox Studio Mod Manager in Luau",
+      "excerpt_en": "Latest Update: Hello! I recently made a new Bootstrapper app for Roblox Studio which is a Luau port of MaximumADHD’s Roblox Studio Mod Manager. It has pretty much all of its features and a couple of extras: Modern UI (made by Fusion Foundation ) Early-access channel support…",
+      "score": 3.1,
+      "tags": [],
+      "engagement": {
+        "likes": 3,
+        "replies": 1,
+        "views": 70
+      },
+      "first_seen": "2026-12-27T13:32:51.688Z"
     }
   ]
 }
