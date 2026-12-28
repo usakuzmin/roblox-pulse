@@ -1,34 +1,127 @@
 {
-  "generated_at": "2026-12-28T06:52:30.119Z",
+  "generated_at": "2026-12-28T22:39:11.309Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 102013
+      "ms": 100448
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 30225
+      "ms": 90217
     },
     "rss": {
       "ok": true,
-      "fetched": 7,
-      "ms": 3533
+      "fetched": 6,
+      "ms": 6371
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 73
+      "ms": 166
     },
     "hackernews": {
       "ok": true,
       "fetched": 4,
-      "ms": 242
+      "ms": 1221
     }
   },
   "items": [
+    {
+      "id": "devforum:5053357",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/questions-about-the-rock-em-sock-em-robots-ip-license/5053357",
+      "author": "Lua0ffline",
+      "date": "2026-12-28T22:04:17.558Z",
+      "title": "Questions About the Rock 'Em Sock 'Em Robots IP License",
+      "excerpt_en": "I’ve been looking into Roblox’s IP Licensing program because I’m interested in developing a game based on Rock 'Em Sock 'Em Robots. However, after reviewing the licensing requirements, I have some concerns about how this program is structured. The License According to the Roblox…",
+      "score": 11.6,
+      "tags": [
+        "revenue",
+        "metrics",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 8
+      },
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
+      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b2e2be973ad4f28211fbc79",
+      "source": "deconstructoroffun",
+      "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
+      "author": "Michail Katkoff",
+      "date": "2026-12-28T08:40:09.000Z",
+      "title": "12 Gaming Predictions for 2027 (Plus 12 Wild Bets)",
+      "excerpt_en": "By Michail Katkoff , Founder of Deconstructor of Fun. The gaming industry heads into 2027 with one giant shadow over it: GTA 6. The console launch landed late in 2026, the PC version and GTA Online are still to come, and everyone else is working out how to compete for players’…",
+      "score": 9,
+      "tags": [
+        "analyst",
+        "revenue",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
+      "id": "devforum:5053143",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/fix-dusekkar-flames-for-matt-dusek-and-discuss-about-it-for-all-owners/5053143",
+      "author": "iluzyan",
+      "date": "2026-12-28T19:54:55.944Z",
+      "title": "Fix Dusekkar Flames for Matt Dusek, and discuss about it for all owners",
+      "excerpt_en": "As a Dusekkar fan, I’d like to discuss with Catalog Staffs about reconsider fixing the yellow fire effect. image 420×420 120 KB The Dusekkar Link Last year, it was stated that the effect had been removed from owners profiles and that the particle was originally intended…",
+      "score": 6.9,
+      "tags": [],
+      "engagement": {
+        "likes": 78,
+        "replies": 9,
+        "views": 202
+      },
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
+      "id": "devforum:5052708",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/updated-with-evidence-both-my-roblox-accounts-were-compromised-after-a-discord-playtesting-invite/5052708",
+      "author": "zionqyl",
+      "date": "2026-12-28T15:10:04.180Z",
+      "title": "[UPDATED WITH EVIDENCE] Both My Roblox Accounts Were Compromised After a Discord Playtesting Invite",
+      "excerpt_en": "IMPORTANT UPDATE After spending several hours investigating this incident, I have finally found actual evidence of what happened on my computer. I completely understood the skepticism surrounding my original post, but what I discovered is extremely concerning. Discord…",
+      "score": 5.1,
+      "tags": [],
+      "engagement": {
+        "likes": 3,
+        "replies": 7,
+        "views": 126
+      },
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
+      "id": "devforum:5053257",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/pending-robux-balance-not-restored-after-ugc-appeal-200000-robux/5053257",
+      "author": "steazth",
+      "date": "2026-12-28T20:57:06.990Z",
+      "title": "Pending Robux Balance Not Restored After UGC Appeal (200,000 Robux)",
+      "excerpt_en": "Hello, I am posting on behalf of developer JT_YVL to ask for assistance with a missing pending Robux balance. Just to clarify, this isn’t related to the group payout cooldown or distributing funds, it’s regarding 200,000 Robux in creator earnings that were removed from the…",
+      "score": 5.1,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 21
+      },
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
     {
       "id": "devforum:5052020",
       "source": "devforum",
@@ -66,6 +159,23 @@
         "views": 22
       },
       "first_seen": "2026-12-28T06:52:30.119Z"
+    },
+    {
+      "id": "devforum:5045540",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/run-studio-playtests-directly-on-a-connected-phone-or-tablet/5045540",
+      "author": "Sylmat",
+      "date": "2026-12-23T19:30:17.467Z",
+      "title": "Run Studio playtests directly on a connected phone or tablet",
+      "excerpt_en": "As a Roblox developer, its currently too hard to test changes made in studio on a real phone or tablet. Everytime you want to actually test something on an actual device, you need to publish, then find the game, join the game and test it. Which is lots of extra steps and really…",
+      "score": 4.7,
+      "tags": [],
+      "engagement": {
+        "likes": 8,
+        "replies": 5,
+        "views": 142
+      },
+      "first_seen": "2026-12-28T22:39:11.309Z"
     }
   ]
 }

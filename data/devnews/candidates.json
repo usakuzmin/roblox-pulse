@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:52:30.163Z",
+  "generated_at": "2026-12-28T22:39:11.368Z",
   "from_files": [
     "2026-12-25.json",
     "2026-12-26.json",
@@ -89,6 +89,27 @@
         "views": 33
       },
       "first_seen": "2026-12-25T14:08:51.902Z"
+    },
+    {
+      "id": "devforum:5053357",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/questions-about-the-rock-em-sock-em-robots-ip-license/5053357",
+      "author": "Lua0ffline",
+      "date": "2026-12-28T22:04:17.558Z",
+      "title": "Questions About the Rock 'Em Sock 'Em Robots IP License",
+      "excerpt_en": "I’ve been looking into Roblox’s IP Licensing program because I’m interested in developing a game based on Rock 'Em Sock 'Em Robots. However, after reviewing the licensing requirements, I have some concerns about how this program is structured. The License According to the Roblox…",
+      "score": 11.6,
+      "tags": [
+        "revenue",
+        "metrics",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 8
+      },
+      "first_seen": "2026-12-28T22:39:11.309Z"
     },
     {
       "id": "devforum:5048764",
@@ -190,6 +211,24 @@
       "first_seen": "2026-12-26T22:01:25.597Z"
     },
     {
+      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b2e2be973ad4f28211fbc79",
+      "source": "deconstructoroffun",
+      "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
+      "author": "Michail Katkoff",
+      "date": "2026-12-28T08:40:09.000Z",
+      "title": "12 Gaming Predictions for 2027 (Plus 12 Wild Bets)",
+      "excerpt_en": "By Michail Katkoff , Founder of Deconstructor of Fun. The gaming industry heads into 2027 with one giant shadow over it: GTA 6. The console launch landed late in 2026, the PC version and GTA Online are still to come, and everyone else is working out how to compete for players’…",
+      "score": 9,
+      "tags": [
+        "analyst",
+        "revenue",
+        "studio",
+        "numbers"
+      ],
+      "engagement": {},
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
       "id": "devforum:5047635",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635",
@@ -264,44 +303,6 @@
         "views": 522
       },
       "first_seen": "2026-12-25T06:21:25.126Z"
-    },
-    {
-      "id": "devforum:5049555",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5049555",
-      "author": "zNeonStranger",
-      "date": "2026-12-26T16:05:03.859Z",
-      "title": "Why is nobody playing my game?",
-      "excerpt_en": "ok so I’m honestly confused and I want to know what other devs think. my game is called Skybreaker, it’s a super polished action rpg. I published about 4 days ago and it has 13 likes and 0 dislikes, but only around 290 visits, and right now there are 3 people in it. so the few…",
-      "score": 7.5,
-      "tags": [
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 7,
-        "replies": 5,
-        "views": 126
-      },
-      "first_seen": "2026-12-26T22:01:25.597Z"
-    },
-    {
-      "id": "devforum:5048020",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/home-impressions-fell-about-87-in-two-days-starting-the-night-of-dec-22-23-no-reduced-exposure-banner-universe-id-10771228461/5048020",
-      "author": "yaaweol",
-      "date": "2026-12-25T15:35:45.835Z",
-      "title": "Home impressions fell about 87% in two days, starting the night of Dec 22-23, no reduced exposure banner (Universe ID: 10771228461)",
-      "excerpt_en": "Home stopped showing our game to most players overnight on Dec 22-23, and it has kept falling since. Peak Home impressions per hour each evening: Dec 22: about 8,200 (our highest ever) Dec 23: about 2,900 Dec 24: about 1,100 On the morning of Dec 25 we were under 400 an hour…",
-      "score": 7.4,
-      "tags": [
-        "discovery"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 52
-      },
-      "first_seen": "2026-12-25T23:05:44.324Z"
     }
   ]
 }
