@@ -1,52 +1,12 @@
 {
-  "generated_at": "2026-12-27T22:26:22.658Z",
+  "generated_at": "2026-12-28T06:52:30.163Z",
   "from_files": [
-    "2026-12-24.json",
     "2026-12-25.json",
     "2026-12-26.json",
-    "2026-12-27.json"
+    "2026-12-27.json",
+    "2026-12-28.json"
   ],
   "items": [
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
-      "author": null,
-      "date": "2026-12-24T10:15:00.000Z",
-      "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
-      "excerpt_en": "Roblox has agreed to pay Texas $75 million to settle a lawsuit over child safety on its platform. Under the agreed final judgment, Roblox will pay the sum in five annual instalments of $15m, with the first due by February 3rd, 2027. Of that first instalment, $10m covers the…",
-      "score": 17,
-      "tags": [
-        "analyst",
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-24T14:10:36.762Z"
-    },
-    {
-      "id": "devforum:5046817",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/highly-polished-game-not-working-and-with-trash-stats/5046817",
-      "author": "leviatan119",
-      "date": "2026-12-24T16:30:10.063Z",
-      "title": "Highly polished game not working and with trash stats",
-      "excerpt_en": "I’ve released my game exactly a week ago an ran ads for it, so far i’ve spent roughly $65 on play campaigns having thumbnails hitting around 6-7% CTR with a pretty low CPP ($0.015 - $0.009). I am also soon at the 100 Highly Engaged Player mark sitting at 84 when I am writing…",
-      "score": 16.7,
-      "tags": [
-        "revenue",
-        "metrics",
-        "discovery",
-        "story",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 10,
-        "replies": 10,
-        "views": 109
-      },
-      "first_seen": "2026-12-24T23:05:28.550Z"
-    },
     {
       "id": "devforum:5047477",
       "source": "devforum",
@@ -67,66 +27,6 @@
         "views": 16
       },
       "first_seen": "2026-12-25T06:21:25.126Z"
-    },
-    {
-      "id": "pocketgamer.biz:https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
-      "source": "pocketgamer.biz",
-      "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
-      "author": null,
-      "date": "2026-12-24T11:00:00.000Z",
-      "title": "Key MENA trends 2026: Saudi ownership era, the publisher debate, Roblox and the role of AI",
-      "excerpt_en": "The MENA games industry spent 2026 turning last year's partnerships and promises into ownership stakes and console releases while studios across the region leaned on AI and the web to build more with less. Once again, Saudi Arabia remained the region's centre of gravity, with…",
-      "score": 15,
-      "tags": [
-        "analyst",
-        "revenue",
-        "studio",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-24T14:10:36.762Z"
-    },
-    {
-      "id": "devforum:5046351",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/passion-project-that-got-players-but-then-died-off/5046351",
-      "author": "pineapple4293",
-      "date": "2026-12-24T08:50:33.501Z",
-      "title": "Passion Project that got players but then died off",
-      "excerpt_en": "Hello, I work on a game called studrush(roguelike) It used to be popular getting around 100-200 peak ccu per day, but slowly died out due to big bug fixes and needed changes being put in a 4 month long big update. (I privated and unprivated the game once and home recomendations…",
-      "score": 13.8,
-      "tags": [
-        "metrics",
-        "ads",
-        "story"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 3,
-        "views": 76
-      },
-      "first_seen": "2026-12-24T14:10:36.762Z"
-    },
-    {
-      "id": "devforum:5046369",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/advertising-my-game-and-feedback/5046369",
-      "author": "clarenziong",
-      "date": "2026-12-24T09:12:54.982Z",
-      "title": "Advertising my game and Feedback",
-      "excerpt_en": "I need players to this game Im very Sorry for the AI thumbnail. Saving your donations for future uses. Current saving: 36 robux Im a small roblox developer using studio lite (mobile studio). Im currently creating a new game thats why I posted this game to earn robux and…",
-      "score": 13.2,
-      "tags": [
-        "ads",
-        "marketing",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 28
-      },
-      "first_seen": "2026-12-24T14:10:36.762Z"
     },
     {
       "id": "devforum:5049787",
@@ -191,25 +91,6 @@
       "first_seen": "2026-12-25T14:08:51.902Z"
     },
     {
-      "id": "hn:51032053",
-      "source": "hackernews",
-      "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
-      "author": "masoncarpenter",
-      "date": "2026-12-24T02:06:43Z",
-      "title": "Texas AG announces settlements with Roblox, GM totaling $125.5M",
-      "excerpt_en": "",
-      "score": 11.6,
-      "tags": [
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {
-        "points": 1,
-        "replies": 0
-      },
-      "first_seen": "2026-12-24T06:19:41.157Z"
-    },
-    {
       "id": "devforum:5048764",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/free-6-prop-packs-backrooms-town-street-library-dungeon-rooms-trees-car/5048764",
@@ -228,26 +109,6 @@
         "views": 65
       },
       "first_seen": "2026-12-26T06:07:33.246Z"
-    },
-    {
-      "id": "devforum:5045925",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/need-honest-feedback-on-this-car-game/5045925",
-      "author": "B6Z7L",
-      "date": "2026-12-24T00:45:50.695Z",
-      "title": "Need honest feedback on this car game",
-      "excerpt_en": "Hi, I have this game called Park It! which has good overall stats, but I’m wondering what could I improve to fix my monetization, playtime and 60-180s bounce rate, and I’ve been seeing people disliking the game which leaves me confused why does that happen. Full honest feedback…",
-      "score": 9.9,
-      "tags": [
-        "metrics",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 44
-      },
-      "first_seen": "2026-12-24T06:19:41.157Z"
     },
     {
       "id": "devforum:5049331",
@@ -308,6 +169,139 @@
         "views": 53
       },
       "first_seen": "2026-12-26T13:24:34.377Z"
+    },
+    {
+      "id": "devforum:5049861",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-suspension-despite-account-standing-showing-all-good/5049861",
+      "author": "IceStorm775",
+      "date": "2026-12-26T19:55:53.347Z",
+      "title": "DevEx Suspension Despite Account Standing Showing \"All Good\"",
+      "excerpt_en": "Hey everyone, I’m having an issue with my Developer Exchange (DevEx) eligibility and was wondering if anyone has experienced something similar. My account currently shows that my Account Standing is “All Good” , with no active violations or moderation actions. However, when I…",
+      "score": 9.1,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 13
+      },
+      "first_seen": "2026-12-26T22:01:25.597Z"
+    },
+    {
+      "id": "devforum:5047635",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635",
+      "author": "clarenziong",
+      "date": "2026-12-25T07:13:32.307Z",
+      "title": "Idea for my simulator game",
+      "excerpt_en": "Im lazy because I have no Idea what to add. Titel: Be The Richest About: Its an idle game where time = $1 IMG_20261225_151126 760×760 276 KB",
+      "score": 8.8,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 30
+      },
+      "first_seen": "2026-12-25T14:08:51.902Z"
+    },
+    {
+      "id": "devforum:5043569",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/14-million-robux-stolen/5043569",
+      "author": "Tunnells",
+      "date": "2026-12-22T12:50:34.087Z",
+      "title": "1.4 Million Robux Stolen",
+      "excerpt_en": "Hey everyone, not really sure where else to go with this so I’m posting here. In March my computer got hacked and they got into my Roblox account. I had 2-step on and it did nothing. They made a new role in our group, ranked their own account, then paid out 1,490,761 Robux over…",
+      "score": 7.8,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 13,
+        "replies": 3,
+        "views": 151
+      },
+      "first_seen": "2026-12-25T23:05:44.324Z"
+    },
+    {
+      "id": "devforum:5049116",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/liquid-haulers-%E2%80%94-looking-for-feedback-playtesters/5049116",
+      "author": "aTryAgainLater",
+      "date": "2026-12-26T08:34:09.268Z",
+      "title": "Liquid Haulers — Looking for Feedback & Playtesters!",
+      "excerpt_en": "Hey, opening a playtest for Liquid Haulers. It’s a liquid transport game with supply-and-demand pricing and contracts, built around a custom chassis and realistic suspension I made myself. Game: https://www.roblox.com/games/130634003269277/ Mainly looking for feedback on the…",
+      "score": 7.7,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 11,
+        "replies": 4,
+        "views": 96
+      },
+      "first_seen": "2026-12-27T05:58:20.388Z"
+    },
+    {
+      "id": "devforum:5044571",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571",
+      "author": "Ap0sentada",
+      "date": "2026-12-23T02:57:25.944Z",
+      "title": "Add void as a type in Luau",
+      "excerpt_en": "As a Roblox developer, it is currently too uncomfortable to express functions that do not return a value using an intuitive and widely recognized type annotation. Luau currently uses () to represent a function that returns no values. While this is technically valid and serves…",
+      "score": 7.5,
+      "tags": [],
+      "engagement": {
+        "likes": 43,
+        "replies": 38,
+        "views": 522
+      },
+      "first_seen": "2026-12-25T06:21:25.126Z"
+    },
+    {
+      "id": "devforum:5049555",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5049555",
+      "author": "zNeonStranger",
+      "date": "2026-12-26T16:05:03.859Z",
+      "title": "Why is nobody playing my game?",
+      "excerpt_en": "ok so I’m honestly confused and I want to know what other devs think. my game is called Skybreaker, it’s a super polished action rpg. I published about 4 days ago and it has 13 likes and 0 dislikes, but only around 290 visits, and right now there are 3 people in it. so the few…",
+      "score": 7.5,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 5,
+        "views": 126
+      },
+      "first_seen": "2026-12-26T22:01:25.597Z"
+    },
+    {
+      "id": "devforum:5048020",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/home-impressions-fell-about-87-in-two-days-starting-the-night-of-dec-22-23-no-reduced-exposure-banner-universe-id-10771228461/5048020",
+      "author": "yaaweol",
+      "date": "2026-12-25T15:35:45.835Z",
+      "title": "Home impressions fell about 87% in two days, starting the night of Dec 22-23, no reduced exposure banner (Universe ID: 10771228461)",
+      "excerpt_en": "Home stopped showing our game to most players overnight on Dec 22-23, and it has kept falling since. Peak Home impressions per hour each evening: Dec 22: about 8,200 (our highest ever) Dec 23: about 2,900 Dec 24: about 1,100 On the morning of Dec 25 we were under 400 an hour…",
+      "score": 7.4,
+      "tags": [
+        "discovery"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 52
+      },
+      "first_seen": "2026-12-25T23:05:44.324Z"
     }
   ]
 }
