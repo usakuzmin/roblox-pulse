@@ -1,34 +1,53 @@
 {
-  "generated_at": "2026-12-29T07:22:11.744Z",
+  "generated_at": "2026-12-29T20:07:03.587Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 163787
+      "ms": 99394
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90344
+      "ms": 90203
     },
     "rss": {
       "ok": true,
-      "fetched": 6,
-      "ms": 1941
+      "fetched": 4,
+      "ms": 3720
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 798
+      "ms": 188
     },
     "hackernews": {
       "ok": true,
-      "fetched": 4,
-      "ms": 267
+      "fetched": 2,
+      "ms": 1073
     }
   },
   "items": [
+    {
+      "id": "devforum:5054376",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/help-sos-low-playtime-on-new-game/5054376",
+      "author": "Gnitedfreddy62",
+      "date": "2026-12-29T13:13:26.218Z",
+      "title": "[HELP SOS] Low playtime on new game!",
+      "excerpt_en": "Ive created a game that is kinda like a satisfying tower obby, not too hard, not too easy, but satisfying enough that you can play it while talking to your friends, something to relax and kind of doze off into. Ive ran ads for the past couple 2-3 days, however, im seeing a very…",
+      "score": 10,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 69
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
+    },
     {
       "id": "devforum:5053570",
       "source": "devforum",
@@ -47,6 +66,23 @@
         "views": 60
       },
       "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5053599",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-zombie-game-please/5053599",
+      "author": "RbUejp64FdsXJ4u50932",
+      "date": "2026-12-29T00:58:13.314Z",
+      "title": "Feedback on My Zombie Game Please!",
+      "excerpt_en": "Hey! I’ve been working on a game inspired by Left 4 Dead 2 and Hades for a while now, and I’d love some feedback. It’s like a horde shooter game with a bit of roguelike and extraction elements in it. Its art style and gameplay are quite unorthodox compared with those of a…",
+      "score": 6.1,
+      "tags": [],
+      "engagement": {
+        "likes": 18,
+        "replies": 19,
+        "views": 159
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
     },
     {
       "id": "devforum:5053939",
@@ -70,6 +106,25 @@
       "first_seen": "2026-12-29T07:22:11.744Z"
     },
     {
+      "id": "devforum:5054558",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-went-through-942-game-names-on-robloxs-charts-new-games-barely-use-simulator-or-tycoon-anymore/5054558",
+      "author": "anthonylolmdr",
+      "date": "2026-12-29T15:20:03.184Z",
+      "title": "I went through 942 game names on Roblox's charts. New games barely use \"Simulator\" or \"Tycoon\" anymore",
+      "excerpt_en": "Today (December 29) I pulled the name of every game on Roblox’s charts, 942 in total. 486 of them were made this year and 347 were made before 2025, so I put those two groups side by side (the other 109 are from 2025). names-chart 1380×876 54.2 KB 15% of the older games have…",
+      "score": 5.6,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 67
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
+    },
+    {
       "id": "devforum:5053698",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/issue-with-bulk-asset-import/5053698",
@@ -87,6 +142,23 @@
         "views": 29
       },
       "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5054320",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/can-i-ask-for-some-game-ideas-please/5054320",
+      "author": "clarenziong",
+      "date": "2026-12-29T12:26:34.191Z",
+      "title": "Can I ask for some game ideas please?",
+      "excerpt_en": "Hello everyone, I hope you’re all doing well. I’ve been trying to think of a new game to make on Roblox, but I’m having a hard time coming up with an idea that I really want to stick with. I’ve already scrapped a few ideas. Could you please share some game ideas with me? I’m…",
+      "score": 3.5,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 6,
+        "views": 49
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
     },
     {
       "id": "devforum:5053696",

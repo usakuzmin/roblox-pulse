@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:22:11.787Z",
+  "generated_at": "2026-12-29T20:07:03.636Z",
   "from_files": [
     "2026-12-26.json",
     "2026-12-27.json",
@@ -89,6 +89,25 @@
         "views": 65
       },
       "first_seen": "2026-12-26T06:07:33.246Z"
+    },
+    {
+      "id": "devforum:5054376",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/help-sos-low-playtime-on-new-game/5054376",
+      "author": "Gnitedfreddy62",
+      "date": "2026-12-29T13:13:26.218Z",
+      "title": "[HELP SOS] Low playtime on new game!",
+      "excerpt_en": "Ive created a game that is kinda like a satisfying tower obby, not too hard, not too easy, but satisfying enough that you can play it while talking to your friends, something to relax and kind of doze off into. Ive ran ads for the past couple 2-3 days, however, im seeing a very…",
+      "score": 10,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 69
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
     },
     {
       "id": "devforum:5049331",
@@ -279,25 +298,6 @@
         "views": 115
       },
       "first_seen": "2026-12-27T22:26:22.603Z"
-    },
-    {
-      "id": "devforum:5049854",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/is-response-from-support-team-often-slower-during-holidays/5049854",
-      "author": "eLeLZeeLol",
-      "date": "2026-12-26T19:50:21.433Z",
-      "title": "Is response from support team often slower during holidays?",
-      "excerpt_en": "Title says it all really I’ve sent a support ticket to appeal my experience over an issue regarding TextChatService API, and figured out a simple fix for it. But, I can’t implement this fix yet due to the experience being locked and needing an appeal to regain access to…",
-      "score": 5.7,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 15
-      },
-      "first_seen": "2026-12-26T22:01:25.597Z"
     }
   ]
 }
