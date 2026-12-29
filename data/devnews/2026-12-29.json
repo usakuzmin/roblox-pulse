@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-29T07:22:11.744Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 163787
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90344
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 6,
+      "ms": 1941
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 798
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 4,
+      "ms": 267
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5053570",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-taken-down-6-times-for-textchatservice-non-compliance-after-removing-all-free-text-inputs/5053570",
+      "author": "jxhniee",
+      "date": "2026-12-29T00:36:19.969Z",
+      "title": "Experience taken down 6 times for TextChatService non-compliance after removing all free-text inputs",
+      "excerpt_en": "Hello everyone, I am a developer of The Zombies Revenge (ID: 138420615060837), and we’re hoping someone here, whether staff or another developer who has been through, can help us figure out what Roblox’s automated moderation is still detecting. We want the game to be fully…",
+      "score": 6.3,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 0,
+        "views": 60
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5053939",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/for-hire-animator-3d-modeller/5053939",
+      "author": "Code_PRANKSTER",
+      "date": "2026-12-29T05:59:37.147Z",
+      "title": "[FOR HIRE] Animator & 3D Modeller",
+      "excerpt_en": "If you’re in need of a 3D modeller or animator who also has experience with scripting, I’d highly recommend Amy. Pricing Animation Standard animations: €10 / £9 / $12 per 60 frames Movement animations: €5 / £4 / $6 each 3D Modelling Guns: €80–100 / £70–87 / $94–118 Melee…",
+      "score": 5.7,
+      "tags": [
+        "revenue",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 18
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5053698",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/issue-with-bulk-asset-import/5053698",
+      "author": "Gewpy",
+      "date": "2026-12-29T02:20:17.050Z",
+      "title": "Issue with bulk Asset import",
+      "excerpt_en": "I am currently attempting to bulk add a map that I have made in blender. However it is only coming back with the following error. “PublishService AssetUpload failed. Info: single part asset create call failed HTTP StatusCode: 100” I am unaware on the error code numbers meaning…",
+      "score": 5.3,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 29
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5053696",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/the-right-way-to-make-enums-on-roblox/5053696",
+      "author": "Yarik_superpro",
+      "date": "2026-12-29T02:16:43.456Z",
+      "title": "The right way to make Enums on Roblox",
+      "excerpt_en": "The right way to make Enums on Roblox An enum is a number with a good name. The name is for you. The number is for the game. So why are we building tables, proxies and fake Enum APIs at runtime to remember that a broken door is 0 ? The original idea Enums should be fully ahead…",
+      "score": 3.3,
+      "tags": [],
+      "engagement": {
+        "likes": 3,
+        "replies": 2,
+        "views": 53
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    }
+  ]
+}

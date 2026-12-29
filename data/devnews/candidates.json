@@ -1,33 +1,12 @@
 {
-  "generated_at": "2026-12-28T22:39:11.368Z",
+  "generated_at": "2026-12-29T07:22:11.787Z",
   "from_files": [
-    "2026-12-25.json",
     "2026-12-26.json",
     "2026-12-27.json",
-    "2026-12-28.json"
+    "2026-12-28.json",
+    "2026-12-29.json"
   ],
   "items": [
-    {
-      "id": "devforum:5047477",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/fixing-average-session-time/5047477",
-      "author": "SwiftlyXDev",
-      "date": "2026-12-25T03:16:01.330Z",
-      "title": "Fixing Average Session Time",
-      "excerpt_en": "I reached 40 ccu and then turned off ads and dropped to 20 I need help finding out why my average session time is so low 80% of users are getting past the tutorial which is exceptional so I don’t think thats the issue also my ctr for both my ad campaigns were 6% so im getting a…",
-      "score": 15.7,
-      "tags": [
-        "metrics",
-        "discovery",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 16
-      },
-      "first_seen": "2026-12-25T06:21:25.126Z"
-    },
     {
       "id": "devforum:5049787",
       "source": "devforum",
@@ -69,26 +48,6 @@
         "views": 13
       },
       "first_seen": "2026-12-26T22:01:25.597Z"
-    },
-    {
-      "id": "devforum:5047762",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/can-i-use-robloxs-mr-bling-bling-as-an-npc-in-a-monetized-game/5047762",
-      "author": "Kx1xp",
-      "date": "2026-12-25T10:36:19.091Z",
-      "title": "Can I use Roblox's Mr. Bling Bling as an NPC in a monetized game?",
-      "excerpt_en": "Hi! My tycoon has an NPC dressed as Mr. Bling Bling, using catalog items made by Roblox (Golden Suit of Bling Squared, Golden Top Hat of Bling Bling, Shiny Teeth). He appears in cutscenes and offers the player a rebirth. I’ve found older threads saying Roblox-made items are fine…",
-      "score": 11.8,
-      "tags": [
-        "marketing",
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 3,
-        "views": 33
-      },
-      "first_seen": "2026-12-25T14:08:51.902Z"
     },
     {
       "id": "devforum:5053357",
@@ -229,46 +188,6 @@
       "first_seen": "2026-12-28T22:39:11.309Z"
     },
     {
-      "id": "devforum:5047635",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/idea-for-my-simulator-game/5047635",
-      "author": "clarenziong",
-      "date": "2026-12-25T07:13:32.307Z",
-      "title": "Idea for my simulator game",
-      "excerpt_en": "Im lazy because I have no Idea what to add. Titel: Be The Richest About: Its an idle game where time = $1 IMG_20261225_151126 760×760 276 KB",
-      "score": 8.8,
-      "tags": [
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 30
-      },
-      "first_seen": "2026-12-25T14:08:51.902Z"
-    },
-    {
-      "id": "devforum:5043569",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/14-million-robux-stolen/5043569",
-      "author": "Tunnells",
-      "date": "2026-12-22T12:50:34.087Z",
-      "title": "1.4 Million Robux Stolen",
-      "excerpt_en": "Hey everyone, not really sure where else to go with this so I’m posting here. In March my computer got hacked and they got into my Roblox account. I had 2-step on and it did nothing. They made a new role in our group, ranked their own account, then paid out 1,490,761 Robux over…",
-      "score": 7.8,
-      "tags": [
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 13,
-        "replies": 3,
-        "views": 151
-      },
-      "first_seen": "2026-12-25T23:05:44.324Z"
-    },
-    {
       "id": "devforum:5049116",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/liquid-haulers-%E2%80%94-looking-for-feedback-playtesters/5049116",
@@ -288,21 +207,97 @@
       "first_seen": "2026-12-27T05:58:20.388Z"
     },
     {
-      "id": "devforum:5044571",
+      "id": "devforum:5049555",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/add-void-as-a-type-in-luau/5044571",
-      "author": "Ap0sentada",
-      "date": "2026-12-23T02:57:25.944Z",
-      "title": "Add void as a type in Luau",
-      "excerpt_en": "As a Roblox developer, it is currently too uncomfortable to express functions that do not return a value using an intuitive and widely recognized type annotation. Luau currently uses () to represent a function that returns no values. While this is technically valid and serves…",
+      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5049555",
+      "author": "zNeonStranger",
+      "date": "2026-12-26T16:05:03.859Z",
+      "title": "Why is nobody playing my game?",
+      "excerpt_en": "ok so I’m honestly confused and I want to know what other devs think. my game is called Skybreaker, it’s a super polished action rpg. I published about 4 days ago and it has 13 likes and 0 dislikes, but only around 290 visits, and right now there are 3 people in it. so the few…",
       "score": 7.5,
+      "tags": [
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 5,
+        "views": 126
+      },
+      "first_seen": "2026-12-26T22:01:25.597Z"
+    },
+    {
+      "id": "devforum:5053143",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/fix-dusekkar-flames-for-matt-dusek-and-discuss-about-it-for-all-owners/5053143",
+      "author": "iluzyan",
+      "date": "2026-12-28T19:54:55.944Z",
+      "title": "Fix Dusekkar Flames for Matt Dusek, and discuss about it for all owners",
+      "excerpt_en": "As a Dusekkar fan, I’d like to discuss with Catalog Staffs about reconsider fixing the yellow fire effect. image 420×420 120 KB The Dusekkar Link Last year, it was stated that the effect had been removed from owners profiles and that the particle was originally intended…",
+      "score": 6.9,
       "tags": [],
       "engagement": {
-        "likes": 43,
-        "replies": 38,
-        "views": 522
+        "likes": 78,
+        "replies": 9,
+        "views": 202
       },
-      "first_seen": "2026-12-25T06:21:25.126Z"
+      "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
+      "id": "devforum:5053570",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/experience-taken-down-6-times-for-textchatservice-non-compliance-after-removing-all-free-text-inputs/5053570",
+      "author": "jxhniee",
+      "date": "2026-12-29T00:36:19.969Z",
+      "title": "Experience taken down 6 times for TextChatService non-compliance after removing all free-text inputs",
+      "excerpt_en": "Hello everyone, I am a developer of The Zombies Revenge (ID: 138420615060837), and we’re hoping someone here, whether staff or another developer who has been through, can help us figure out what Roblox’s automated moderation is still detecting. We want the game to be fully…",
+      "score": 6.3,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 8,
+        "replies": 0,
+        "views": 60
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5050966",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-compared-905-thumbnails-from-robloxs-charts-what-the-busiest-games-do-differently/5050966",
+      "author": "anthonylolmdr",
+      "date": "2026-12-27T13:48:56.890Z",
+      "title": "I compared 905 thumbnails from Roblox's charts: what the busiest games do differently",
+      "excerpt_en": "Hi all! On November 6 I took the first thumbnail of 905 games on Roblox’s charts. Then I compared the quarter with the most players to the quarter with the fewest. A typical busy game had 14,007 people playing, a typical quiet one had 73. chart 1380×1116 78.1 KB What’s different…",
+      "score": 6.1,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 5,
+        "replies": 0,
+        "views": 115
+      },
+      "first_seen": "2026-12-27T22:26:22.603Z"
+    },
+    {
+      "id": "devforum:5049854",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/is-response-from-support-team-often-slower-during-holidays/5049854",
+      "author": "eLeLZeeLol",
+      "date": "2026-12-26T19:50:21.433Z",
+      "title": "Is response from support team often slower during holidays?",
+      "excerpt_en": "Title says it all really I’ve sent a support ticket to appeal my experience over an issue regarding TextChatService API, and figured out a simple fix for it. But, I can’t implement this fix yet due to the experience being locked and needing an appeal to regain access to…",
+      "score": 5.7,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 15
+      },
+      "first_seen": "2026-12-26T22:01:25.597Z"
     }
   ]
 }
