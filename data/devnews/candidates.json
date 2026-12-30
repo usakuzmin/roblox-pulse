@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:45:12.357Z",
+  "generated_at": "2026-12-30T19:42:25.423Z",
   "from_files": [
     "2026-12-27.json",
     "2026-12-28.json",
@@ -197,6 +197,44 @@
       "first_seen": "2026-12-29T07:22:11.744Z"
     },
     {
+      "id": "devforum:5055998",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/escape-lava-but-youre-chained-%E2%80%93-looking-for-gameplay-pacing-feedback/5055998",
+      "author": "improatluau",
+      "date": "2026-12-30T10:33:39.233Z",
+      "title": "Escape Lava but you're chained – Looking for Gameplay & Pacing Feedback",
+      "excerpt_en": "Hello, developers Capture d'écran 2026-12-26 202518 1222×785 404 KB Capture d'écran 2026-12-25 235615 980×591 267 KB Capture d'écran 2026-12-22 201110 1257×755 439 KB Capture d'écran 2026-12-24 201906 756×555 175 KB Capture d'écran 2026-12-24 200432 1025×422 276 KB Me and a…",
+      "score": 6.3,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-30T19:42:25.361Z"
+    },
+    {
+      "id": "devforum:5054625",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-do-i-do-the-marketing/5054625",
+      "author": "mokwanhoSB",
+      "date": "2026-12-29T16:10:39.923Z",
+      "title": "How do i do the marketing",
+      "excerpt_en": "So this is my game the game link Screenshot 2026-12-30 000127 1920×1200 1.63 MB I would say this looks good and its playable but nobody actually play this​ I tried running roblox ads and those didnt really work for me. So i came here and asked for ur suggestion, is there a…",
+      "score": 6.2,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 16,
+        "replies": 11,
+        "views": 155
+      },
+      "first_seen": "2026-12-30T19:42:25.361Z"
+    },
+    {
       "id": "devforum:5050966",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/i-compared-905-thumbnails-from-robloxs-charts-what-the-busiest-games-do-differently/5050966",
@@ -233,63 +271,21 @@
       "first_seen": "2026-12-29T20:07:03.587Z"
     },
     {
-      "id": "devforum:5053939",
+      "id": "devforum:5053639",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/for-hire-animator-3d-modeller/5053939",
-      "author": "Code_PRANKSTER",
-      "date": "2026-12-29T05:59:37.147Z",
-      "title": "[FOR HIRE] Animator & 3D Modeller",
-      "excerpt_en": "If you’re in need of a 3D modeller or animator who also has experience with scripting, I’d highly recommend Amy. Pricing Animation Standard animations: €10 / £9 / $12 per 60 frames Movement animations: €5 / £4 / $6 each 3D Modelling Guns: €80–100 / £70–87 / $94–118 Melee…",
-      "score": 5.7,
-      "tags": [
-        "revenue",
-        "monetization",
-        "numbers"
-      ],
+      "url": "https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639",
+      "author": "luipembarreto",
+      "date": "2026-12-29T01:32:39.043Z",
+      "title": "Brickyard - Simple building software. Looking for feedback",
+      "excerpt_en": "Hey guys, I’ve been working on a building software for roblox. I’m focusing on simplicity and it isn’t competing with Blender for professional/advanced building and modelling. Studio consumes resources like RAM and it’s slow, so I decided to make an editor just for building. It…",
+      "score": 5.9,
+      "tags": [],
       "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 18
+        "likes": 16,
+        "replies": 7,
+        "views": 173
       },
-      "first_seen": "2026-12-29T07:22:11.744Z"
-    },
-    {
-      "id": "devforum:5054558",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/i-went-through-942-game-names-on-robloxs-charts-new-games-barely-use-simulator-or-tycoon-anymore/5054558",
-      "author": "anthonylolmdr",
-      "date": "2026-12-29T15:20:03.184Z",
-      "title": "I went through 942 game names on Roblox's charts. New games barely use \"Simulator\" or \"Tycoon\" anymore",
-      "excerpt_en": "Today (December 29) I pulled the name of every game on Roblox’s charts, 942 in total. 486 of them were made this year and 347 were made before 2025, so I put those two groups side by side (the other 109 are from 2025). names-chart 1380×876 54.2 KB 15% of the older games have…",
-      "score": 5.6,
-      "tags": [
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 3,
-        "replies": 0,
-        "views": 67
-      },
-      "first_seen": "2026-12-29T20:07:03.587Z"
-    },
-    {
-      "id": "devforum:5053698",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/issue-with-bulk-asset-import/5053698",
-      "author": "Gewpy",
-      "date": "2026-12-29T02:20:17.050Z",
-      "title": "Issue with bulk Asset import",
-      "excerpt_en": "I am currently attempting to bulk add a map that I have made in blender. However it is only coming back with the following error. “PublishService AssetUpload failed. Info: single part asset create call failed HTTP StatusCode: 100” I am unaware on the error code numbers meaning…",
-      "score": 5.3,
-      "tags": [
-        "story"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 29
-      },
-      "first_seen": "2026-12-29T07:22:11.744Z"
+      "first_seen": "2026-12-30T19:42:25.361Z"
     }
   ]
 }

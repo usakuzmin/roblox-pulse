@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-30T06:45:12.301Z",
+  "generated_at": "2026-12-30T19:42:25.361Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 98888
+      "ms": 158512
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90181
+      "ms": 30149
     },
     "rss": {
       "ok": true,
-      "fetched": 4,
-      "ms": 4770
+      "fetched": 3,
+      "ms": 3615
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 62
+      "ms": 202
     },
     "hackernews": {
       "ok": true,
-      "fetched": 4,
-      "ms": 7582
+      "fetched": 5,
+      "ms": 304
     }
   },
   "items": [
@@ -84,6 +84,61 @@
         "views": 3288
       },
       "first_seen": "2026-12-30T06:45:12.301Z"
+    },
+    {
+      "id": "devforum:5055998",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/escape-lava-but-youre-chained-%E2%80%93-looking-for-gameplay-pacing-feedback/5055998",
+      "author": "improatluau",
+      "date": "2026-12-30T10:33:39.233Z",
+      "title": "Escape Lava but you're chained – Looking for Gameplay & Pacing Feedback",
+      "excerpt_en": "Hello, developers Capture d'écran 2026-12-26 202518 1222×785 404 KB Capture d'écran 2026-12-25 235615 980×591 267 KB Capture d'écran 2026-12-22 201110 1257×755 439 KB Capture d'écran 2026-12-24 201906 756×555 175 KB Capture d'écran 2026-12-24 200432 1025×422 276 KB Me and a…",
+      "score": 6.3,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-30T19:42:25.361Z"
+    },
+    {
+      "id": "devforum:5054625",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-do-i-do-the-marketing/5054625",
+      "author": "mokwanhoSB",
+      "date": "2026-12-29T16:10:39.923Z",
+      "title": "How do i do the marketing",
+      "excerpt_en": "So this is my game the game link Screenshot 2026-12-30 000127 1920×1200 1.63 MB I would say this looks good and its playable but nobody actually play this​ I tried running roblox ads and those didnt really work for me. So i came here and asked for ur suggestion, is there a…",
+      "score": 6.2,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 16,
+        "replies": 11,
+        "views": 155
+      },
+      "first_seen": "2026-12-30T19:42:25.361Z"
+    },
+    {
+      "id": "devforum:5053639",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/brickyard-simple-building-software-looking-for-feedback/5053639",
+      "author": "luipembarreto",
+      "date": "2026-12-29T01:32:39.043Z",
+      "title": "Brickyard - Simple building software. Looking for feedback",
+      "excerpt_en": "Hey guys, I’ve been working on a building software for roblox. I’m focusing on simplicity and it isn’t competing with Blender for professional/advanced building and modelling. Studio consumes resources like RAM and it’s slow, so I decided to make an editor just for building. It…",
+      "score": 5.9,
+      "tags": [],
+      "engagement": {
+        "likes": 16,
+        "replies": 7,
+        "views": 173
+      },
+      "first_seen": "2026-12-30T19:42:25.361Z"
     }
   ]
 }
