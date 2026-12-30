@@ -1,53 +1,31 @@
 {
-  "generated_at": "2026-12-29T20:07:03.636Z",
+  "generated_at": "2026-12-30T06:45:12.357Z",
   "from_files": [
-    "2026-12-26.json",
     "2026-12-27.json",
     "2026-12-28.json",
-    "2026-12-29.json"
+    "2026-12-29.json",
+    "2026-12-30.json"
   ],
   "items": [
     {
-      "id": "devforum:5049787",
+      "id": "devforum:5055262",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/ads-manager-says-my-public-experience-is-suspended-but-issues-appeals-shows-no-issues/5049787",
-      "author": "Sacredbow1",
-      "date": "2026-12-26T19:03:43.699Z",
-      "title": "Ads Manager says my public experience is suspended, but Issues & appeals shows no issues",
-      "excerpt_en": "Ads Manager says my public experience is suspended, but Issues & appeals shows no issues image 1416×845 169 KB image 1431×571 51.5 KB Experience: RNG: WEAPONS [FPS] Universe ID: 9723974527 Place ID: 80785705301785 I’m running test ads for my experience to see the best thumbnail…",
-      "score": 13.1,
+      "url": "https://devforum.roblox.com/t/does-the-expedited-review-fee-refund-count-as-earned-robux-for-devex/5055262",
+      "author": "edy131109",
+      "date": "2026-12-29T23:20:47.171Z",
+      "title": "Does the expedited review fee refund count as Earned Robux for DevEx?",
+      "excerpt_en": "I’m thinking of paying the refundable 50,000 Robux expedited review fee with earned Robux. When it’s refunded, does it come back as Earned Robux that I can cash out, or as regular Robux? The support bot couldn’t confirm it and said no human agent was available. If you’ve had…",
+      "score": 12.7,
       "tags": [
-        "ads",
-        "marketing",
-        "discovery"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 17
-      },
-      "first_seen": "2026-12-26T22:01:25.597Z"
-    },
-    {
-      "id": "devforum:5049976",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/need-brutal-feedback-on-my-game/5049976",
-      "author": "nowflybird",
-      "date": "2026-12-26T21:12:52.996Z",
-      "title": "Need brutal feedback on my game!",
-      "excerpt_en": "Hey everyone! I really need some honest feedback on my game dungeon crawler game PROPHECY since I’m constantly trying to improve the game to get some players, but nothing is working so far. I’m in a weird position where all my game testers and reviewers are enjoying and activly…",
-      "score": 12,
-      "tags": [
-        "metrics",
-        "ads",
+        "revenue",
         "numbers"
       ],
       "engagement": {
         "likes": 0,
-        "replies": 1,
-        "views": 13
+        "replies": 0,
+        "views": 22
       },
-      "first_seen": "2026-12-26T22:01:25.597Z"
+      "first_seen": "2026-12-30T06:45:12.301Z"
     },
     {
       "id": "devforum:5053357",
@@ -71,26 +49,6 @@
       "first_seen": "2026-12-28T22:39:11.309Z"
     },
     {
-      "id": "devforum:5048764",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/free-6-prop-packs-backrooms-town-street-library-dungeon-rooms-trees-car/5048764",
-      "author": "FATALE_N1",
-      "date": "2026-12-26T01:42:42.794Z",
-      "title": "(FREE) 6 prop packs: backrooms, town street, library, dungeon rooms, trees, car",
-      "excerpt_en": "Hi everyone, Here are six free packs taken from my maps and kits. You can use them in any game. No scripts inside, every part is anchored, and every object is its own model, so you can copy only the pieces you need. Backrooms wall, floor and light props 22 props (wall, floor…",
-      "score": 11,
-      "tags": [
-        "revenue",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 8,
-        "replies": 2,
-        "views": 65
-      },
-      "first_seen": "2026-12-26T06:07:33.246Z"
-    },
-    {
       "id": "devforum:5054376",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/help-sos-low-playtime-on-new-game/5054376",
@@ -108,26 +66,6 @@
         "views": 69
       },
       "first_seen": "2026-12-29T20:07:03.587Z"
-    },
-    {
-      "id": "devforum:5049331",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/4k-ccu-game-removed-with-no-violation-shown-issues-appeals-is-empty-universe-id-9272395657/5049331",
-      "author": "Den4ik_Dev",
-      "date": "2026-12-26T12:34:28.930Z",
-      "title": "4K CCU game removed with no violation shown, Issues & appeals is empty (Universe ID 9272395657)",
-      "excerpt_en": "Hi! I’m a developer of Forsaken Combat Fighting. I’m posting for the owner, BettersakenDevAlt, because he is still a Visitor here and can’t post. Our game became unplayable on December 26, 2026 at about 11:58 UTC, with around 4,000 players online. Everyone was kicked. Game…",
-      "score": 9.6,
-      "tags": [
-        "metrics",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 1,
-        "views": 22
-      },
-      "first_seen": "2026-12-26T13:24:34.377Z"
     },
     {
       "id": "devforum:5051551",
@@ -150,45 +88,6 @@
       "first_seen": "2026-12-27T22:26:22.603Z"
     },
     {
-      "id": "devforum:5049237",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/rift-engine-custom-game-engine-with-a-roblox-style-api/5049237",
-      "author": "Samo_VR",
-      "date": "2026-12-26T10:46:30.119Z",
-      "title": "RIFT Engine | Custom Game Engine with a Roblox-Style API",
-      "excerpt_en": "Hi everyone, I started RIFT in December 2024 as a small render engine. Two years later it has grown into a full game engine with its own editor, and also my graduation project. This is the first time I’m showing it outside a small group of testers. I’d like honest opinions while…",
-      "score": 9.3,
-      "tags": [
-        "revenue",
-        "studio"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 1,
-        "views": 53
-      },
-      "first_seen": "2026-12-26T13:24:34.377Z"
-    },
-    {
-      "id": "devforum:5049861",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/devex-suspension-despite-account-standing-showing-all-good/5049861",
-      "author": "IceStorm775",
-      "date": "2026-12-26T19:55:53.347Z",
-      "title": "DevEx Suspension Despite Account Standing Showing \"All Good\"",
-      "excerpt_en": "Hey everyone, I’m having an issue with my Developer Exchange (DevEx) eligibility and was wondering if anyone has experienced something similar. My account currently shows that my Account Standing is “All Good” , with no active violations or moderation actions. However, when I…",
-      "score": 9.1,
-      "tags": [
-        "revenue"
-      ],
-      "engagement": {
-        "likes": 0,
-        "replies": 0,
-        "views": 13
-      },
-      "first_seen": "2026-12-26T22:01:25.597Z"
-    },
-    {
       "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b2e2be973ad4f28211fbc79",
       "source": "deconstructoroffun",
       "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
@@ -205,6 +104,42 @@
       ],
       "engagement": {},
       "first_seen": "2026-12-28T22:39:11.309Z"
+    },
+    {
+      "id": "devforum:5055738",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/are-2x-luck-gamepasses-allowed/5055738",
+      "author": "ItzBloxyDev",
+      "date": "2026-12-30T06:20:46.114Z",
+      "title": "Are 2x Luck Gamepasses allowed?",
+      "excerpt_en": "I know in countries like Australia you cannot have paid random items. My game consists of fishing for a random fish, and I want to introduce a 2x luck gamepass, is this allowed for everyone or not? Same goes for a triple fish, can I have a 3 fish at a time gamepass? I’ve seen…",
+      "score": 8.6,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 4,
+        "views": 13
+      },
+      "first_seen": "2026-12-30T06:45:12.301Z"
+    },
+    {
+      "id": "devforum:5054273",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/rce-vulnerability/5054273",
+      "author": "improatluau",
+      "date": "2026-12-29T11:26:18.037Z",
+      "title": "RCE Vulnerability?",
+      "excerpt_en": "A recent bug was sent to roblox by a user, talkking about the new AuthService vulnerability. I dont have much infos on this but you can check it for yourselves. This targets the 0.751 versions of studio and roblox wxmb3vjvnm22hp7rbx65mmjdmhjb2w06 1129×773 141 KB",
+      "score": 8.4,
+      "tags": [],
+      "engagement": {
+        "likes": 79,
+        "replies": 33,
+        "views": 3288
+      },
+      "first_seen": "2026-12-30T06:45:12.301Z"
     },
     {
       "id": "devforum:5049116",
@@ -224,25 +159,6 @@
         "views": 96
       },
       "first_seen": "2026-12-27T05:58:20.388Z"
-    },
-    {
-      "id": "devforum:5049555",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/why-is-nobody-playing-my-game/5049555",
-      "author": "zNeonStranger",
-      "date": "2026-12-26T16:05:03.859Z",
-      "title": "Why is nobody playing my game?",
-      "excerpt_en": "ok so I’m honestly confused and I want to know what other devs think. my game is called Skybreaker, it’s a super polished action rpg. I published about 4 days ago and it has 13 likes and 0 dislikes, but only around 290 visits, and right now there are 3 people in it. so the few…",
-      "score": 7.5,
-      "tags": [
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 7,
-        "replies": 5,
-        "views": 126
-      },
-      "first_seen": "2026-12-26T22:01:25.597Z"
     },
     {
       "id": "devforum:5053143",
@@ -298,6 +214,82 @@
         "views": 115
       },
       "first_seen": "2026-12-27T22:26:22.603Z"
+    },
+    {
+      "id": "devforum:5053599",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-zombie-game-please/5053599",
+      "author": "RbUejp64FdsXJ4u50932",
+      "date": "2026-12-29T00:58:13.314Z",
+      "title": "Feedback on My Zombie Game Please!",
+      "excerpt_en": "Hey! I’ve been working on a game inspired by Left 4 Dead 2 and Hades for a while now, and I’d love some feedback. It’s like a horde shooter game with a bit of roguelike and extraction elements in it. Its art style and gameplay are quite unorthodox compared with those of a…",
+      "score": 6.1,
+      "tags": [],
+      "engagement": {
+        "likes": 18,
+        "replies": 19,
+        "views": 159
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
+    },
+    {
+      "id": "devforum:5053939",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/for-hire-animator-3d-modeller/5053939",
+      "author": "Code_PRANKSTER",
+      "date": "2026-12-29T05:59:37.147Z",
+      "title": "[FOR HIRE] Animator & 3D Modeller",
+      "excerpt_en": "If you’re in need of a 3D modeller or animator who also has experience with scripting, I’d highly recommend Amy. Pricing Animation Standard animations: €10 / £9 / $12 per 60 frames Movement animations: €5 / £4 / $6 each 3D Modelling Guns: €80–100 / £70–87 / $94–118 Melee…",
+      "score": 5.7,
+      "tags": [
+        "revenue",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 18
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5054558",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-went-through-942-game-names-on-robloxs-charts-new-games-barely-use-simulator-or-tycoon-anymore/5054558",
+      "author": "anthonylolmdr",
+      "date": "2026-12-29T15:20:03.184Z",
+      "title": "I went through 942 game names on Roblox's charts. New games barely use \"Simulator\" or \"Tycoon\" anymore",
+      "excerpt_en": "Today (December 29) I pulled the name of every game on Roblox’s charts, 942 in total. 486 of them were made this year and 347 were made before 2025, so I put those two groups side by side (the other 109 are from 2025). names-chart 1380×876 54.2 KB 15% of the older games have…",
+      "score": 5.6,
+      "tags": [
+        "marketing"
+      ],
+      "engagement": {
+        "likes": 3,
+        "replies": 0,
+        "views": 67
+      },
+      "first_seen": "2026-12-29T20:07:03.587Z"
+    },
+    {
+      "id": "devforum:5053698",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/issue-with-bulk-asset-import/5053698",
+      "author": "Gewpy",
+      "date": "2026-12-29T02:20:17.050Z",
+      "title": "Issue with bulk Asset import",
+      "excerpt_en": "I am currently attempting to bulk add a map that I have made in blender. However it is only coming back with the following error. “PublishService AssetUpload failed. Info: single part asset create call failed HTTP StatusCode: 100” I am unaware on the error code numbers meaning…",
+      "score": 5.3,
+      "tags": [
+        "story"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 29
+      },
+      "first_seen": "2026-12-29T07:22:11.744Z"
     }
   ]
 }

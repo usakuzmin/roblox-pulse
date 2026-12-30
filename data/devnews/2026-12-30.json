@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-30T06:45:12.301Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 98888
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90181
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 4,
+      "ms": 4770
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 62
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 4,
+      "ms": 7582
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5055262",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/does-the-expedited-review-fee-refund-count-as-earned-robux-for-devex/5055262",
+      "author": "edy131109",
+      "date": "2026-12-29T23:20:47.171Z",
+      "title": "Does the expedited review fee refund count as Earned Robux for DevEx?",
+      "excerpt_en": "I’m thinking of paying the refundable 50,000 Robux expedited review fee with earned Robux. When it’s refunded, does it come back as Earned Robux that I can cash out, or as regular Robux? The support bot couldn’t confirm it and said no human agent was available. If you’ve had…",
+      "score": 12.7,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 22
+      },
+      "first_seen": "2026-12-30T06:45:12.301Z"
+    },
+    {
+      "id": "devforum:5055738",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/are-2x-luck-gamepasses-allowed/5055738",
+      "author": "ItzBloxyDev",
+      "date": "2026-12-30T06:20:46.114Z",
+      "title": "Are 2x Luck Gamepasses allowed?",
+      "excerpt_en": "I know in countries like Australia you cannot have paid random items. My game consists of fishing for a random fish, and I want to introduce a 2x luck gamepass, is this allowed for everyone or not? Same goes for a triple fish, can I have a 3 fish at a time gamepass? I’ve seen…",
+      "score": 8.6,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 4,
+        "views": 13
+      },
+      "first_seen": "2026-12-30T06:45:12.301Z"
+    },
+    {
+      "id": "devforum:5054273",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/rce-vulnerability/5054273",
+      "author": "improatluau",
+      "date": "2026-12-29T11:26:18.037Z",
+      "title": "RCE Vulnerability?",
+      "excerpt_en": "A recent bug was sent to roblox by a user, talkking about the new AuthService vulnerability. I dont have much infos on this but you can check it for yourselves. This targets the 0.751 versions of studio and roblox wxmb3vjvnm22hp7rbx65mmjdmhjb2w06 1129×773 141 KB",
+      "score": 8.4,
+      "tags": [],
+      "engagement": {
+        "likes": 79,
+        "replies": 33,
+        "views": 3288
+      },
+      "first_seen": "2026-12-30T06:45:12.301Z"
+    }
+  ]
+}
