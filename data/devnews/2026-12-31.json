@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-31T06:41:45.300Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 103262
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90387
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 3,
+      "ms": 4282
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 300
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 4,
+      "ms": 212
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5057038",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/650-ccu-game-randomly-put-back-to-16-stuck-on-final-review-in-progress-for-8-days/5057038",
+      "author": "daveyyyd",
+      "date": "2026-12-30T23:43:01.328Z",
+      "title": "650 CCU game randomly put back to 16+, stuck on \"Final review in progress\" for 8 days",
+      "excerpt_en": "What do you want to achieve? I want the review on my game Kick the Ragdoll to get finished so players under 16 can get back in. What is the issue? On December 22 my game suddenly went from all ages to 16+, and the Manage Audience page has said “Final review in progress” ever…",
+      "score": 16.3,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 4,
+        "replies": 1,
+        "views": 94
+      },
+      "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5057431",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/119-days-without-a-response-from-roblox-support-%E2%80%93-where-are-developers-supposed-to-turn/5057431",
+      "author": "krispeak",
+      "date": "2026-12-31T05:12:20.511Z",
+      "title": "119 Days Without a Response from Roblox Support – Where Are Developers Supposed to Turn?",
+      "excerpt_en": "I’m a Roblox developer with a game that currently has around 2,000–3,000 concurrent players. For several months now, I’ve been trying to get help from Roblox Support, but it feels like my requests are being almost completely ignored. On August 14, 2026, I contacted Roblox…",
+      "score": 16.2,
+      "tags": [
+        "revenue",
+        "metrics",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 27
+      },
+      "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5056104",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/unable-to-cash-out-through-devex-%E2%80%94-is-anyone-else-affected/5056104",
+      "author": "alvarito32",
+      "date": "2026-12-30T12:22:34.816Z",
+      "title": "Unable to cash out through DevEx — is anyone else affected?",
+      "excerpt_en": "I’m trying to cash out through DevEx, but the page says, “Sorry, you are not eligible to cash out at this time.” Everything seems to be in order. I haven’t cashed out in December; my last cash-out was in November, so this isn’t because I already cashed out this month. Is anyone…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 38
+      },
+      "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5056927",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/consequences-of-making-a-horror-game/5056927",
+      "author": "ZeInventor",
+      "date": "2026-12-30T22:28:11.251Z",
+      "title": "Consequences of making a horror game",
+      "excerpt_en": "Recently I made a horror game and its been doing alright, it has decent playtime and d1, but I have to say the monetization is pretty terrible. How do these larger horror games do monetization? Is it even possible to monetize a horror game well or is it kind of just something…",
+      "score": 9.8,
+      "tags": [
+        "metrics",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 45
+      },
+      "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5056962",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/decent-metrics-but-unusually-low-like-ratio/5056962",
+      "author": "worldlabs",
+      "date": "2026-12-30T22:54:47.045Z",
+      "title": "Decent metrics but unusually low like ratio",
+      "excerpt_en": "Hello! Experiencing low like like/dislike ratio ~38% (103 vs 168) despite having 100+ CCU regularly, almost 250K visits, getting home recs, and other metrics are all performing about average/above average. My own working theory was that it’s users leaving a dislike due to the…",
+      "score": 8.9,
+      "tags": [
+        "metrics",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 40
+      },
+      "first_seen": "2026-12-31T06:41:45.300Z"
+    }
+  ]
+}
