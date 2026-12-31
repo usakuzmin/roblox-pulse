@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:41:45.349Z",
+  "generated_at": "2026-12-31T19:58:28.746Z",
   "from_files": [
     "2026-12-28.json",
     "2026-12-29.json",
@@ -7,6 +7,28 @@
     "2026-12-31.json"
   ],
   "items": [
+    {
+      "id": "devforum:5058169",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/20-40-average-ccu-on-ads-under-100-robux-made/5058169",
+      "author": "OfficialOofyy",
+      "date": "2026-12-31T18:01:13.876Z",
+      "title": "20-40 Average CCU on ads. Under 100 Robux made",
+      "excerpt_en": "My new game Trickshot Battles averages 20-40 ccu on ads with a 7.6% CTR. My top spenders are only friends of mine. Other then that I have made under 100 Robux. Its really sad because this game has such high playtime and D1 for its genre. Ive replaced a weekly shop with crates…",
+      "score": 26.7,
+      "tags": [
+        "revenue",
+        "metrics",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 30
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
+    },
     {
       "id": "devforum:5057038",
       "source": "devforum",
@@ -91,6 +113,26 @@
       "first_seen": "2026-12-28T22:39:11.309Z"
     },
     {
+      "id": "devforum:5057661",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/plugin-emanuel-bloatstein%E2%80%99s-calculator-%E2%80%94-two-minutes-hate-for-four-operations/5057661",
+      "author": "Yarik_superpro",
+      "date": "2026-12-31T09:38:41.683Z",
+      "title": "[Plugin] Emanuel Bloatstein’s Calculator — Two Minutes Hate for Four Operations",
+      "excerpt_en": "[Plugin] Emanuel Bloatstein’s Calculator — Two Minutes Hate for Four Operations image 1672×941 1.51 MB Promotional artwork. The calculator has acquired a personality cult. This was not in the original requirements. I made a calculator. Then I kept making architectural decisions…",
+      "score": 11.2,
+      "tags": [
+        "metrics",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 3,
+        "views": 106
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
+    },
+    {
       "id": "devforum:5056104",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/unable-to-cash-out-through-devex-%E2%80%94-is-anyone-else-affected/5056104",
@@ -108,6 +150,25 @@
         "views": 38
       },
       "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5057678",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-robux-still-not-returned-after-bank-rejected-payment-%E2%80%93-no-response-from-support/5057678",
+      "author": "devxant1",
+      "date": "2026-12-31T10:01:03.158Z",
+      "title": "DevEx Robux Still Not Returned After Bank Rejected Payment – No Response from Support",
+      "excerpt_en": "Hi everyone, I submitted a DevEx request on December 9th, but on December 22nd, I was informed that my payment had been rejected by the bank due to its internal compliance policies. Following the instructions in the email I received from Roblox, I contacted my bank, resolved the…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 57
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
     },
     {
       "id": "devforum:5054376",
@@ -238,63 +299,6 @@
         "views": 202
       },
       "first_seen": "2026-12-28T22:39:11.309Z"
-    },
-    {
-      "id": "devforum:5053570",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/experience-taken-down-6-times-for-textchatservice-non-compliance-after-removing-all-free-text-inputs/5053570",
-      "author": "jxhniee",
-      "date": "2026-12-29T00:36:19.969Z",
-      "title": "Experience taken down 6 times for TextChatService non-compliance after removing all free-text inputs",
-      "excerpt_en": "Hello everyone, I am a developer of The Zombies Revenge (ID: 138420615060837), and we’re hoping someone here, whether staff or another developer who has been through, can help us figure out what Roblox’s automated moderation is still detecting. We want the game to be fully…",
-      "score": 6.3,
-      "tags": [
-        "story"
-      ],
-      "engagement": {
-        "likes": 8,
-        "replies": 0,
-        "views": 60
-      },
-      "first_seen": "2026-12-29T07:22:11.744Z"
-    },
-    {
-      "id": "devforum:5055998",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/escape-lava-but-youre-chained-%E2%80%93-looking-for-gameplay-pacing-feedback/5055998",
-      "author": "improatluau",
-      "date": "2026-12-30T10:33:39.233Z",
-      "title": "Escape Lava but you're chained – Looking for Gameplay & Pacing Feedback",
-      "excerpt_en": "Hello, developers Capture d'écran 2026-12-26 202518 1222×785 404 KB Capture d'écran 2026-12-25 235615 980×591 267 KB Capture d'écran 2026-12-22 201110 1257×755 439 KB Capture d'écran 2026-12-24 201906 756×555 175 KB Capture d'écran 2026-12-24 200432 1025×422 276 KB Me and a…",
-      "score": 6.3,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 31
-      },
-      "first_seen": "2026-12-30T19:42:25.361Z"
-    },
-    {
-      "id": "devforum:5054625",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/how-do-i-do-the-marketing/5054625",
-      "author": "mokwanhoSB",
-      "date": "2026-12-29T16:10:39.923Z",
-      "title": "How do i do the marketing",
-      "excerpt_en": "So this is my game the game link Screenshot 2026-12-30 000127 1920×1200 1.63 MB I would say this looks good and its playable but nobody actually play this​ I tried running roblox ads and those didnt really work for me. So i came here and asked for ur suggestion, is there a…",
-      "score": 6.2,
-      "tags": [
-        "marketing"
-      ],
-      "engagement": {
-        "likes": 16,
-        "replies": 11,
-        "views": 155
-      },
-      "first_seen": "2026-12-30T19:42:25.361Z"
     }
   ]
 }

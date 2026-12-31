@@ -1,34 +1,56 @@
 {
-  "generated_at": "2026-12-31T06:41:45.300Z",
+  "generated_at": "2026-12-31T19:58:28.697Z",
   "window_days": 7,
   "sources": {
     "devforum": {
       "ok": true,
       "fetched": 45,
-      "ms": 103262
+      "ms": 98421
     },
     "reddit": {
       "ok": true,
       "fetched": 0,
-      "ms": 90387
+      "ms": 30128
     },
     "rss": {
       "ok": true,
-      "fetched": 3,
-      "ms": 4282
+      "fetched": 1,
+      "ms": 3909
     },
     "youtube": {
       "ok": true,
       "fetched": 0,
-      "ms": 300
+      "ms": 122
     },
     "hackernews": {
       "ok": true,
       "fetched": 4,
-      "ms": 212
+      "ms": 286
     }
   },
   "items": [
+    {
+      "id": "devforum:5058169",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/20-40-average-ccu-on-ads-under-100-robux-made/5058169",
+      "author": "OfficialOofyy",
+      "date": "2026-12-31T18:01:13.876Z",
+      "title": "20-40 Average CCU on ads. Under 100 Robux made",
+      "excerpt_en": "My new game Trickshot Battles averages 20-40 ccu on ads with a 7.6% CTR. My top spenders are only friends of mine. Other then that I have made under 100 Robux. Its really sad because this game has such high playtime and D1 for its genre. Ive replaced a weekly shop with crates…",
+      "score": 26.7,
+      "tags": [
+        "revenue",
+        "metrics",
+        "monetization",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 30
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
+    },
     {
       "id": "devforum:5057038",
       "source": "devforum",
@@ -72,6 +94,26 @@
       "first_seen": "2026-12-31T06:41:45.300Z"
     },
     {
+      "id": "devforum:5057661",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/plugin-emanuel-bloatstein%E2%80%99s-calculator-%E2%80%94-two-minutes-hate-for-four-operations/5057661",
+      "author": "Yarik_superpro",
+      "date": "2026-12-31T09:38:41.683Z",
+      "title": "[Plugin] Emanuel Bloatstein’s Calculator — Two Minutes Hate for Four Operations",
+      "excerpt_en": "[Plugin] Emanuel Bloatstein’s Calculator — Two Minutes Hate for Four Operations image 1672×941 1.51 MB Promotional artwork. The calculator has acquired a personality cult. This was not in the original requirements. I made a calculator. Then I kept making architectural decisions…",
+      "score": 11.2,
+      "tags": [
+        "metrics",
+        "studio"
+      ],
+      "engagement": {
+        "likes": 7,
+        "replies": 3,
+        "views": 106
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
+    },
+    {
       "id": "devforum:5056104",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/unable-to-cash-out-through-devex-%E2%80%94-is-anyone-else-affected/5056104",
@@ -89,6 +131,25 @@
         "views": 38
       },
       "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5057678",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/devex-robux-still-not-returned-after-bank-rejected-payment-%E2%80%93-no-response-from-support/5057678",
+      "author": "devxant1",
+      "date": "2026-12-31T10:01:03.158Z",
+      "title": "DevEx Robux Still Not Returned After Bank Rejected Payment – No Response from Support",
+      "excerpt_en": "Hi everyone, I submitted a DevEx request on December 9th, but on December 22nd, I was informed that my payment had been rejected by the bank due to its internal compliance policies. Following the instructions in the email I received from Roblox, I contacted my bank, resolved the…",
+      "score": 10.3,
+      "tags": [
+        "revenue"
+      ],
+      "engagement": {
+        "likes": 2,
+        "replies": 0,
+        "views": 57
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
     },
     {
       "id": "devforum:5056927",
@@ -129,6 +190,23 @@
         "views": 40
       },
       "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5057252",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/can-i-use-the-word-sextillion-in-my-game/5057252",
+      "author": "Onyvera",
+      "date": "2026-12-31T02:27:18.868Z",
+      "title": "Can I use the word sextillion in my game?",
+      "excerpt_en": "Title is self explanatory to the topic",
+      "score": 3.8,
+      "tags": [],
+      "engagement": {
+        "likes": 4,
+        "replies": 6,
+        "views": 172
+      },
+      "first_seen": "2026-12-31T19:58:28.697Z"
     }
   ]
 }
