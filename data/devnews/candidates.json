@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T19:58:28.746Z",
+  "generated_at": "2027-01-01T07:09:03.720Z",
   "from_files": [
-    "2026-12-28.json",
     "2026-12-29.json",
     "2026-12-30.json",
-    "2026-12-31.json"
+    "2026-12-31.json",
+    "2027-01-01.json"
   ],
   "items": [
     {
@@ -92,25 +92,24 @@
       "first_seen": "2026-12-30T06:45:12.301Z"
     },
     {
-      "id": "devforum:5053357",
+      "id": "devforum:5057184",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/questions-about-the-rock-em-sock-em-robots-ip-license/5053357",
-      "author": "Lua0ffline",
-      "date": "2026-12-28T22:04:17.558Z",
-      "title": "Questions About the Rock 'Em Sock 'Em Robots IP License",
-      "excerpt_en": "I’ve been looking into Roblox’s IP Licensing program because I’m interested in developing a game based on Rock 'Em Sock 'Em Robots. However, after reviewing the licensing requirements, I have some concerns about how this program is structured. The License According to the Roblox…",
-      "score": 11.6,
+      "url": "https://devforum.roblox.com/t/early-game-launch/5057184",
+      "author": "Troublemaiker",
+      "date": "2026-12-31T01:37:23.875Z",
+      "title": "Early Game launch",
+      "excerpt_en": "Hey everyone! I’m soft launching the demo of Nightfall , a survival horror game, what it’s about? Id rather leave it to those who play . I’d like feedback from other developers before I push it any wider. Nightfall icon 512x512 512×512 257 KB Play the demo: Nightfall | Play on…",
+      "score": 12.2,
       "tags": [
-        "revenue",
         "metrics",
-        "studio"
+        "monetization"
       ],
       "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 8
+        "likes": 13,
+        "replies": 7,
+        "views": 119
       },
-      "first_seen": "2026-12-28T22:39:11.309Z"
+      "first_seen": "2027-01-01T07:09:03.661Z"
     },
     {
       "id": "devforum:5057661",
@@ -210,24 +209,6 @@
       "first_seen": "2026-12-31T06:41:45.300Z"
     },
     {
-      "id": "deconstructoroffun:6983d2b9cde8d50f1d1674c7:699510657f24c6220ff3e0ec:6b2e2be973ad4f28211fbc79",
-      "source": "deconstructoroffun",
-      "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
-      "author": "Michail Katkoff",
-      "date": "2026-12-28T08:40:09.000Z",
-      "title": "12 Gaming Predictions for 2027 (Plus 12 Wild Bets)",
-      "excerpt_en": "By Michail Katkoff , Founder of Deconstructor of Fun. The gaming industry heads into 2027 with one giant shadow over it: GTA 6. The console launch landed late in 2026, the PC version and GTA Online are still to come, and everyone else is working out how to compete for players’…",
-      "score": 9,
-      "tags": [
-        "analyst",
-        "revenue",
-        "studio",
-        "numbers"
-      ],
-      "engagement": {},
-      "first_seen": "2026-12-28T22:39:11.309Z"
-    },
-    {
       "id": "devforum:5056962",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/decent-metrics-but-unusually-low-like-ratio/5056962",
@@ -284,21 +265,42 @@
       "first_seen": "2026-12-30T06:45:12.301Z"
     },
     {
-      "id": "devforum:5053143",
+      "id": "devforum:5053570",
       "source": "devforum",
-      "url": "https://devforum.roblox.com/t/fix-dusekkar-flames-for-matt-dusek-and-discuss-about-it-for-all-owners/5053143",
-      "author": "iluzyan",
-      "date": "2026-12-28T19:54:55.944Z",
-      "title": "Fix Dusekkar Flames for Matt Dusek, and discuss about it for all owners",
-      "excerpt_en": "As a Dusekkar fan, I’d like to discuss with Catalog Staffs about reconsider fixing the yellow fire effect. image 420×420 120 KB The Dusekkar Link Last year, it was stated that the effect had been removed from owners profiles and that the particle was originally intended…",
-      "score": 6.9,
-      "tags": [],
+      "url": "https://devforum.roblox.com/t/experience-taken-down-6-times-for-textchatservice-non-compliance-after-removing-all-free-text-inputs/5053570",
+      "author": "jxhniee",
+      "date": "2026-12-29T00:36:19.969Z",
+      "title": "Experience taken down 6 times for TextChatService non-compliance after removing all free-text inputs",
+      "excerpt_en": "Hello everyone, I am a developer of The Zombies Revenge (ID: 138420615060837), and we’re hoping someone here, whether staff or another developer who has been through, can help us figure out what Roblox’s automated moderation is still detecting. We want the game to be fully…",
+      "score": 6.3,
+      "tags": [
+        "story"
+      ],
       "engagement": {
-        "likes": 78,
-        "replies": 9,
-        "views": 202
+        "likes": 8,
+        "replies": 0,
+        "views": 60
       },
-      "first_seen": "2026-12-28T22:39:11.309Z"
+      "first_seen": "2026-12-29T07:22:11.744Z"
+    },
+    {
+      "id": "devforum:5055998",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/escape-lava-but-youre-chained-%E2%80%93-looking-for-gameplay-pacing-feedback/5055998",
+      "author": "improatluau",
+      "date": "2026-12-30T10:33:39.233Z",
+      "title": "Escape Lava but you're chained – Looking for Gameplay & Pacing Feedback",
+      "excerpt_en": "Hello, developers Capture d'écran 2026-12-26 202518 1222×785 404 KB Capture d'écran 2026-12-25 235615 980×591 267 KB Capture d'écran 2026-12-22 201110 1257×755 439 KB Capture d'écran 2026-12-24 201906 756×555 175 KB Capture d'écran 2026-12-24 200432 1025×422 276 KB Me and a…",
+      "score": 6.3,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 1,
+        "views": 31
+      },
+      "first_seen": "2026-12-30T19:42:25.361Z"
     }
   ]
 }

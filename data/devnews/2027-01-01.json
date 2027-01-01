@@ -1,0 +1,72 @@
+{
+  "generated_at": "2027-01-01T07:09:03.661Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 99220
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90108
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 3520
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 111
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 4,
+      "ms": 416
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5057184",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/early-game-launch/5057184",
+      "author": "Troublemaiker",
+      "date": "2026-12-31T01:37:23.875Z",
+      "title": "Early Game launch",
+      "excerpt_en": "Hey everyone! I’m soft launching the demo of Nightfall , a survival horror game, what it’s about? Id rather leave it to those who play . I’d like feedback from other developers before I push it any wider. Nightfall icon 512x512 512×512 257 KB Play the demo: Nightfall | Play on…",
+      "score": 12.2,
+      "tags": [
+        "metrics",
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 13,
+        "replies": 7,
+        "views": 119
+      },
+      "first_seen": "2027-01-01T07:09:03.661Z"
+    },
+    {
+      "id": "devforum:5058372",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/sonder-typed-shop-economy-for-passes-and-products-built-on-profilestore/5058372",
+      "author": "soggybird0",
+      "date": "2026-12-31T20:58:22.125Z",
+      "title": "Sonder - Typed shop / economy for passes and products (Built on ProfileStore)",
+      "excerpt_en": "Sonder - Typed shop / economy for passes and products (Built on ProfileStore) Links Docs: https://sonder.soggybird0.workers.dev GitHub: GitHub - soggybird0/Sonder: Atomic transactions, minus the spaghetti. · GitHub Release: Release Sonder - Initial Release (v1.0.0) ·…",
+      "score": 5.5,
+      "tags": [
+        "monetization"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 58
+      },
+      "first_seen": "2027-01-01T07:09:03.661Z"
+    }
+  ]
+}
