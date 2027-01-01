@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:09:03.720Z",
+  "generated_at": "2027-01-01T20:00:47.652Z",
   "from_files": [
     "2026-12-29.json",
     "2026-12-30.json",
@@ -72,6 +72,27 @@
       "first_seen": "2026-12-31T06:41:45.300Z"
     },
     {
+      "id": "devforum:5059317",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/my-4k-ccu-game-was-removed-for-misusing-roblox-systems-with-no-reason-given-i-believe-this-is-a-mistake/5059317",
+      "author": "pr9gue",
+      "date": "2027-01-01T12:53:58.565Z",
+      "title": "My 4K CCU game was removed for \"Misusing Roblox Systems\" with no reason given. I believe this is a mistake",
+      "excerpt_en": "Hi everyone, On January 1 my game Saltwater Bay RP was taken down for “Misusing Roblox Systems”, and my account was suspended for 1 day. This is all I was told: image 790×708 40.1 KB It was an automated detection. It doesn’t name a script, feature or asset. The game had around…",
+      "score": 14.7,
+      "tags": [
+        "metrics",
+        "story",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 11,
+        "replies": 4,
+        "views": 94
+      },
+      "first_seen": "2027-01-01T20:00:47.597Z"
+    },
+    {
       "id": "devforum:5055262",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/does-the-expedited-review-fee-refund-count-as-earned-robux-for-devex/5055262",
@@ -110,6 +131,27 @@
         "views": 119
       },
       "first_seen": "2027-01-01T07:09:03.661Z"
+    },
+    {
+      "id": "devforum:5059781",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/clipclip-thumbnails-tiktoks-and-roblox-ads-for-your-game-with-an-mcp-for-claude/5059781",
+      "author": "anthonylolmdr",
+      "date": "2027-01-01T18:34:11.803Z",
+      "title": "ClipClip: thumbnails, TikToks and Roblox ads for your game, with an MCP for Claude",
+      "excerpt_en": "Hi all! I’m making ClipClip , a website that helps Roblox games get more players. You record a few minutes of your game, and it makes your thumbnails, TikToks, Shorts and the video for your game’s page. It can run your Roblox ads too. thumbnails 1380×796 1000 KB These four are…",
+      "score": 12.1,
+      "tags": [
+        "revenue",
+        "marketing",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 0,
+        "views": 16
+      },
+      "first_seen": "2027-01-01T20:00:47.597Z"
     },
     {
       "id": "devforum:5057661",
@@ -189,6 +231,25 @@
       "first_seen": "2026-12-29T20:07:03.587Z"
     },
     {
+      "id": "devforum:5059022",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/retention-feedback-draw-cart-combat/5059022",
+      "author": "yihaogamer1",
+      "date": "2027-01-01T07:19:30.032Z",
+      "title": "[Retention Feedback] Draw Cart Combat",
+      "excerpt_en": "Please drop any feedback on how to improve retention or anything you find in the game! Thank you!",
+      "score": 9.9,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 47
+      },
+      "first_seen": "2027-01-01T20:00:47.597Z"
+    },
+    {
       "id": "devforum:5056927",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/consequences-of-making-a-horror-game/5056927",
@@ -209,6 +270,25 @@
       "first_seen": "2026-12-31T06:41:45.300Z"
     },
     {
+      "id": "devforum:5059629",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/how-could-i-improve-retention/5059629",
+      "author": "RocketSlither",
+      "date": "2027-01-01T16:51:51.992Z",
+      "title": "How could I improve retention?",
+      "excerpt_en": "Hey so I recently released my game and did some ads, and currently no one had stayed around for longer than one round. I would like to see if anyone has any feedback I could do to make it better before I cut my loses and move to the next project.",
+      "score": 9.8,
+      "tags": [
+        "metrics"
+      ],
+      "engagement": {
+        "likes": 1,
+        "replies": 0,
+        "views": 30
+      },
+      "first_seen": "2027-01-01T20:00:47.597Z"
+    },
+    {
       "id": "devforum:5056962",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/decent-metrics-but-unusually-low-like-ratio/5056962",
@@ -227,80 +307,6 @@
         "views": 40
       },
       "first_seen": "2026-12-31T06:41:45.300Z"
-    },
-    {
-      "id": "devforum:5055738",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/are-2x-luck-gamepasses-allowed/5055738",
-      "author": "ItzBloxyDev",
-      "date": "2026-12-30T06:20:46.114Z",
-      "title": "Are 2x Luck Gamepasses allowed?",
-      "excerpt_en": "I know in countries like Australia you cannot have paid random items. My game consists of fishing for a random fish, and I want to introduce a 2x luck gamepass, is this allowed for everyone or not? Same goes for a triple fish, can I have a 3 fish at a time gamepass? I’ve seen…",
-      "score": 8.6,
-      "tags": [
-        "monetization"
-      ],
-      "engagement": {
-        "likes": 2,
-        "replies": 4,
-        "views": 13
-      },
-      "first_seen": "2026-12-30T06:45:12.301Z"
-    },
-    {
-      "id": "devforum:5054273",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/rce-vulnerability/5054273",
-      "author": "improatluau",
-      "date": "2026-12-29T11:26:18.037Z",
-      "title": "RCE Vulnerability?",
-      "excerpt_en": "A recent bug was sent to roblox by a user, talkking about the new AuthService vulnerability. I dont have much infos on this but you can check it for yourselves. This targets the 0.751 versions of studio and roblox wxmb3vjvnm22hp7rbx65mmjdmhjb2w06 1129×773 141 KB",
-      "score": 8.4,
-      "tags": [],
-      "engagement": {
-        "likes": 79,
-        "replies": 33,
-        "views": 3288
-      },
-      "first_seen": "2026-12-30T06:45:12.301Z"
-    },
-    {
-      "id": "devforum:5053570",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/experience-taken-down-6-times-for-textchatservice-non-compliance-after-removing-all-free-text-inputs/5053570",
-      "author": "jxhniee",
-      "date": "2026-12-29T00:36:19.969Z",
-      "title": "Experience taken down 6 times for TextChatService non-compliance after removing all free-text inputs",
-      "excerpt_en": "Hello everyone, I am a developer of The Zombies Revenge (ID: 138420615060837), and we’re hoping someone here, whether staff or another developer who has been through, can help us figure out what Roblox’s automated moderation is still detecting. We want the game to be fully…",
-      "score": 6.3,
-      "tags": [
-        "story"
-      ],
-      "engagement": {
-        "likes": 8,
-        "replies": 0,
-        "views": 60
-      },
-      "first_seen": "2026-12-29T07:22:11.744Z"
-    },
-    {
-      "id": "devforum:5055998",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/escape-lava-but-youre-chained-%E2%80%93-looking-for-gameplay-pacing-feedback/5055998",
-      "author": "improatluau",
-      "date": "2026-12-30T10:33:39.233Z",
-      "title": "Escape Lava but you're chained – Looking for Gameplay & Pacing Feedback",
-      "excerpt_en": "Hello, developers Capture d'écran 2026-12-26 202518 1222×785 404 KB Capture d'écran 2026-12-25 235615 980×591 267 KB Capture d'écran 2026-12-22 201110 1257×755 439 KB Capture d'écran 2026-12-24 201906 756×555 175 KB Capture d'écran 2026-12-24 200432 1025×422 276 KB Me and a…",
-      "score": 6.3,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 1,
-        "views": 31
-      },
-      "first_seen": "2026-12-30T19:42:25.361Z"
     }
   ]
 }
