@@ -1,0 +1,97 @@
+{
+  "generated_at": "2027-01-02T06:40:13.240Z",
+  "window_days": 7,
+  "sources": {
+    "devforum": {
+      "ok": true,
+      "fetched": 45,
+      "ms": 101532
+    },
+    "reddit": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 90446
+    },
+    "rss": {
+      "ok": true,
+      "fetched": 1,
+      "ms": 4572
+    },
+    "youtube": {
+      "ok": true,
+      "fetched": 0,
+      "ms": 165
+    },
+    "hackernews": {
+      "ok": true,
+      "fetched": 5,
+      "ms": 487
+    }
+  },
+  "items": [
+    {
+      "id": "devforum:5060355",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/card-wont-authenticate-on-ads-manager/5060355",
+      "author": "GumzocklateE",
+      "date": "2027-01-02T00:59:55.183Z",
+      "title": "Card wont authenticate on ads manager",
+      "excerpt_en": "Trying to buy Ad Credits with USD I add my card as payment method, I do the bank’s verification but then Roblox sends me back to home page, theres no $1 fine from roblox for authentication The URL also says CARD_AUTHENTICATION_FAILED I checked with my bank and everything is…",
+      "score": 17.6,
+      "tags": [
+        "revenue",
+        "ads",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 16
+      },
+      "first_seen": "2027-01-02T06:40:13.240Z"
+    },
+    {
+      "id": "devforum:5060190",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-have-26-ugc-accessories-on-sale-and-cant-get-past-3-sales-a-day-what-am-i-doing-wrong/5060190",
+      "author": "fazberfreddy",
+      "date": "2027-01-01T23:10:06.376Z",
+      "title": "I have 26 UGC accessories on sale and can't get past 3 sales a day. What am I doing wrong?",
+      "excerpt_en": "Hi everyone! I make UGC accessories under my group MR LABS, and I need honest feedback. I have 26 accessories on sale, but my best month was 83 sales, less than 3 a day. That’s about 3 sales per item per month, and in December 10 of my items didn’t sell at all. My sales…",
+      "score": 15.8,
+      "tags": [
+        "revenue",
+        "ads",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 56
+      },
+      "first_seen": "2027-01-02T06:40:13.240Z"
+    },
+    {
+      "id": "devforum:5060340",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/does-temporarily-losing-access-to-a-ugc-group-permanently-affect-marketplace-discoverability/5060340",
+      "author": "Tykusmart",
+      "date": "2027-01-02T00:49:23.003Z",
+      "title": "Does temporarily losing access to a UGC group permanently affect Marketplace discoverability?",
+      "excerpt_en": "Hey everyone! I wanted to share my recent experience as a UGC emote creator and see if anyone else has experienced something similar. Around December 19th, my Roblox account was compromised, resulting in my account temporarily being deleted, my groups being locked, and my UGC…",
+      "score": 9.2,
+      "tags": [
+        "revenue",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 36
+      },
+      "first_seen": "2027-01-02T06:40:13.240Z"
+    }
+  ]
+}

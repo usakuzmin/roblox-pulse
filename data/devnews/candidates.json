@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T20:00:47.652Z",
+  "generated_at": "2027-01-02T06:40:13.288Z",
   "from_files": [
-    "2026-12-29.json",
     "2026-12-30.json",
     "2026-12-31.json",
-    "2027-01-01.json"
+    "2027-01-01.json",
+    "2027-01-02.json"
   ],
   "items": [
     {
@@ -28,6 +28,28 @@
         "views": 30
       },
       "first_seen": "2026-12-31T19:58:28.697Z"
+    },
+    {
+      "id": "devforum:5060355",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/card-wont-authenticate-on-ads-manager/5060355",
+      "author": "GumzocklateE",
+      "date": "2027-01-02T00:59:55.183Z",
+      "title": "Card wont authenticate on ads manager",
+      "excerpt_en": "Trying to buy Ad Credits with USD I add my card as payment method, I do the bank’s verification but then Roblox sends me back to home page, theres no $1 fine from roblox for authentication The URL also says CARD_AUTHENTICATION_FAILED I checked with my bank and everything is…",
+      "score": 17.6,
+      "tags": [
+        "revenue",
+        "ads",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 16
+      },
+      "first_seen": "2027-01-02T06:40:13.240Z"
     },
     {
       "id": "devforum:5057038",
@@ -70,6 +92,28 @@
         "views": 27
       },
       "first_seen": "2026-12-31T06:41:45.300Z"
+    },
+    {
+      "id": "devforum:5060190",
+      "source": "devforum",
+      "url": "https://devforum.roblox.com/t/i-have-26-ugc-accessories-on-sale-and-cant-get-past-3-sales-a-day-what-am-i-doing-wrong/5060190",
+      "author": "fazberfreddy",
+      "date": "2027-01-01T23:10:06.376Z",
+      "title": "I have 26 UGC accessories on sale and can't get past 3 sales a day. What am I doing wrong?",
+      "excerpt_en": "Hi everyone! I make UGC accessories under my group MR LABS, and I need honest feedback. I have 26 accessories on sale, but my best month was 83 sales, less than 3 a day. That’s about 3 sales per item per month, and in December 10 of my items didn’t sell at all. My sales…",
+      "score": 15.8,
+      "tags": [
+        "revenue",
+        "ads",
+        "discovery",
+        "numbers"
+      ],
+      "engagement": {
+        "likes": 0,
+        "replies": 1,
+        "views": 56
+      },
+      "first_seen": "2027-01-02T06:40:13.240Z"
     },
     {
       "id": "devforum:5059317",
@@ -212,25 +256,6 @@
       "first_seen": "2026-12-31T19:58:28.697Z"
     },
     {
-      "id": "devforum:5054376",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/help-sos-low-playtime-on-new-game/5054376",
-      "author": "Gnitedfreddy62",
-      "date": "2026-12-29T13:13:26.218Z",
-      "title": "[HELP SOS] Low playtime on new game!",
-      "excerpt_en": "Ive created a game that is kinda like a satisfying tower obby, not too hard, not too easy, but satisfying enough that you can play it while talking to your friends, something to relax and kind of doze off into. Ive ran ads for the past couple 2-3 days, however, im seeing a very…",
-      "score": 10,
-      "tags": [
-        "metrics"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 69
-      },
-      "first_seen": "2026-12-29T20:07:03.587Z"
-    },
-    {
       "id": "devforum:5059022",
       "source": "devforum",
       "url": "https://devforum.roblox.com/t/retention-feedback-draw-cart-combat/5059022",
@@ -287,26 +312,6 @@
         "views": 30
       },
       "first_seen": "2027-01-01T20:00:47.597Z"
-    },
-    {
-      "id": "devforum:5056962",
-      "source": "devforum",
-      "url": "https://devforum.roblox.com/t/decent-metrics-but-unusually-low-like-ratio/5056962",
-      "author": "worldlabs",
-      "date": "2026-12-30T22:54:47.045Z",
-      "title": "Decent metrics but unusually low like ratio",
-      "excerpt_en": "Hello! Experiencing low like like/dislike ratio ~38% (103 vs 168) despite having 100+ CCU regularly, almost 250K visits, getting home recs, and other metrics are all performing about average/above average. My own working theory was that it’s users leaving a dislike due to the…",
-      "score": 8.9,
-      "tags": [
-        "metrics",
-        "numbers"
-      ],
-      "engagement": {
-        "likes": 1,
-        "replies": 0,
-        "views": 40
-      },
-      "first_seen": "2026-12-31T06:41:45.300Z"
     }
   ]
 }
